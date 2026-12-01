@@ -1004,4 +1004,55 @@ Une fois que la tension mondiale atteint 100 %, une guerre mondiale est déclenc
   <data name="war_goal_group_count" xml:space="preserve">
     <value>{0} × {1}</value>
   </data>
+  <data name="new_game_failed" xml:space="preserve">
+    <value>Impossible de démarrer une nouvelle partie. Veuillez réessayer.</value>
+  </data>
+  <data name="land_of_men" xml:space="preserve">
+    <value>Pays des hommes</value>
+  </data>
+  <data name="land_of_women" xml:space="preserve">
+    <value>Pays des femmes</value>
+  </data>
+  <data name="healthcare_investment_help" xml:space="preserve">
+    <value>Le financement des soins de santé utilise la part sélectionnée du revenu quotidien et est réparti entre les provinces selon leur population. Les parts inutilisées sont réaffectées lorsqu&apos;une province atteint une couverture sanitaire complète. Le niveau affiché correspond à la moyenne nationale pondérée par la population, et l&apos;aperçu inclut la baisse quotidienne. De meilleurs soins et de meilleures infrastructures réduisent les décès et augmentent les naissances ; la pauvreté augmente les deux.</value>
+  </data>
+  <data name="education_investment_help" xml:space="preserve">
+    <value>Le financement de l&apos;éducation utilise la part sélectionnée du revenu quotidien, plus la moitié de l&apos;entretien des écoles militaires, et est réparti entre les provinces selon leur population. Les parts inutilisées sont réaffectées lorsqu&apos;une province ne compte plus de personnes pouvant être scolarisées. Le financement fait passer les personnes admissibles au niveau d&apos;éducation suivant ; les limites d&apos;âge peuvent retarder cette progression, et l&apos;investissement éducatif peut ralentir le passage vers des classes sociales plus pauvres.</value>
+  </data>
+  <data name="independence_release_help" xml:space="preserve">
+    <value>Un pays proposé à la libération est un modèle de pays dont vous contrôlez les provinces, à l&apos;exception de votre capitale et des provinces occupées, et qui satisfait aux conditions de population et d&apos;existence. Sa libération transfère ces provinces et déclenche un événement : accepter son indépendance ou jouer le nouveau pays ; vous ne pouvez pas refuser et combattre. Des sécessions automatiques peuvent aussi survenir en cas de diversité culturelle ou religieuse, de niveau de guerre élevé ou de dette, si un modèle admissible existe. Certains modèles se chevauchent : en libérer un peut rendre un autre indisponible.</value>
+  </data>
+  <data name="no_demands" xml:space="preserve">
+    <value>Aucune exigence</value>
+  </data>
+  <data name="about_total_rank" xml:space="preserve">
+    <value>À propos du classement total</value>
+  </data>
+  <data name="total_rank_help" xml:space="preserve">
+    <value>Le classement total additionne les rangs du pays dans 13 catégories : population, superficie, argent, classe sociale, armée, marine, armée de l&apos;air, éducation, infrastructures, santé, infamie, niveau de guerre et usines. Un rang plus élevé est préférable dans la plupart des catégories ; une infamie et un niveau de guerre plus faibles sont préférables. Le classement total le plus bas est le meilleur et récompense une puissance équilibrée plutôt que la première place dans une seule catégorie.</value>
+  </data>
+  <data name="peace_economic_demand_item" xml:space="preserve">
+    <value>{amount} de {country}</value>
+  </data>
+  <data name="peace_economic_demand_summary" xml:space="preserve">
+    <value>Exigé : {demands}.</value>
+  </data>
+  <data name="peace_economic_payment_item" xml:space="preserve">
+    <value>{amount} à {country}</value>
+  </data>
+  <data name="peace_economic_payment_summary" xml:space="preserve">
+    <value>{payments} payés, ce qui a provoqué des émeutes.</value>
+  </data>
+  <data name="missionary_results_all_glory_to_god" xml:space="preserve">
+    <value>Gloire à Dieu</value>
+  </data>
+  <data name="missionary_results_renew_independent" xml:space="preserve">
+    <value>Renouveler la mission (indépendante)</value>
+  </data>
+  <data name="missionary_results_renew_state_sponsored" xml:space="preserve">
+    <value>Renouveler la mission (financée par l&apos;État)</value>
+  </data>
+  <data name="war_declaration_requirements_changed" xml:space="preserve">
+    <value>Les conditions requises pour déclarer la guerre ne sont plus remplies.</value>
+  </data>
 </root>

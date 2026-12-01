@@ -2740,5 +2740,158 @@ namespace CenturyLocalization.Texts {
                 return ResourceManager.GetString("yes", resourceCulture);
             }
         }
+        /// <summary>
+        ///   Looks up a localized string similar to Could not start a new game. Please try again..
+        /// </summary>
+        internal static string new_game_failed {
+            get {
+                return ResourceManager.GetString("new_game_failed", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Land of Men.
+        /// </summary>
+        internal static string land_of_men {
+            get {
+                return ResourceManager.GetString("land_of_men", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Land of Women.
+        /// </summary>
+        internal static string land_of_women {
+            get {
+                return ResourceManager.GetString("land_of_women", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Healthcare funding uses the selected share of daily income and is allocated across provinces by population. Unused shares are redirected when a province reaches full healthcare coverage. The displayed healthcare level is the population-weighted country average, and the change preview includes daily decline. Higher healthcare and infrastructure reduce deaths and increase births; poverty increases both..
+        /// </summary>
+        internal static string healthcare_investment_help {
+            get {
+                return ResourceManager.GetString("healthcare_investment_help", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Education funding uses the selected share of daily income, plus half of military-school maintenance, and is allocated across provinces by population. Unused shares are redirected when a province has no eligible people to educate. Funding advances eligible people to the next education level; age limits can defer progress, and education investment can slow movement into poorer social classes..
+        /// </summary>
+        internal static string education_investment_help {
+            get {
+                return ResourceManager.GetString("education_investment_help", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to A listed release is a country template whose provinces you hold, excluding your capital and occupied provinces, and whose population and existence checks pass. Releasing it transfers those provinces and triggers an event: accept independence or play the new country; you cannot refuse and fight. Automatic breakaways can also follow cultural or religious diversity, high war level or debt when an eligible template is available. Some templates overlap, so releasing one can make another unavailable..
+        /// </summary>
+        internal static string independence_release_help {
+            get {
+                return ResourceManager.GetString("independence_release_help", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to No demands.
+        /// </summary>
+        internal static string no_demands {
+            get {
+                return ResourceManager.GetString("no_demands", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to About total rank.
+        /// </summary>
+        internal static string about_total_rank {
+            get {
+                return ResourceManager.GetString("about_total_rank", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Total rank adds the country&apos;s rank positions in 13 categories: population, area, money, social class, army, navy, air force, education, infrastructure, healthcare, infamy, war level, and factories. Higher category scores are better in most categories; lower infamy and war level are better. The lowest total rank is best, rewarding broad strength over leading in only one category..
+        /// </summary>
+        internal static string total_rank_help {
+            get {
+                return ResourceManager.GetString("total_rank_help", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to {amount} from {country}.
+        /// </summary>
+        internal static string peace_economic_demand_item {
+            get {
+                return ResourceManager.GetString("peace_economic_demand_item", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Demanded {demands}..
+        /// </summary>
+        internal static string peace_economic_demand_summary {
+            get {
+                return ResourceManager.GetString("peace_economic_demand_summary", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to {amount} to {country}.
+        /// </summary>
+        internal static string peace_economic_payment_item {
+            get {
+                return ResourceManager.GetString("peace_economic_payment_item", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Paid {payments}, causing riots..
+        /// </summary>
+        internal static string peace_economic_payment_summary {
+            get {
+                return ResourceManager.GetString("peace_economic_payment_summary", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to All glory to God.
+        /// </summary>
+        internal static string missionary_results_all_glory_to_god {
+            get {
+                return ResourceManager.GetString("missionary_results_all_glory_to_god", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Renew the mission (independent).
+        /// </summary>
+        internal static string missionary_results_renew_independent {
+            get {
+                return ResourceManager.GetString("missionary_results_renew_independent", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Renew the mission (state sponsored).
+        /// </summary>
+        internal static string missionary_results_renew_state_sponsored {
+            get {
+                return ResourceManager.GetString("missionary_results_renew_state_sponsored", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to War declaration requirements are no longer met..
+        /// </summary>
+        internal static string war_declaration_requirements_changed {
+            get {
+                return ResourceManager.GetString("war_declaration_requirements_changed", resourceCulture);
+            }
+        }
+
     }
 }

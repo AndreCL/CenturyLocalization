@@ -985,4 +985,55 @@ Når verdensspændingen når 100 %, udløses en verdenskrig, og værdien nulstil
   <data name="war_goal_group_count" xml:space="preserve">
     <value>{0} × {1}</value>
   </data>
+  <data name="new_game_failed" xml:space="preserve">
+    <value>Kunne ikke starte et nyt spil. Prøv igen.</value>
+  </data>
+  <data name="land_of_men" xml:space="preserve">
+    <value>Mændenes land</value>
+  </data>
+  <data name="land_of_women" xml:space="preserve">
+    <value>Kvindernes land</value>
+  </data>
+  <data name="healthcare_investment_help" xml:space="preserve">
+    <value>Sundhedsfinansieringen bruger den valgte andel af den daglige indkomst og fordeles mellem provinserne efter befolkningstal. Ubrugte andele omfordeles, når en provins har fuld sundhedsdækning. Det viste sundhedsniveau er landets befolkningsvægtede gennemsnit, og ændringsvisningen medregner det daglige fald. Bedre sundhed og infrastruktur mindsker dødsfald og øger fødsler; fattigdom øger begge dele.</value>
+  </data>
+  <data name="education_investment_help" xml:space="preserve">
+    <value>Uddannelsesfinansieringen bruger den valgte andel af den daglige indkomst samt halvdelen af militærskolernes vedligeholdelse og fordeles mellem provinserne efter befolkningstal. Ubrugte andele omfordeles, når en provins ikke har flere uddannelsesberettigede. Finansieringen løfter berettigede personer til næste uddannelsesniveau; aldersgrænser kan forsinke fremskridt, og uddannelsesinvesteringer kan bremse overgangen til fattigere samfundsklasser.</value>
+  </data>
+  <data name="independence_release_help" xml:space="preserve">
+    <value>Et land på listen over mulige frigivelser er en landeskabelon, hvis provinser du kontrollerer, bortset fra din hovedstad og besatte provinser, og som opfylder kravene til befolkning og eksistens. Frigivelsen overfører provinserne og udløser en hændelse: acceptér uafhængigheden, eller spil som det nye land; du kan ikke afslå og gå i krig. Automatiske løsrivelser kan også følge af kulturel eller religiøs mangfoldighed, højt krigsniveau eller gæld, hvis en gyldig skabelon findes. Nogle skabeloner overlapper, så frigivelse af én kan gøre en anden utilgængelig.</value>
+  </data>
+  <data name="no_demands" xml:space="preserve">
+    <value>Ingen krav</value>
+  </data>
+  <data name="about_total_rank" xml:space="preserve">
+    <value>Om samlet rang</value>
+  </data>
+  <data name="total_rank_help" xml:space="preserve">
+    <value>Den samlede rang lægger landets placeringer sammen i 13 kategorier: befolkning, areal, penge, samfundsklasse, hær, flåde, luftvåben, uddannelse, infrastruktur, sundhed, skændsel, krigsniveau og fabrikker. Højere kategoriplaceringer er bedst i de fleste kategorier; lavere skændsel og krigsniveau er bedre. Den laveste samlede rang er bedst og belønner bred styrke frem for kun at føre i én kategori.</value>
+  </data>
+  <data name="peace_economic_demand_item" xml:space="preserve">
+    <value>{amount} fra {country}</value>
+  </data>
+  <data name="peace_economic_demand_summary" xml:space="preserve">
+    <value>Krævede {demands}.</value>
+  </data>
+  <data name="peace_economic_payment_item" xml:space="preserve">
+    <value>{amount} til {country}</value>
+  </data>
+  <data name="peace_economic_payment_summary" xml:space="preserve">
+    <value>Betalte {payments}, hvilket udløste optøjer.</value>
+  </data>
+  <data name="missionary_results_all_glory_to_god" xml:space="preserve">
+    <value>Al ære til Gud</value>
+  </data>
+  <data name="missionary_results_renew_independent" xml:space="preserve">
+    <value>Forny missionen (uafhængig)</value>
+  </data>
+  <data name="missionary_results_renew_state_sponsored" xml:space="preserve">
+    <value>Forny missionen (statsstøttet)</value>
+  </data>
+  <data name="war_declaration_requirements_changed" xml:space="preserve">
+    <value>Kravene for krigserklæring er ikke længere opfyldt.</value>
+  </data>
 </root>

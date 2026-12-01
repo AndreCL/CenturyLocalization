@@ -986,4 +986,55 @@ Una vez que la tensión mundial alcanza el 100 %, se desencadena una guerra mund
   <data name="war_goal_group_count" xml:space="preserve">
     <value>{0} × {1}</value>
   </data>
+  <data name="new_game_failed" xml:space="preserve">
+    <value>No se pudo iniciar una partida nueva. Inténtalo de nuevo.</value>
+  </data>
+  <data name="land_of_men" xml:space="preserve">
+    <value>Tierra de los hombres</value>
+  </data>
+  <data name="land_of_women" xml:space="preserve">
+    <value>Tierra de las mujeres</value>
+  </data>
+  <data name="healthcare_investment_help" xml:space="preserve">
+    <value>La financiación sanitaria utiliza la proporción seleccionada de los ingresos diarios y se distribuye entre las provincias según su población. Las partes no utilizadas se reasignan cuando una provincia alcanza la cobertura sanitaria completa. El nivel sanitario mostrado es el promedio nacional ponderado por población, y la vista previa incluye el descenso diario. Una mejor sanidad e infraestructura reduce las muertes y aumenta los nacimientos; la pobreza aumenta ambos.</value>
+  </data>
+  <data name="education_investment_help" xml:space="preserve">
+    <value>La financiación educativa utiliza la proporción seleccionada de los ingresos diarios, más la mitad del mantenimiento de las escuelas militares, y se distribuye entre las provincias según su población. Las partes no utilizadas se reasignan cuando una provincia no tiene personas aptas para educarse. La financiación hace avanzar a las personas elegibles al siguiente nivel educativo; los límites de edad pueden retrasar el progreso, y la inversión educativa puede ralentizar el paso a clases sociales más pobres.</value>
+  </data>
+  <data name="independence_release_help" xml:space="preserve">
+    <value>Un país disponible para liberar es una plantilla nacional cuyas provincias controlas, excepto tu capital y las provincias ocupadas, y que cumple los requisitos de población y existencia. Al liberarlo, esas provincias se transfieren y se inicia un evento: puedes aceptar la independencia o jugar con el nuevo país; no puedes rechazarla y luchar. También puede haber separaciones automáticas por diversidad cultural o religiosa, un nivel de guerra alto o deuda, si existe una plantilla válida. Algunas plantillas se solapan, por lo que liberar una puede dejar otra indisponible.</value>
+  </data>
+  <data name="no_demands" xml:space="preserve">
+    <value>Sin exigencias</value>
+  </data>
+  <data name="about_total_rank" xml:space="preserve">
+    <value>Acerca de la clasificación total</value>
+  </data>
+  <data name="total_rank_help" xml:space="preserve">
+    <value>La clasificación total suma las posiciones del país en 13 categorías: población, superficie, dinero, clase social, ejército, armada, fuerza aérea, educación, infraestructura, sanidad, infamia, nivel de guerra y fábricas. Una posición más alta es mejor en la mayoría de las categorías; en infamia y nivel de guerra, es mejor un valor menor. La clasificación total más baja es la mejor y premia la fortaleza general frente al liderazgo en una sola categoría.</value>
+  </data>
+  <data name="peace_economic_demand_item" xml:space="preserve">
+    <value>{amount} de {country}</value>
+  </data>
+  <data name="peace_economic_demand_summary" xml:space="preserve">
+    <value>Se exigieron {demands}.</value>
+  </data>
+  <data name="peace_economic_payment_item" xml:space="preserve">
+    <value>{amount} a {country}</value>
+  </data>
+  <data name="peace_economic_payment_summary" xml:space="preserve">
+    <value>Se pagó {payments}, lo que provocó disturbios.</value>
+  </data>
+  <data name="missionary_results_all_glory_to_god" xml:space="preserve">
+    <value>Toda la gloria a Dios</value>
+  </data>
+  <data name="missionary_results_renew_independent" xml:space="preserve">
+    <value>Renovar la misión (independiente)</value>
+  </data>
+  <data name="missionary_results_renew_state_sponsored" xml:space="preserve">
+    <value>Renovar la misión (patrocinada por el Estado)</value>
+  </data>
+  <data name="war_declaration_requirements_changed" xml:space="preserve">
+    <value>Ya no se cumplen los requisitos para declarar la guerra.</value>
+  </data>
 </root>

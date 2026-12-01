@@ -1002,4 +1002,55 @@ Keď svetové napätie dosiahne 100%, spustí sa svetová vojna a resetuje sa.
   <data name="war_goal_group_count" xml:space="preserve">
     <value>{0} × {1}</value>
   </data>
+  <data name="new_game_failed" xml:space="preserve">
+    <value>Nepodarilo sa spustiť novú hru. Skúste to znova.</value>
+  </data>
+  <data name="land_of_men" xml:space="preserve">
+    <value>Krajina mužov</value>
+  </data>
+  <data name="land_of_women" xml:space="preserve">
+    <value>Krajina žien</value>
+  </data>
+  <data name="healthcare_investment_help" xml:space="preserve">
+    <value>Financovanie zdravotníctva využíva vybraný podiel denného príjmu a rozdeľuje sa medzi provincie podľa počtu obyvateľov. Nevyužité podiely sa presmerujú, keď provincia dosiahne úplné zdravotné pokrytie. Zobrazená úroveň zdravotníctva je priemer krajiny vážený počtom obyvateľov a náhľad zmeny zahŕňa denný pokles. Lepšie zdravotníctvo a infraštruktúra znižujú úmrtnosť a zvyšujú pôrodnosť; chudoba zvyšuje oboje.</value>
+  </data>
+  <data name="education_investment_help" xml:space="preserve">
+    <value>Financovanie vzdelávania využíva vybraný podiel denného príjmu a polovicu nákladov na údržbu vojenských škôl a rozdeľuje sa medzi provincie podľa počtu obyvateľov. Nevyužité podiely sa presmerujú, keď v provincii nezostanú ľudia vhodní na vzdelávanie. Financovanie posúva oprávnených ľudí na ďalšiu úroveň vzdelania; vekové obmedzenia môžu postup oddialiť a investície do vzdelávania môžu spomaliť prechod do chudobnejších spoločenských tried.</value>
+  </data>
+  <data name="independence_release_help" xml:space="preserve">
+    <value>Krajina uvedená na uvoľnenie je šablóna krajiny, ktorej provincie ovládate, okrem hlavného mesta a okupovaných provincií, a ktorá spĺňa podmienky obyvateľstva a existencie. Uvoľnením sa tieto provincie prevedú a spustí sa udalosť: môžete prijať nezávislosť alebo hrať za novú krajinu; odmietnuť a bojovať nemôžete. Automatické odtrhnutie môže nastať aj v dôsledku kultúrnej či náboženskej rozmanitosti, vysokej úrovne vojny alebo dlhu, ak je dostupná vhodná šablóna. Niektoré šablóny sa prekrývajú, takže uvoľnenie jednej môže znemožniť uvoľnenie inej.</value>
+  </data>
+  <data name="no_demands" xml:space="preserve">
+    <value>Žiadne požiadavky</value>
+  </data>
+  <data name="about_total_rank" xml:space="preserve">
+    <value>O celkovom umiestnení</value>
+  </data>
+  <data name="total_rank_help" xml:space="preserve">
+    <value>Celkové umiestnenie sčítava pozície krajiny v 13 kategóriách: obyvateľstvo, rozloha, peniaze, spoločenská trieda, armáda, námorníctvo, letectvo, vzdelanie, infraštruktúra, zdravotníctvo, neslávnosť, úroveň vojny a továrne. Vo väčšine kategórií sú vyššie hodnoty lepšie; nižšia neslávnosť a úroveň vojny sú lepšie. Najnižšie celkové umiestnenie je najlepšie a odmeňuje všestrannú silu namiesto prvenstva iba v jednej kategórii.</value>
+  </data>
+  <data name="peace_economic_demand_item" xml:space="preserve">
+    <value>{amount} od {country}</value>
+  </data>
+  <data name="peace_economic_demand_summary" xml:space="preserve">
+    <value>Požadované: {demands}.</value>
+  </data>
+  <data name="peace_economic_payment_item" xml:space="preserve">
+    <value>{amount} krajine {country}</value>
+  </data>
+  <data name="peace_economic_payment_summary" xml:space="preserve">
+    <value>Zaplatené: {payments}, čo vyvolalo nepokoje.</value>
+  </data>
+  <data name="missionary_results_all_glory_to_god" xml:space="preserve">
+    <value>Všetka sláva Bohu</value>
+  </data>
+  <data name="missionary_results_renew_independent" xml:space="preserve">
+    <value>Obnoviť misiu (nezávislá)</value>
+  </data>
+  <data name="missionary_results_renew_state_sponsored" xml:space="preserve">
+    <value>Obnoviť misiu (podporovaná štátom)</value>
+  </data>
+  <data name="war_declaration_requirements_changed" xml:space="preserve">
+    <value>Podmienky na vyhlásenie vojny už nie sú splnené.</value>
+  </data>
 </root>

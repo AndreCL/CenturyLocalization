@@ -984,4 +984,55 @@ Sobald die Weltspannung 100 % erreicht, wird ein Weltkrieg ausgelöst und der We
   <data name="war_goal_group_count" xml:space="preserve">
     <value>{0} × {1}</value>
   </data>
+  <data name="new_game_failed" xml:space="preserve">
+    <value>Ein neues Spiel konnte nicht gestartet werden. Bitte versuche es erneut.</value>
+  </data>
+  <data name="land_of_men" xml:space="preserve">
+    <value>Land der Männer</value>
+  </data>
+  <data name="land_of_women" xml:space="preserve">
+    <value>Land der Frauen</value>
+  </data>
+  <data name="healthcare_investment_help" xml:space="preserve">
+    <value>Die Gesundheitsversorgung wird mit dem ausgewählten Anteil des täglichen Einkommens finanziert und nach Bevölkerungszahl auf die Provinzen verteilt. Nicht verwendete Anteile werden umgeleitet, sobald eine Provinz vollständig versorgt ist. Der angezeigte Gesundheitswert ist der bevölkerungsgewichtete Landesdurchschnitt; die Vorschau berücksichtigt den täglichen Rückgang. Bessere Gesundheitsversorgung und Infrastruktur senken die Sterblichkeit und erhöhen die Geburtenrate; Armut verstärkt beides.</value>
+  </data>
+  <data name="education_investment_help" xml:space="preserve">
+    <value>Die Bildungsfinanzierung nutzt den ausgewählten Anteil des täglichen Einkommens sowie die Hälfte der Unterhaltskosten der Militärschulen und wird nach Bevölkerungszahl auf die Provinzen verteilt. Nicht verwendete Anteile werden umgeleitet, wenn es in einer Provinz keine förderfähigen Personen mehr gibt. Die Finanzierung bringt berechtigte Personen auf die nächste Bildungsstufe; Altersgrenzen können den Fortschritt verzögern, und Bildungsinvestitionen können den Abstieg in ärmere Gesellschaftsschichten verlangsamen.</value>
+  </data>
+  <data name="independence_release_help" xml:space="preserve">
+    <value>Ein aufgeführter Freistaat ist eine Ländervorlage, deren Provinzen du kontrollierst – ausgenommen deine Hauptstadt und besetzte Provinzen – und die die Bevölkerungs- und Existenzprüfungen besteht. Bei der Freigabe werden diese Provinzen übertragen und ein Ereignis ausgelöst: Du kannst die Unabhängigkeit akzeptieren oder das neue Land spielen; ablehnen und kämpfen kannst du nicht. Automatische Abspaltungen können bei verfügbarer Vorlage auch durch kulturelle oder religiöse Vielfalt, ein hohes Kriegsniveau oder Schulden ausgelöst werden. Manche Vorlagen überschneiden sich, sodass die Freigabe einer Vorlage eine andere unverfügbar machen kann.</value>
+  </data>
+  <data name="no_demands" xml:space="preserve">
+    <value>Keine Forderungen</value>
+  </data>
+  <data name="about_total_rank" xml:space="preserve">
+    <value>Über den Gesamtrang</value>
+  </data>
+  <data name="total_rank_help" xml:space="preserve">
+    <value>Der Gesamtrang addiert die Rangplätze eines Landes in 13 Kategorien: Bevölkerung, Fläche, Geld, Gesellschaftsschicht, Heer, Marine, Luftwaffe, Bildung, Infrastruktur, Gesundheitsversorgung, Verrufenheit, Kriegsniveau und Fabriken. In den meisten Kategorien sind höhere Werte besser; bei Verrufenheit und Kriegsniveau sind niedrigere Werte besser. Der niedrigste Gesamtrang ist der beste und belohnt vielseitige Stärke statt einer Spitzenposition in nur einer Kategorie.</value>
+  </data>
+  <data name="peace_economic_demand_item" xml:space="preserve">
+    <value>{amount} von {country}</value>
+  </data>
+  <data name="peace_economic_demand_summary" xml:space="preserve">
+    <value>{demands} gefordert.</value>
+  </data>
+  <data name="peace_economic_payment_item" xml:space="preserve">
+    <value>{amount} an {country}</value>
+  </data>
+  <data name="peace_economic_payment_summary" xml:space="preserve">
+    <value>{payments} gezahlt, was Unruhen auslöste.</value>
+  </data>
+  <data name="missionary_results_all_glory_to_god" xml:space="preserve">
+    <value>Alle Ehre sei Gott</value>
+  </data>
+  <data name="missionary_results_renew_independent" xml:space="preserve">
+    <value>Mission erneuern (unabhängig)</value>
+  </data>
+  <data name="missionary_results_renew_state_sponsored" xml:space="preserve">
+    <value>Mission erneuern (staatlich gefördert)</value>
+  </data>
+  <data name="war_declaration_requirements_changed" xml:space="preserve">
+    <value>Die Voraussetzungen für eine Kriegserklärung sind nicht mehr erfüllt.</value>
+  </data>
 </root>

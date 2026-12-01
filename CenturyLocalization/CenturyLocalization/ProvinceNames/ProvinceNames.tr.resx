@@ -1361,4 +1361,226 @@ There are any number of "resheader" rows that contain simple
   <data name="province_kawar" xml:space="preserve">
     <value>Kavar</value>
   </data>
+  <data name="province_kachin" xml:space="preserve">
+    <value>Kachin</value>
+  </data>
+  <data name="province_sagaing" xml:space="preserve">
+    <value>Sagaing</value>
+  </data>
+  <data name="province_chin" xml:space="preserve">
+    <value>Chin</value>
+  </data>
+  <data name="province_shan" xml:space="preserve">
+    <value>Shan</value>
+  </data>
+  <data name="province_mandalay" xml:space="preserve">
+    <value>Mandalay</value>
+  </data>
+  <data name="province_magwe" xml:space="preserve">
+    <value>Magwe</value>
+  </data>
+  <data name="province_rakhine" xml:space="preserve">
+    <value>Rakhine</value>
+  </data>
+  <data name="province_kayah" xml:space="preserve">
+    <value>Kayah</value>
+  </data>
+  <data name="province_bago" xml:space="preserve">
+    <value>Bago</value>
+  </data>
+  <data name="province_yangon" xml:space="preserve">
+    <value>Yangon</value>
+  </data>
+  <data name="province_kayin" xml:space="preserve">
+    <value>Kayin</value>
+  </data>
+  <data name="province_ayeyarwady" xml:space="preserve">
+    <value>Ayeyarwady</value>
+  </data>
+  <data name="province_mon" xml:space="preserve">
+    <value>Mon</value>
+  </data>
+  <data name="province_tanintharyi" xml:space="preserve">
+    <value>Tanintharyi</value>
+  </data>
+  <data name="province_alagoas" xml:space="preserve">
+    <value>Alagoas</value>
+  </data>
+  <data name="province_amapa" xml:space="preserve">
+    <value>Amapa</value>
+  </data>
+  <data name="province_distrito_federal" xml:space="preserve">
+    <value>Federal Bölge</value>
+  </data>
+  <data name="province_mato_grosso_do_sul" xml:space="preserve">
+    <value>Mato Grosso do Sul</value>
+  </data>
+  <data name="province_paraiba" xml:space="preserve">
+    <value>Paraiba</value>
+  </data>
+  <data name="province_piaui" xml:space="preserve">
+    <value>Piaui</value>
+  </data>
+  <data name="province_rio_grande_do_norte" xml:space="preserve">
+    <value>Rio Grande do Norte</value>
+  </data>
+  <data name="province_rondonia" xml:space="preserve">
+    <value>Rondonia</value>
+  </data>
+  <data name="province_roraima" xml:space="preserve">
+    <value>Roraima</value>
+  </data>
+  <data name="province_sergipe" xml:space="preserve">
+    <value>Sergipe</value>
+  </data>
+  <data name="province_tocantins" xml:space="preserve">
+    <value>Tocantins</value>
+  </data>
+  <data name="province_ngari" xml:space="preserve">
+    <value>Ngari</value>
+  </data>
+  <data name="province_nagqu" xml:space="preserve">
+    <value>Nagqu</value>
+  </data>
+  <data name="province_shigatse" xml:space="preserve">
+    <value>Shigatse</value>
+  </data>
+  <data name="province_lhasa" xml:space="preserve">
+    <value>Lhasa</value>
+  </data>
+  <data name="province_lhoka" xml:space="preserve">
+    <value>Lhoka</value>
+  </data>
+  <data name="province_nyingchi" xml:space="preserve">
+    <value>Nyingchi</value>
+  </data>
+  <data name="province_chamdo" xml:space="preserve">
+    <value>Chamdo</value>
+  </data>
+  <data name="province_chuquisaca" xml:space="preserve">
+    <value>Chuquisaca</value>
+  </data>
+  <data name="province_cochabamba" xml:space="preserve">
+    <value>Cochabamba</value>
+  </data>
+  <data name="province_la_paz" xml:space="preserve">
+    <value>La Paz</value>
+  </data>
+  <data name="province_oruro" xml:space="preserve">
+    <value>Oruro</value>
+  </data>
+  <data name="province_pando" xml:space="preserve">
+    <value>Pando</value>
+  </data>
+  <data name="province_potosi" xml:space="preserve">
+    <value>Potosi</value>
+  </data>
+  <data name="province_tarija" xml:space="preserve">
+    <value>Tarija</value>
+  </data>
+  <data name="province_abuja_federal_capital_territory" xml:space="preserve">
+    <value>Abuja Federal Başkent Bölgesi</value>
+  </data>
+  <data name="province_bauchi" xml:space="preserve">
+    <value>Bauchi</value>
+  </data>
+  <data name="province_benue" xml:space="preserve">
+    <value>Benue</value>
+  </data>
+  <data name="province_borno" xml:space="preserve">
+    <value>Borno</value>
+  </data>
+  <data name="province_edo" xml:space="preserve">
+    <value>Edo</value>
+  </data>
+  <data name="province_ekiti" xml:space="preserve">
+    <value>Ekiti</value>
+  </data>
+  <data name="province_gombe" xml:space="preserve">
+    <value>Gombe</value>
+  </data>
+  <data name="province_jigawa" xml:space="preserve">
+    <value>Jigawa</value>
+  </data>
+  <data name="province_kaduna" xml:space="preserve">
+    <value>Kaduna</value>
+  </data>
+  <data name="province_kano" xml:space="preserve">
+    <value>Kano</value>
+  </data>
+  <data name="province_katsina" xml:space="preserve">
+    <value>Katsina</value>
+  </data>
+  <data name="province_kebbi" xml:space="preserve">
+    <value>Kebbi</value>
+  </data>
+  <data name="province_kogi_north" xml:space="preserve">
+    <value>Kuzey Kogi</value>
+  </data>
+  <data name="province_kogi_south" xml:space="preserve">
+    <value>Güney Kogi</value>
+  </data>
+  <data name="province_kwara_north" xml:space="preserve">
+    <value>Kuzey Kwara</value>
+  </data>
+  <data name="province_kwara_south" xml:space="preserve">
+    <value>Güney Kwara</value>
+  </data>
+  <data name="province_nasarawa" xml:space="preserve">
+    <value>Nasarawa</value>
+  </data>
+  <data name="province_niger_state" xml:space="preserve">
+    <value>Nijer Eyaleti</value>
+  </data>
+  <data name="province_ogun" xml:space="preserve">
+    <value>Ogun</value>
+  </data>
+  <data name="province_ondo" xml:space="preserve">
+    <value>Ondo</value>
+  </data>
+  <data name="province_osun" xml:space="preserve">
+    <value>Osun</value>
+  </data>
+  <data name="province_oyo" xml:space="preserve">
+    <value>Oyo</value>
+  </data>
+  <data name="province_plateau" xml:space="preserve">
+    <value>Plateau</value>
+  </data>
+  <data name="province_sokoto" xml:space="preserve">
+    <value>Sokoto</value>
+  </data>
+  <data name="province_eastern_sahel" xml:space="preserve">
+    <value>Doğu Sahel</value>
+  </data>
+  <data name="province_western_sahel" xml:space="preserve">
+    <value>Batı Sahel</value>
+  </data>
+  <data name="province_taraba" xml:space="preserve">
+    <value>Taraba</value>
+  </data>
+  <data name="province_yobe" xml:space="preserve">
+    <value>Yobe</value>
+  </data>
+  <data name="province_zamfara" xml:space="preserve">
+    <value>Zamfara</value>
+  </data>
+  <data name="province_adamawa" xml:space="preserve">
+    <value>Adamawa</value>
+  </data>
+  <data name="province_bamum_highlands" xml:space="preserve">
+    <value>Bamum Yaylaları</value>
+  </data>
+  <data name="province_duala_coast" xml:space="preserve">
+    <value>Duala Kıyısı</value>
+  </data>
+  <data name="province_eastern_nigeria" xml:space="preserve">
+    <value>Doğu Nijerya</value>
+  </data>
+  <data name="province_niger_delta" xml:space="preserve">
+    <value>Nijer Deltası</value>
+  </data>
+  <data name="province_western_nigeria" xml:space="preserve">
+    <value>Batı Nijerya</value>
+  </data>
 </root>

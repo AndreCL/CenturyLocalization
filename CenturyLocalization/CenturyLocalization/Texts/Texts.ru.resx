@@ -989,4 +989,55 @@
   <data name="war_goal_group_count" xml:space="preserve">
     <value>{0} × {1}</value>
   </data>
+  <data name="new_game_failed" xml:space="preserve">
+    <value>Не удалось начать новую игру. Попробуйте ещё раз.</value>
+  </data>
+  <data name="land_of_men" xml:space="preserve">
+    <value>Земля мужчин</value>
+  </data>
+  <data name="land_of_women" xml:space="preserve">
+    <value>Земля женщин</value>
+  </data>
+  <data name="healthcare_investment_help" xml:space="preserve">
+    <value>Финансирование здравоохранения использует выбранную долю ежедневного дохода и распределяется между провинциями пропорционально населению. Неиспользованные средства перераспределяются, когда провинция достигает полного охвата здравоохранением. Показанный уровень здравоохранения — среднее по стране с учётом населения; предварительный просмотр изменений включает ежедневное снижение. Более высокий уровень здравоохранения и инфраструктуры снижает смертность и повышает рождаемость; бедность увеличивает оба показателя.</value>
+  </data>
+  <data name="education_investment_help" xml:space="preserve">
+    <value>Финансирование образования использует выбранную долю ежедневного дохода и половину расходов на содержание военных школ и распределяется между провинциями пропорционально населению. Неиспользованные средства перераспределяются, когда в провинции не остаётся людей, которым доступно образование. Финансирование переводит подходящих людей на следующий уровень образования; возрастные ограничения могут задержать прогресс, а вложения в образование могут замедлить переход в более бедные социальные классы.</value>
+  </data>
+  <data name="independence_release_help" xml:space="preserve">
+    <value>Страна из списка для освобождения — это шаблон страны, провинции которого вы контролируете, за исключением столицы и оккупированных провинций, и который проходит проверки населения и существования. Освобождение передаёт эти провинции и запускает событие: можно признать независимость или начать играть за новую страну; отказаться и начать войну нельзя. Автоматический распад также может произойти из-за культурного или религиозного разнообразия, высокого уровня войны или долгов, если доступен подходящий шаблон. Некоторые шаблоны пересекаются, поэтому освобождение одной страны может сделать другую недоступной.</value>
+  </data>
+  <data name="no_demands" xml:space="preserve">
+    <value>Нет требований</value>
+  </data>
+  <data name="about_total_rank" xml:space="preserve">
+    <value>Об общем рейтинге</value>
+  </data>
+  <data name="total_rank_help" xml:space="preserve">
+    <value>Общий рейтинг суммирует места страны в 13 категориях: население, площадь, деньги, социальный класс, армия, флот, авиация, образование, инфраструктура, здравоохранение, бесчестье, уровень войны и фабрики. В большинстве категорий более высокое место лучше; для бесчестья и уровня войны лучше меньшие значения. Чем ниже общий рейтинг, тем лучше: он поощряет всестороннюю силу, а не лидерство лишь в одной категории.</value>
+  </data>
+  <data name="peace_economic_demand_item" xml:space="preserve">
+    <value>{amount} от {country}</value>
+  </data>
+  <data name="peace_economic_demand_summary" xml:space="preserve">
+    <value>Потребовано: {demands}.</value>
+  </data>
+  <data name="peace_economic_payment_item" xml:space="preserve">
+    <value>{amount} стране {country}</value>
+  </data>
+  <data name="peace_economic_payment_summary" xml:space="preserve">
+    <value>Выплачено: {payments}, что вызвало беспорядки.</value>
+  </data>
+  <data name="missionary_results_all_glory_to_god" xml:space="preserve">
+    <value>Вся слава Богу</value>
+  </data>
+  <data name="missionary_results_renew_independent" xml:space="preserve">
+    <value>Продлить миссию (независимая)</value>
+  </data>
+  <data name="missionary_results_renew_state_sponsored" xml:space="preserve">
+    <value>Продлить миссию (при поддержке государства)</value>
+  </data>
+  <data name="war_declaration_requirements_changed" xml:space="preserve">
+    <value>Условия объявления войны больше не выполняются.</value>
+  </data>
 </root>

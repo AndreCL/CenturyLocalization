@@ -984,4 +984,55 @@ Wanneer de wereldspanning 100% bereikt, wordt een wereldoorlog ontketend en word
   <data name="war_goal_group_count" xml:space="preserve">
     <value>{0} × {1}</value>
   </data>
+  <data name="new_game_failed" xml:space="preserve">
+    <value>Kan geen nieuw spel starten. Probeer het opnieuw.</value>
+  </data>
+  <data name="land_of_men" xml:space="preserve">
+    <value>Land der mannen</value>
+  </data>
+  <data name="land_of_women" xml:space="preserve">
+    <value>Land der vrouwen</value>
+  </data>
+  <data name="healthcare_investment_help" xml:space="preserve">
+    <value>De gezondheidszorg wordt gefinancierd met het gekozen deel van het dagelijkse inkomen en op basis van het inwonertal over de provincies verdeeld. Ongebruikte delen worden elders ingezet zodra een provincie volledige gezondheidszorg heeft. Het getoonde gezondheidsniveau is het naar inwonertal gewogen landelijk gemiddelde; de wijzigingspreview houdt rekening met de dagelijkse daling. Betere gezondheidszorg en infrastructuur verminderen sterfte en verhogen geboorten; armoede verhoogt beide.</value>
+  </data>
+  <data name="education_investment_help" xml:space="preserve">
+    <value>Onderwijsfinanciering gebruikt het gekozen deel van het dagelijkse inkomen, plus de helft van het onderhoud van militaire scholen, en wordt op basis van inwonertal over de provincies verdeeld. Ongebruikte delen worden elders ingezet wanneer een provincie geen mensen meer heeft die onderwijs kunnen volgen. De financiering brengt geschikte inwoners naar het volgende onderwijsniveau; leeftijdsgrenzen kunnen vooruitgang uitstellen en onderwijsinvesteringen kunnen de overgang naar armere sociale klassen vertragen.</value>
+  </data>
+  <data name="independence_release_help" xml:space="preserve">
+    <value>Een land dat kan worden vrijgelaten is een landsjabloon waarvan je de provincies bezit, met uitzondering van je hoofdstad en bezette provincies, en dat voldoet aan de bevolkings- en bestaansvoorwaarden. Bij vrijlating worden die provincies overgedragen en volgt een gebeurtenis: accepteer de onafhankelijkheid of speel als het nieuwe land; weigeren en vechten kan niet. Automatische afscheidingen kunnen ook ontstaan door culturele of religieuze diversiteit, een hoog oorlogsrisico of schulden wanneer er een geschikt sjabloon beschikbaar is. Sommige sjablonen overlappen, waardoor het vrijlaten van het ene een ander onbeschikbaar kan maken.</value>
+  </data>
+  <data name="no_demands" xml:space="preserve">
+    <value>Geen eisen</value>
+  </data>
+  <data name="about_total_rank" xml:space="preserve">
+    <value>Over de totaalscore</value>
+  </data>
+  <data name="total_rank_help" xml:space="preserve">
+    <value>De totaalscore telt de rangposities van het land op in 13 categorieën: bevolking, oppervlakte, geld, sociale klasse, leger, marine, luchtmacht, onderwijs, infrastructuur, gezondheidszorg, beruchtheid, oorlogsrisico en fabrieken. Een hogere score is in de meeste categorieën beter; een lagere beruchtheid en oorlogsrisico zijn beter. De laagste totaalscore is het best en beloont brede kracht in plaats van de eerste plaats in slechts één categorie.</value>
+  </data>
+  <data name="peace_economic_demand_item" xml:space="preserve">
+    <value>{amount} van {country}</value>
+  </data>
+  <data name="peace_economic_demand_summary" xml:space="preserve">
+    <value>{demands} geëist.</value>
+  </data>
+  <data name="peace_economic_payment_item" xml:space="preserve">
+    <value>{amount} aan {country}</value>
+  </data>
+  <data name="peace_economic_payment_summary" xml:space="preserve">
+    <value>{payments} betaald, wat rellen veroorzaakte.</value>
+  </data>
+  <data name="missionary_results_all_glory_to_god" xml:space="preserve">
+    <value>Alle eer aan God</value>
+  </data>
+  <data name="missionary_results_renew_independent" xml:space="preserve">
+    <value>Missie verlengen (onafhankelijk)</value>
+  </data>
+  <data name="missionary_results_renew_state_sponsored" xml:space="preserve">
+    <value>Missie verlengen (door de staat gesteund)</value>
+  </data>
+  <data name="war_declaration_requirements_changed" xml:space="preserve">
+    <value>Er wordt niet meer voldaan aan de voorwaarden om de oorlog te verklaren.</value>
+  </data>
 </root>

@@ -982,4 +982,55 @@ Um novo ano chegou. Desejamos a vocês um feliz ano novo. Que este novo ano seja
   <data name="war_goal_group_count" xml:space="preserve">
     <value>{0} × {1}</value>
   </data>
+  <data name="new_game_failed" xml:space="preserve">
+    <value>Não foi possível iniciar um novo jogo. Tenta novamente.</value>
+  </data>
+  <data name="land_of_men" xml:space="preserve">
+    <value>Terra dos Homens</value>
+  </data>
+  <data name="land_of_women" xml:space="preserve">
+    <value>Terra das Mulheres</value>
+  </data>
+  <data name="healthcare_investment_help" xml:space="preserve">
+    <value>O financiamento da saúde usa a parcela selecionada do rendimento diário e é distribuído pelas províncias de acordo com a população. As parcelas não utilizadas são redirecionadas quando uma província atinge a cobertura de saúde total. O nível de saúde apresentado é a média nacional ponderada pela população, e a pré-visualização inclui a diminuição diária. Melhores cuidados de saúde e infraestruturas reduzem as mortes e aumentam os nascimentos; a pobreza aumenta ambos.</value>
+  </data>
+  <data name="education_investment_help" xml:space="preserve">
+    <value>O financiamento da educação usa a parcela selecionada do rendimento diário, mais metade da manutenção das escolas militares, e é distribuído pelas províncias de acordo com a população. As parcelas não utilizadas são redirecionadas quando uma província já não tem pessoas elegíveis para estudar. O financiamento faz avançar as pessoas elegíveis para o nível de ensino seguinte; os limites de idade podem adiar o progresso, e o investimento na educação pode abrandar a passagem para classes sociais mais pobres.</value>
+  </data>
+  <data name="independence_release_help" xml:space="preserve">
+    <value>Um país listado para libertação é um modelo de país cujas províncias controlas, excluindo a tua capital e as províncias ocupadas, e que cumpre os requisitos de população e existência. Ao libertá-lo, essas províncias são transferidas e é iniciado um evento: aceitar a independência ou jogar com o novo país; não podes recusar e entrar em guerra. Também podem ocorrer secessões automáticas devido à diversidade cultural ou religiosa, a um nível de guerra elevado ou a dívidas, se houver um modelo elegível. Alguns modelos sobrepõem-se, pelo que libertar um pode tornar outro indisponível.</value>
+  </data>
+  <data name="no_demands" xml:space="preserve">
+    <value>Sem exigências</value>
+  </data>
+  <data name="about_total_rank" xml:space="preserve">
+    <value>Sobre a classificação total</value>
+  </data>
+  <data name="total_rank_help" xml:space="preserve">
+    <value>A classificação total soma as posições do país em 13 categorias: população, área, dinheiro, classe social, exército, marinha, força aérea, educação, infraestruturas, saúde, infâmia, nível de guerra e fábricas. Uma classificação mais alta é melhor na maioria das categorias; menos infâmia e nível de guerra são preferíveis. A classificação total mais baixa é a melhor, recompensando a força geral em vez da liderança numa única categoria.</value>
+  </data>
+  <data name="peace_economic_demand_item" xml:space="preserve">
+    <value>{amount} de {country}</value>
+  </data>
+  <data name="peace_economic_demand_summary" xml:space="preserve">
+    <value>Exigidos {demands}.</value>
+  </data>
+  <data name="peace_economic_payment_item" xml:space="preserve">
+    <value>{amount} para {country}</value>
+  </data>
+  <data name="peace_economic_payment_summary" xml:space="preserve">
+    <value>Pagos {payments}, provocando motins.</value>
+  </data>
+  <data name="missionary_results_all_glory_to_god" xml:space="preserve">
+    <value>Toda a glória a Deus</value>
+  </data>
+  <data name="missionary_results_renew_independent" xml:space="preserve">
+    <value>Renovar a missão (independente)</value>
+  </data>
+  <data name="missionary_results_renew_state_sponsored" xml:space="preserve">
+    <value>Renovar a missão (patrocinada pelo Estado)</value>
+  </data>
+  <data name="war_declaration_requirements_changed" xml:space="preserve">
+    <value>Os requisitos para declarar guerra já não são cumpridos.</value>
+  </data>
 </root>

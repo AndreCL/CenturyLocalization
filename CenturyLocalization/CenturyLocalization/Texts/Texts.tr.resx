@@ -1003,4 +1003,55 @@
   <data name="war_goal_group_count" xml:space="preserve">
     <value>{0} × {1}</value>
   </data>
+  <data name="new_game_failed" xml:space="preserve">
+    <value>Yeni oyun başlatılamadı. Lütfen tekrar deneyin.</value>
+  </data>
+  <data name="land_of_men" xml:space="preserve">
+    <value>Erkekler Diyarı</value>
+  </data>
+  <data name="land_of_women" xml:space="preserve">
+    <value>Kadınlar Diyarı</value>
+  </data>
+  <data name="healthcare_investment_help" xml:space="preserve">
+    <value>Sağlık finansmanı, günlük gelirin seçilen payını kullanır ve eyaletlere nüfusa göre dağıtılır. Bir eyalet tam sağlık kapsamına ulaştığında kullanılmayan paylar başka yerlere aktarılır. Gösterilen sağlık düzeyi, nüfusa göre ağırlıklandırılmış ülke ortalamasıdır; değişim önizlemesi günlük düşüşü de içerir. Daha iyi sağlık hizmetleri ve altyapı ölümleri azaltıp doğumları artırır; yoksulluk her ikisini de artırır.</value>
+  </data>
+  <data name="education_investment_help" xml:space="preserve">
+    <value>Eğitim finansmanı, günlük gelirin seçilen payına askerî okul bakım masraflarının yarısını ekler ve nüfusa göre eyaletlere dağıtılır. Bir eyalette eğitim alabilecek kimse kalmadığında kullanılmayan pay başka yerlere aktarılır. Finansman, uygun kişileri bir sonraki eğitim düzeyine taşır; yaş sınırları ilerlemeyi erteleyebilir ve eğitim yatırımı daha yoksul sosyal sınıflara geçişi yavaşlatabilir.</value>
+  </data>
+  <data name="independence_release_help" xml:space="preserve">
+    <value>Listelenen bir serbest bırakma, başkentiniz ve işgal altındaki eyaletler hariç eyaletlerini kontrol ettiğiniz, nüfus ve varlık koşullarını karşılayan bir ülke şablonudur. Serbest bırakıldığında eyaletler devredilir ve bir olay başlar: bağımsızlığı kabul edebilir veya yeni ülkeyi oynayabilirsiniz; reddedip savaşamazsınız. Uygun bir şablon varsa kültürel veya dini çeşitlilik, yüksek savaş seviyesi ya da borçlar da otomatik ayrılmalara yol açabilir. Bazı şablonlar örtüşür; birini serbest bırakmak diğerini kullanılamaz hâle getirebilir.</value>
+  </data>
+  <data name="no_demands" xml:space="preserve">
+    <value>Talep yok</value>
+  </data>
+  <data name="about_total_rank" xml:space="preserve">
+    <value>Toplam sıralama hakkında</value>
+  </data>
+  <data name="total_rank_help" xml:space="preserve">
+    <value>Toplam sıralama, ülkenin 13 kategorideki sıra değerlerini toplar: nüfus, alan, para, sosyal sınıf, ordu, donanma, hava kuvvetleri, eğitim, altyapı, sağlık, kötü şöhret, savaş seviyesi ve fabrikalar. Çoğu kategoride daha yüksek değer daha iyidir; kötü şöhret ve savaş seviyesinin düşük olması tercih edilir. En düşük toplam sıra en iyisidir; tek bir kategoride liderlik yerine genel gücü ödüllendirir.</value>
+  </data>
+  <data name="peace_economic_demand_item" xml:space="preserve">
+    <value>{amount}, {country} ülkesinden</value>
+  </data>
+  <data name="peace_economic_demand_summary" xml:space="preserve">
+    <value>Talep edildi: {demands}.</value>
+  </data>
+  <data name="peace_economic_payment_item" xml:space="preserve">
+    <value>{amount}, {country} ülkesine</value>
+  </data>
+  <data name="peace_economic_payment_summary" xml:space="preserve">
+    <value>{payments} ödendi ve isyan çıktı.</value>
+  </data>
+  <data name="missionary_results_all_glory_to_god" xml:space="preserve">
+    <value>Tüm şan Tanrı&apos;ya</value>
+  </data>
+  <data name="missionary_results_renew_independent" xml:space="preserve">
+    <value>Görevi yenile (bağımsız)</value>
+  </data>
+  <data name="missionary_results_renew_state_sponsored" xml:space="preserve">
+    <value>Görevi yenile (devlet destekli)</value>
+  </data>
+  <data name="war_declaration_requirements_changed" xml:space="preserve">
+    <value>Savaş ilanı koşulları artık karşılanmıyor.</value>
+  </data>
 </root>

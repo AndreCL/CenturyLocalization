@@ -984,4 +984,55 @@
   <data name="war_goal_group_count" xml:space="preserve">
     <value>{0} × {1}</value>
   </data>
+  <data name="new_game_failed" xml:space="preserve">
+    <value>تعذّر بدء لعبة جديدة. يُرجى المحاولة مرة أخرى.</value>
+  </data>
+  <data name="land_of_men" xml:space="preserve">
+    <value>أرض الرجال</value>
+  </data>
+  <data name="land_of_women" xml:space="preserve">
+    <value>أرض النساء</value>
+  </data>
+  <data name="healthcare_investment_help" xml:space="preserve">
+    <value>يُموَّل قطاع الرعاية الصحية بالحصة المحددة من الدخل اليومي، وتُوزَّع الأموال على المقاطعات بحسب عدد السكان. وتُوجَّه الحصص غير المستخدمة إلى أماكن أخرى عندما تبلغ إحدى المقاطعات التغطية الصحية الكاملة. مستوى الرعاية الصحية المعروض هو متوسط الدولة المرجّح بالسكان، وتتضمن معاينة التغيير الانخفاض اليومي. تقلل الرعاية الصحية والبنية التحتية الأفضل الوفيات وتزيد الولادات؛ بينما يزيد الفقر كليهما.</value>
+  </data>
+  <data name="education_investment_help" xml:space="preserve">
+    <value>يستخدم تمويل التعليم الحصة المحددة من الدخل اليومي، إضافة إلى نصف تكاليف صيانة المدارس العسكرية، ويُوزَّع على المقاطعات بحسب عدد السكان. وتُوجَّه الحصص غير المستخدمة إلى أماكن أخرى عندما لا يبقى في المقاطعة أشخاص مؤهلون للتعليم. ينقل التمويل الأشخاص المؤهلين إلى المستوى التعليمي التالي؛ وقد تؤخر القيود العمرية التقدم، كما يمكن للاستثمار في التعليم إبطاء الانتقال إلى الطبقات الاجتماعية الأفقر.</value>
+  </data>
+  <data name="independence_release_help" xml:space="preserve">
+    <value>الدولة المدرجة للتحرير هي قالب دولة تسيطر على مقاطعاته، باستثناء عاصمتك والمقاطعات المحتلة، ويستوفي شروط السكان والوجود. يؤدي تحريرها إلى نقل تلك المقاطعات وبدء حدث: يمكنك قبول استقلالها أو اللعب بالدولة الجديدة؛ لا يمكنك الرفض وبدء الحرب. وقد يحدث الانفصال التلقائي أيضًا بسبب التنوع الثقافي أو الديني أو ارتفاع مستوى الحرب أو الديون عند توفر قالب مناسب. تتداخل بعض القوالب، لذا قد يجعل تحرير أحدها قالبًا آخر غير متاح.</value>
+  </data>
+  <data name="no_demands" xml:space="preserve">
+    <value>لا توجد مطالب</value>
+  </data>
+  <data name="about_total_rank" xml:space="preserve">
+    <value>حول الترتيب الإجمالي</value>
+  </data>
+  <data name="total_rank_help" xml:space="preserve">
+    <value>يجمع الترتيب الإجمالي مراكز الدولة في 13 فئة: السكان والمساحة والمال والطبقة الاجتماعية والجيش والبحرية والقوات الجوية والتعليم والبنية التحتية والرعاية الصحية والسمعة السيئة ومستوى الحرب والمصانع. تكون الدرجات الأعلى أفضل في معظم الفئات، بينما تكون السمعة السيئة ومستوى الحرب الأقل أفضل. أفضل ترتيب إجمالي هو الأقل، إذ يكافئ القوة المتوازنة بدل التفوق في فئة واحدة فقط.</value>
+  </data>
+  <data name="peace_economic_demand_item" xml:space="preserve">
+    <value>{amount} من {country}</value>
+  </data>
+  <data name="peace_economic_demand_summary" xml:space="preserve">
+    <value>طُولبت {demands}.</value>
+  </data>
+  <data name="peace_economic_payment_item" xml:space="preserve">
+    <value>{amount} إلى {country}</value>
+  </data>
+  <data name="peace_economic_payment_summary" xml:space="preserve">
+    <value>دُفعت {payments}، مما تسبب في أعمال شغب.</value>
+  </data>
+  <data name="missionary_results_all_glory_to_god" xml:space="preserve">
+    <value>كل المجد لله</value>
+  </data>
+  <data name="missionary_results_renew_independent" xml:space="preserve">
+    <value>جدد المهمة (مستقلة)</value>
+  </data>
+  <data name="missionary_results_renew_state_sponsored" xml:space="preserve">
+    <value>جدد المهمة (برعاية الدولة)</value>
+  </data>
+  <data name="war_declaration_requirements_changed" xml:space="preserve">
+    <value>لم تعد شروط إعلان الحرب مستوفاة.</value>
+  </data>
 </root>

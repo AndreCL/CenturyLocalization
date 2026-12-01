@@ -3821,5 +3821,671 @@ namespace CenturyLocalization.ProvinceNames {
                 return ResourceManager.GetString("province_kawar", resourceCulture);
             }
         }
+        /// <summary>
+        ///   Looks up a localized string similar to Kachin.
+        /// </summary>
+        internal static string province_kachin {
+            get {
+                return ResourceManager.GetString("province_kachin", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Sagaing.
+        /// </summary>
+        internal static string province_sagaing {
+            get {
+                return ResourceManager.GetString("province_sagaing", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Chin.
+        /// </summary>
+        internal static string province_chin {
+            get {
+                return ResourceManager.GetString("province_chin", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Shan.
+        /// </summary>
+        internal static string province_shan {
+            get {
+                return ResourceManager.GetString("province_shan", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Mandalay.
+        /// </summary>
+        internal static string province_mandalay {
+            get {
+                return ResourceManager.GetString("province_mandalay", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Magwe.
+        /// </summary>
+        internal static string province_magwe {
+            get {
+                return ResourceManager.GetString("province_magwe", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Rakhine.
+        /// </summary>
+        internal static string province_rakhine {
+            get {
+                return ResourceManager.GetString("province_rakhine", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Kayah.
+        /// </summary>
+        internal static string province_kayah {
+            get {
+                return ResourceManager.GetString("province_kayah", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Bago.
+        /// </summary>
+        internal static string province_bago {
+            get {
+                return ResourceManager.GetString("province_bago", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Yangon.
+        /// </summary>
+        internal static string province_yangon {
+            get {
+                return ResourceManager.GetString("province_yangon", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Kayin.
+        /// </summary>
+        internal static string province_kayin {
+            get {
+                return ResourceManager.GetString("province_kayin", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Ayeyarwady.
+        /// </summary>
+        internal static string province_ayeyarwady {
+            get {
+                return ResourceManager.GetString("province_ayeyarwady", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Mon.
+        /// </summary>
+        internal static string province_mon {
+            get {
+                return ResourceManager.GetString("province_mon", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Tanintharyi.
+        /// </summary>
+        internal static string province_tanintharyi {
+            get {
+                return ResourceManager.GetString("province_tanintharyi", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Alagoas.
+        /// </summary>
+        internal static string province_alagoas {
+            get {
+                return ResourceManager.GetString("province_alagoas", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Amapa.
+        /// </summary>
+        internal static string province_amapa {
+            get {
+                return ResourceManager.GetString("province_amapa", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Distrito Federal.
+        /// </summary>
+        internal static string province_distrito_federal {
+            get {
+                return ResourceManager.GetString("province_distrito_federal", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Mato Grosso do Sul.
+        /// </summary>
+        internal static string province_mato_grosso_do_sul {
+            get {
+                return ResourceManager.GetString("province_mato_grosso_do_sul", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Paraiba.
+        /// </summary>
+        internal static string province_paraiba {
+            get {
+                return ResourceManager.GetString("province_paraiba", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Piaui.
+        /// </summary>
+        internal static string province_piaui {
+            get {
+                return ResourceManager.GetString("province_piaui", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Rio Grande do Norte.
+        /// </summary>
+        internal static string province_rio_grande_do_norte {
+            get {
+                return ResourceManager.GetString("province_rio_grande_do_norte", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Rondonia.
+        /// </summary>
+        internal static string province_rondonia {
+            get {
+                return ResourceManager.GetString("province_rondonia", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Roraima.
+        /// </summary>
+        internal static string province_roraima {
+            get {
+                return ResourceManager.GetString("province_roraima", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Sergipe.
+        /// </summary>
+        internal static string province_sergipe {
+            get {
+                return ResourceManager.GetString("province_sergipe", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Tocantins.
+        /// </summary>
+        internal static string province_tocantins {
+            get {
+                return ResourceManager.GetString("province_tocantins", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Ngari.
+        /// </summary>
+        internal static string province_ngari {
+            get {
+                return ResourceManager.GetString("province_ngari", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Nagqu.
+        /// </summary>
+        internal static string province_nagqu {
+            get {
+                return ResourceManager.GetString("province_nagqu", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Shigatse.
+        /// </summary>
+        internal static string province_shigatse {
+            get {
+                return ResourceManager.GetString("province_shigatse", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Lhasa.
+        /// </summary>
+        internal static string province_lhasa {
+            get {
+                return ResourceManager.GetString("province_lhasa", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Lhoka.
+        /// </summary>
+        internal static string province_lhoka {
+            get {
+                return ResourceManager.GetString("province_lhoka", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Nyingchi.
+        /// </summary>
+        internal static string province_nyingchi {
+            get {
+                return ResourceManager.GetString("province_nyingchi", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Chamdo.
+        /// </summary>
+        internal static string province_chamdo {
+            get {
+                return ResourceManager.GetString("province_chamdo", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Chuquisaca.
+        /// </summary>
+        internal static string province_chuquisaca {
+            get {
+                return ResourceManager.GetString("province_chuquisaca", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Cochabamba.
+        /// </summary>
+        internal static string province_cochabamba {
+            get {
+                return ResourceManager.GetString("province_cochabamba", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to La Paz.
+        /// </summary>
+        internal static string province_la_paz {
+            get {
+                return ResourceManager.GetString("province_la_paz", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Oruro.
+        /// </summary>
+        internal static string province_oruro {
+            get {
+                return ResourceManager.GetString("province_oruro", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Pando.
+        /// </summary>
+        internal static string province_pando {
+            get {
+                return ResourceManager.GetString("province_pando", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Potosi.
+        /// </summary>
+        internal static string province_potosi {
+            get {
+                return ResourceManager.GetString("province_potosi", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Tarija.
+        /// </summary>
+        internal static string province_tarija {
+            get {
+                return ResourceManager.GetString("province_tarija", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Abuja Federal Capital Territory.
+        /// </summary>
+        internal static string province_abuja_federal_capital_territory {
+            get {
+                return ResourceManager.GetString("province_abuja_federal_capital_territory", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Bauchi.
+        /// </summary>
+        internal static string province_bauchi {
+            get {
+                return ResourceManager.GetString("province_bauchi", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Benue.
+        /// </summary>
+        internal static string province_benue {
+            get {
+                return ResourceManager.GetString("province_benue", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Borno.
+        /// </summary>
+        internal static string province_borno {
+            get {
+                return ResourceManager.GetString("province_borno", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Edo.
+        /// </summary>
+        internal static string province_edo {
+            get {
+                return ResourceManager.GetString("province_edo", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Ekiti.
+        /// </summary>
+        internal static string province_ekiti {
+            get {
+                return ResourceManager.GetString("province_ekiti", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Gombe.
+        /// </summary>
+        internal static string province_gombe {
+            get {
+                return ResourceManager.GetString("province_gombe", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Jigawa.
+        /// </summary>
+        internal static string province_jigawa {
+            get {
+                return ResourceManager.GetString("province_jigawa", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Kaduna.
+        /// </summary>
+        internal static string province_kaduna {
+            get {
+                return ResourceManager.GetString("province_kaduna", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Kano.
+        /// </summary>
+        internal static string province_kano {
+            get {
+                return ResourceManager.GetString("province_kano", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Katsina.
+        /// </summary>
+        internal static string province_katsina {
+            get {
+                return ResourceManager.GetString("province_katsina", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Kebbi.
+        /// </summary>
+        internal static string province_kebbi {
+            get {
+                return ResourceManager.GetString("province_kebbi", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Kogi North.
+        /// </summary>
+        internal static string province_kogi_north {
+            get {
+                return ResourceManager.GetString("province_kogi_north", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Kogi South.
+        /// </summary>
+        internal static string province_kogi_south {
+            get {
+                return ResourceManager.GetString("province_kogi_south", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Kwara North.
+        /// </summary>
+        internal static string province_kwara_north {
+            get {
+                return ResourceManager.GetString("province_kwara_north", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Kwara South.
+        /// </summary>
+        internal static string province_kwara_south {
+            get {
+                return ResourceManager.GetString("province_kwara_south", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Nasarawa.
+        /// </summary>
+        internal static string province_nasarawa {
+            get {
+                return ResourceManager.GetString("province_nasarawa", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Niger State.
+        /// </summary>
+        internal static string province_niger_state {
+            get {
+                return ResourceManager.GetString("province_niger_state", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Ogun.
+        /// </summary>
+        internal static string province_ogun {
+            get {
+                return ResourceManager.GetString("province_ogun", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Ondo.
+        /// </summary>
+        internal static string province_ondo {
+            get {
+                return ResourceManager.GetString("province_ondo", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Osun.
+        /// </summary>
+        internal static string province_osun {
+            get {
+                return ResourceManager.GetString("province_osun", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Oyo.
+        /// </summary>
+        internal static string province_oyo {
+            get {
+                return ResourceManager.GetString("province_oyo", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Plateau.
+        /// </summary>
+        internal static string province_plateau {
+            get {
+                return ResourceManager.GetString("province_plateau", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Sokoto.
+        /// </summary>
+        internal static string province_sokoto {
+            get {
+                return ResourceManager.GetString("province_sokoto", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Eastern Sahel.
+        /// </summary>
+        internal static string province_eastern_sahel {
+            get {
+                return ResourceManager.GetString("province_eastern_sahel", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Western Sahel.
+        /// </summary>
+        internal static string province_western_sahel {
+            get {
+                return ResourceManager.GetString("province_western_sahel", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Taraba.
+        /// </summary>
+        internal static string province_taraba {
+            get {
+                return ResourceManager.GetString("province_taraba", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Yobe.
+        /// </summary>
+        internal static string province_yobe {
+            get {
+                return ResourceManager.GetString("province_yobe", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Zamfara.
+        /// </summary>
+        internal static string province_zamfara {
+            get {
+                return ResourceManager.GetString("province_zamfara", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Adamawa.
+        /// </summary>
+        internal static string province_adamawa {
+            get {
+                return ResourceManager.GetString("province_adamawa", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Bamum Highlands.
+        /// </summary>
+        internal static string province_bamum_highlands {
+            get {
+                return ResourceManager.GetString("province_bamum_highlands", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Duala Coast.
+        /// </summary>
+        internal static string province_duala_coast {
+            get {
+                return ResourceManager.GetString("province_duala_coast", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Eastern Nigeria.
+        /// </summary>
+        internal static string province_eastern_nigeria {
+            get {
+                return ResourceManager.GetString("province_eastern_nigeria", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Niger Delta.
+        /// </summary>
+        internal static string province_niger_delta {
+            get {
+                return ResourceManager.GetString("province_niger_delta", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Western Nigeria.
+        /// </summary>
+        internal static string province_western_nigeria {
+            get {
+                return ResourceManager.GetString("province_western_nigeria", resourceCulture);
+            }
+        }
+
     }
 }

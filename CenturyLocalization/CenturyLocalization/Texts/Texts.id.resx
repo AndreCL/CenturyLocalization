@@ -984,4 +984,55 @@ Ketika Ketegangan Dunia mencapai 100%, Perang Dunia akan dipicu dan nilainya dia
   <data name="war_goal_group_count" xml:space="preserve">
     <value>{0} × {1}</value>
   </data>
+  <data name="new_game_failed" xml:space="preserve">
+    <value>Tidak dapat memulai permainan baru. Silakan coba lagi.</value>
+  </data>
+  <data name="land_of_men" xml:space="preserve">
+    <value>Negeri para pria</value>
+  </data>
+  <data name="land_of_women" xml:space="preserve">
+    <value>Negeri para wanita</value>
+  </data>
+  <data name="healthcare_investment_help" xml:space="preserve">
+    <value>Pendanaan kesehatan menggunakan bagian pendapatan harian yang dipilih dan dibagikan ke seluruh provinsi berdasarkan jumlah penduduk. Bagian yang tidak terpakai dialihkan ketika suatu provinsi telah mencapai cakupan kesehatan penuh. Tingkat kesehatan yang ditampilkan adalah rata-rata negara berbobot populasi, dan pratinjau perubahan mencakup penurunan harian. Kesehatan dan infrastruktur yang lebih baik mengurangi kematian dan meningkatkan kelahiran; kemiskinan meningkatkan keduanya.</value>
+  </data>
+  <data name="education_investment_help" xml:space="preserve">
+    <value>Pendanaan pendidikan menggunakan bagian pendapatan harian yang dipilih, ditambah setengah biaya pemeliharaan sekolah militer, lalu dibagikan ke seluruh provinsi berdasarkan jumlah penduduk. Bagian yang tidak terpakai dialihkan ketika tidak ada lagi penduduk yang memenuhi syarat untuk dididik di suatu provinsi. Pendanaan meningkatkan tingkat pendidikan penduduk yang memenuhi syarat; batas usia dapat menunda kemajuan, dan investasi pendidikan dapat memperlambat perpindahan ke kelas sosial yang lebih miskin.</value>
+  </data>
+  <data name="independence_release_help" xml:space="preserve">
+    <value>Negara yang tercantum untuk dilepaskan adalah templat negara yang provinsinya Anda kuasai, kecuali ibu kota dan provinsi yang diduduki, serta memenuhi pemeriksaan populasi dan keberadaan. Pelepasan memindahkan provinsi tersebut dan memicu peristiwa: terima kemerdekaannya atau mainkan negara baru itu; Anda tidak dapat menolak lalu berperang. Pemisahan otomatis juga dapat terjadi akibat keragaman budaya atau agama, tingkat perang yang tinggi, atau utang jika tersedia templat yang memenuhi syarat. Beberapa templat saling tumpang tindih, sehingga melepaskan satu dapat membuat templat lain tidak tersedia.</value>
+  </data>
+  <data name="no_demands" xml:space="preserve">
+    <value>Tidak ada tuntutan</value>
+  </data>
+  <data name="about_total_rank" xml:space="preserve">
+    <value>Tentang peringkat total</value>
+  </data>
+  <data name="total_rank_help" xml:space="preserve">
+    <value>Peringkat total menjumlahkan posisi peringkat negara dalam 13 kategori: populasi, luas wilayah, uang, kelas sosial, angkatan darat, angkatan laut, angkatan udara, pendidikan, infrastruktur, kesehatan, keburukan, tingkat perang, dan pabrik. Nilai kategori yang lebih tinggi lebih baik di sebagian besar kategori; tingkat keburukan dan perang yang lebih rendah lebih baik. Peringkat total terendah adalah yang terbaik, karena menghargai kekuatan menyeluruh alih-alih unggul hanya dalam satu kategori.</value>
+  </data>
+  <data name="peace_economic_demand_item" xml:space="preserve">
+    <value>{amount} dari {country}</value>
+  </data>
+  <data name="peace_economic_demand_summary" xml:space="preserve">
+    <value>Menuntut {demands}.</value>
+  </data>
+  <data name="peace_economic_payment_item" xml:space="preserve">
+    <value>{amount} kepada {country}</value>
+  </data>
+  <data name="peace_economic_payment_summary" xml:space="preserve">
+    <value>Membayar {payments}, sehingga memicu kerusuhan.</value>
+  </data>
+  <data name="missionary_results_all_glory_to_god" xml:space="preserve">
+    <value>Segala kemuliaan bagi Tuhan</value>
+  </data>
+  <data name="missionary_results_renew_independent" xml:space="preserve">
+    <value>Perbarui misi (mandiri)</value>
+  </data>
+  <data name="missionary_results_renew_state_sponsored" xml:space="preserve">
+    <value>Perbarui misi (disponsori negara)</value>
+  </data>
+  <data name="war_declaration_requirements_changed" xml:space="preserve">
+    <value>Persyaratan untuk menyatakan perang tidak lagi terpenuhi.</value>
+  </data>
 </root>
