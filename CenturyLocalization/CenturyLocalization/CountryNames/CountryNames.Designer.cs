@@ -1906,15 +1906,6 @@ namespace CenturyLocalization.CountryNames {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Wa State.
-        /// </summary>
-        internal static string wa_state {
-            get {
-                return ResourceManager.GetString("wa_state", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to Moldova.
         /// </summary>
         internal static string moldova {

@@ -163,9 +163,6 @@
   <data name="warning" xml:space="preserve">
     <value>Advarsel</value>
   </data>
-  <data name="message_delete_save" xml:space="preserve">
-    <value>Er du sikker på at du vil slette spil?</value>
-  </data>
   <data name="Instructions1" xml:space="preserve">
     <value>Vælg land</value>
   </data>
@@ -340,26 +337,11 @@
   <data name="defender_victory" xml:space="preserve">
     <value>Forsvarer sejr</value>
   </data>
-  <data name="military_loses" xml:space="preserve">
-    <value>Militær tab:</value>
-  </data>
-  <data name="civilian_loses" xml:space="preserve">
-    <value>Civile tab:</value>
-  </data>
-  <data name="equipment_loses" xml:space="preserve">
-    <value>Udstyr tab:</value>
-  </data>
   <data name="invest" xml:space="preserve">
     <value>Investere</value>
   </data>
   <data name="facebookjoin" xml:space="preserve">
     <value>Åbn facebook gruppe</value>
-  </data>
-  <data name="no_longer_exists" xml:space="preserve">
-    <value>Valgt land findes ikke længere</value>
-  </data>
-  <data name="infrastructure_decrease" xml:space="preserve">
-    <value>Infrastruktur tab:</value>
   </data>
   <data name="world_tension" xml:space="preserve">
     <value>Verdensspænding</value>
@@ -501,12 +483,6 @@ Et nyt år er over os. Vi ønsker jer et godt nytår. Må denne nye tid være fr
   <data name="a_new_nation_rises" xml:space="preserve">
     <value>En ny nation rejser sig</value>
   </data>
-  <data name="incompatible_save_deleted" xml:space="preserve">
-    <value>Uforenelig gem slettet</value>
-  </data>
-  <data name="gameover_save_deleted" xml:space="preserve">
-    <value>Spillet er slut, gem slettet</value>
-  </data>
   <data name="rank_by_score" xml:space="preserve">
     <value>Rangér efter point</value>
   </data>
@@ -551,9 +527,6 @@ Når verdensspændingen når 100 %, udløses en verdenskrig, og værdien nulstil
   </data>
   <data name="random_description" xml:space="preserve">
     <value>Spil i en tilfældigt genereret verden med tilfældige lande, krige og begivenheder</value>
-  </data>
-  <data name="war_goal_none" xml:space="preserve">
-    <value>Ingen</value>
   </data>
   <data name="war_goal_economic" xml:space="preserve">
     <value>Økonomisk</value>
@@ -1035,5 +1008,77 @@ Når verdensspændingen når 100 %, udløses en verdenskrig, og værdien nulstil
   </data>
   <data name="war_declaration_requirements_changed" xml:space="preserve">
     <value>Kravene for krigserklæring er ikke længere opfyldt.</value>
+  </data>
+  <data name="relation" xml:space="preserve">
+    <value>Forholdet til dit land</value>
+  </data>
+  <data name="allies" xml:space="preserve">
+    <value>Nære allierede</value>
+  </data>
+  <data name="contentDescriptionBattleType" xml:space="preserve">
+    <value>Ikon, der viser slagtypen: sø, luft eller land.</value>
+  </data>
+  <data name="war_loss_by_country" xml:space="preserve">
+    <value>Efter land</value>
+  </data>
+  <data name="war_loss_by_factory_type" xml:space="preserve">
+    <value>Efter fabrikstype</value>
+  </data>
+  <data name="war_loss_factory_types" xml:space="preserve">
+    <value>Fabrikstyper</value>
+  </data>
+  <data name="war_loss_all_factory_participants" xml:space="preserve">
+    <value>Se fabrikstab for alle deltagere</value>
+  </data>
+  <data name="settings_language_save_failed" xml:space="preserve">
+    <value>Det valgte sprog kunne ikke gemmes.</value>
+  </data>
+  <data name="save_load_failed" xml:space="preserve">
+    <value>Det gemte spil kunne ikke indlæses.</value>
+  </data>
+  <data name="help" xml:space="preserve">
+    <value>Hjælp</value>
+  </data>
+  <data name="filter_news" xml:space="preserve">
+    <value>Filtrer nyheder</value>
+  </data>
+  <data name="delete_save" xml:space="preserve">
+    <value>Slet spil</value>
+  </data>
+  <data name="coastal" xml:space="preserve">
+    <value>Kystnær</value>
+  </data>
+  <data name="land_battles" xml:space="preserve">
+    <value>landslag</value>
+  </data>
+  <data name="sea_battles" xml:space="preserve">
+    <value>søslag</value>
+  </data>
+  <data name="air_battles" xml:space="preserve">
+    <value>luftslag</value>
+  </data>
+  <data name="world_population_plot" xml:space="preserve">
+    <value>Graf over verdens befolkning</value>
+  </data>
+  <data name="world_area_plot" xml:space="preserve">
+    <value>Graf over verdens areal</value>
+  </data>
+  <data name="world_culture_groups_plot" xml:space="preserve">
+    <value>Graf over verdens kulturgrupper</value>
+  </data>
+  <data name="world_cultures_plot" xml:space="preserve">
+    <value>Graf over verdens kulturer</value>
+  </data>
+  <data name="world_religions_plot" xml:space="preserve">
+    <value>Graf over verdens religioner</value>
+  </data>
+  <data name="game_logo" xml:space="preserve">
+    <value>Spillets logo</value>
+  </data>
+  <data name="military_item_image" xml:space="preserve">
+    <value>Billede af den militære genstand</value>
+  </data>
+  <data name="policy" xml:space="preserve">
+    <value>Politik</value>
   </data>
 </root>

@@ -358,15 +358,6 @@ namespace CenturyLocalization.Texts {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Civilian loses:.
-        /// </summary>
-        internal static string civilian_loses {
-            get {
-                return ResourceManager.GetString("civilian_loses", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to Close.
         /// </summary>
         internal static string close {
@@ -727,15 +718,6 @@ namespace CenturyLocalization.Texts {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Equipment loses:.
-        /// </summary>
-        internal static string equipment_loses {
-            get {
-                return ResourceManager.GetString("equipment_loses", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to Text not found.
         /// </summary>
         internal static string error_string_not_found {
@@ -871,15 +853,6 @@ namespace CenturyLocalization.Texts {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Game over save deleted.
-        /// </summary>
-        internal static string gameover_save_deleted {
-            get {
-                return ResourceManager.GetString("gameover_save_deleted", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to Retrieving version.
         /// </summary>
         internal static string getversion {
@@ -952,15 +925,6 @@ namespace CenturyLocalization.Texts {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Incompatible save deleted.
-        /// </summary>
-        internal static string incompatible_save_deleted {
-            get {
-                return ResourceManager.GetString("incompatible_save_deleted", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to As one of the countries involved no longer exists, {warToRemove.Name} ended inconclusively.
         /// </summary>
         internal static string inconclusive_message {
@@ -1011,15 +975,6 @@ namespace CenturyLocalization.Texts {
         internal static string infrastructure {
             get {
                 return ResourceManager.GetString("infrastructure", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Infrastructure loss:.
-        /// </summary>
-        internal static string infrastructure_decrease {
-            get {
-                return ResourceManager.GetString("infrastructure_decrease", resourceCulture);
             }
         }
         
@@ -1330,15 +1285,6 @@ namespace CenturyLocalization.Texts {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Are you sure you want to delete this saved game?.
-        /// </summary>
-        internal static string message_delete_save {
-            get {
-                return ResourceManager.GetString("message_delete_save", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to Military.
         /// </summary>
         internal static string military {
@@ -1362,15 +1308,6 @@ namespace CenturyLocalization.Texts {
         internal static string military_expenses {
             get {
                 return ResourceManager.GetString("military_expenses", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Military loses:.
-        /// </summary>
-        internal static string military_loses {
-            get {
-                return ResourceManager.GetString("military_loses", resourceCulture);
             }
         }
         
@@ -1616,15 +1553,6 @@ namespace CenturyLocalization.Texts {
         internal static string no_ai_war {
             get {
                 return ResourceManager.GetString("no_ai_war", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Selected country no longer exists.
-        /// </summary>
-        internal static string no_longer_exists {
-            get {
-                return ResourceManager.GetString("no_longer_exists", resourceCulture);
             }
         }
         
@@ -2529,15 +2457,6 @@ namespace CenturyLocalization.Texts {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to None.
-        /// </summary>
-        internal static string war_goal_none {
-            get {
-                return ResourceManager.GetString("war_goal_none", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to Release country.
         /// </summary>
         internal static string war_goal_release_country {
@@ -2890,6 +2809,222 @@ namespace CenturyLocalization.Texts {
         internal static string war_declaration_requirements_changed {
             get {
                 return ResourceManager.GetString("war_declaration_requirements_changed", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Relation towards your country.
+        /// </summary>
+        internal static string relation {
+            get {
+                return ResourceManager.GetString("relation", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Close allies.
+        /// </summary>
+        internal static string allies {
+            get {
+                return ResourceManager.GetString("allies", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Icon representing the battle type. Sea, air or land..
+        /// </summary>
+        internal static string contentDescriptionBattleType {
+            get {
+                return ResourceManager.GetString("contentDescriptionBattleType", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to By country.
+        /// </summary>
+        internal static string war_loss_by_country {
+            get {
+                return ResourceManager.GetString("war_loss_by_country", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to By factory type.
+        /// </summary>
+        internal static string war_loss_by_factory_type {
+            get {
+                return ResourceManager.GetString("war_loss_by_factory_type", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Factory types.
+        /// </summary>
+        internal static string war_loss_factory_types {
+            get {
+                return ResourceManager.GetString("war_loss_factory_types", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to View factory losses for all participants.
+        /// </summary>
+        internal static string war_loss_all_factory_participants {
+            get {
+                return ResourceManager.GetString("war_loss_all_factory_participants", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Failed to save selected language..
+        /// </summary>
+        internal static string settings_language_save_failed {
+            get {
+                return ResourceManager.GetString("settings_language_save_failed", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Could not load the saved game..
+        /// </summary>
+        internal static string save_load_failed {
+            get {
+                return ResourceManager.GetString("save_load_failed", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Help.
+        /// </summary>
+        internal static string help {
+            get {
+                return ResourceManager.GetString("help", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to filter news.
+        /// </summary>
+        internal static string filter_news {
+            get {
+                return ResourceManager.GetString("filter_news", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Delete save.
+        /// </summary>
+        internal static string delete_save {
+            get {
+                return ResourceManager.GetString("delete_save", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Coastal.
+        /// </summary>
+        internal static string coastal {
+            get {
+                return ResourceManager.GetString("coastal", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to land battles.
+        /// </summary>
+        internal static string land_battles {
+            get {
+                return ResourceManager.GetString("land_battles", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to sea battles.
+        /// </summary>
+        internal static string sea_battles {
+            get {
+                return ResourceManager.GetString("sea_battles", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to air battles.
+        /// </summary>
+        internal static string air_battles {
+            get {
+                return ResourceManager.GetString("air_battles", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to World population plot.
+        /// </summary>
+        internal static string world_population_plot {
+            get {
+                return ResourceManager.GetString("world_population_plot", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to World area plot.
+        /// </summary>
+        internal static string world_area_plot {
+            get {
+                return ResourceManager.GetString("world_area_plot", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to World culture groups plot.
+        /// </summary>
+        internal static string world_culture_groups_plot {
+            get {
+                return ResourceManager.GetString("world_culture_groups_plot", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to World cultures plot.
+        /// </summary>
+        internal static string world_cultures_plot {
+            get {
+                return ResourceManager.GetString("world_cultures_plot", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to World religions plot.
+        /// </summary>
+        internal static string world_religions_plot {
+            get {
+                return ResourceManager.GetString("world_religions_plot", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Game logo.
+        /// </summary>
+        internal static string game_logo {
+            get {
+                return ResourceManager.GetString("game_logo", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Image of the military item.
+        /// </summary>
+        internal static string military_item_image {
+            get {
+                return ResourceManager.GetString("military_item_image", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Policy.
+        /// </summary>
+        internal static string policy {
+            get {
+                return ResourceManager.GetString("policy", resourceCulture);
             }
         }
 

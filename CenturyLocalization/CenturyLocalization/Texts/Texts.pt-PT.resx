@@ -172,9 +172,6 @@
   <data name="warning" xml:space="preserve">
     <value>Atenção</value>
   </data>
-  <data name="message_delete_save" xml:space="preserve">
-    <value>Tem certeza de que deseja apagar este save?</value>
-  </data>
   <data name="Instructions1" xml:space="preserve">
     <value>Escolha um país</value>
   </data>
@@ -346,21 +343,6 @@
   <data name="defender_victory" xml:space="preserve">
     <value>Vitória dos Defensores</value>
   </data>
-  <data name="no_longer_exists" xml:space="preserve">
-    <value>a Nação selecionada não existe mais</value>
-  </data>
-  <data name="military_loses" xml:space="preserve">
-    <value>Baixas:</value>
-  </data>
-  <data name="civilian_loses" xml:space="preserve">
-    <value>Mortes Civis:</value>
-  </data>
-  <data name="equipment_loses" xml:space="preserve">
-    <value>Equipamentos destruídos:</value>
-  </data>
-  <data name="infrastructure_decrease" xml:space="preserve">
-    <value>Perda de Infraestrutura:</value>
-  </data>
   <data name="invest" xml:space="preserve">
     <value>Investir</value>
   </data>
@@ -504,12 +486,6 @@ Um novo ano chegou. Desejamos a vocês um feliz ano novo. Que este novo ano seja
   <data name="a_new_nation_rises" xml:space="preserve">
     <value>Nasce uma Nação</value>
   </data>
-  <data name="incompatible_save_deleted" xml:space="preserve">
-    <value>Save incompatível excluído</value>
-  </data>
-  <data name="gameover_save_deleted" xml:space="preserve">
-    <value>Save de Fim de Jogo excluído</value>
-  </data>
   <data name="rank_by_score" xml:space="preserve">
     <value>Classificar por Pontuação</value>
   </data>
@@ -551,9 +527,6 @@ Um novo ano chegou. Desejamos a vocês um feliz ano novo. Que este novo ano seja
   </data>
   <data name="random_description" xml:space="preserve">
     <value>Jogue em um mundo gerado aleatoriamente com países, guerras e eventos aleatórios</value>
-  </data>
-  <data name="war_goal_none" xml:space="preserve">
-    <value>Nenhum</value>
   </data>
   <data name="war_goal_economic" xml:space="preserve">
     <value>Económico</value>
@@ -1032,5 +1005,77 @@ Um novo ano chegou. Desejamos a vocês um feliz ano novo. Que este novo ano seja
   </data>
   <data name="war_declaration_requirements_changed" xml:space="preserve">
     <value>Os requisitos para declarar guerra já não são cumpridos.</value>
+  </data>
+  <data name="relation" xml:space="preserve">
+    <value>Relação com o teu país</value>
+  </data>
+  <data name="allies" xml:space="preserve">
+    <value>Aliados próximos</value>
+  </data>
+  <data name="contentDescriptionBattleType" xml:space="preserve">
+    <value>Ícone que representa o tipo de batalha: naval, aérea ou terrestre.</value>
+  </data>
+  <data name="war_loss_by_country" xml:space="preserve">
+    <value>Por país</value>
+  </data>
+  <data name="war_loss_by_factory_type" xml:space="preserve">
+    <value>Por tipo de fábrica</value>
+  </data>
+  <data name="war_loss_factory_types" xml:space="preserve">
+    <value>Tipos de fábrica</value>
+  </data>
+  <data name="war_loss_all_factory_participants" xml:space="preserve">
+    <value>Ver perdas de fábricas de todos os participantes</value>
+  </data>
+  <data name="settings_language_save_failed" xml:space="preserve">
+    <value>Falha ao guardar o idioma selecionado.</value>
+  </data>
+  <data name="save_load_failed" xml:space="preserve">
+    <value>Não foi possível carregar o jogo guardado.</value>
+  </data>
+  <data name="help" xml:space="preserve">
+    <value>Ajuda</value>
+  </data>
+  <data name="filter_news" xml:space="preserve">
+    <value>filtrar notícias</value>
+  </data>
+  <data name="delete_save" xml:space="preserve">
+    <value>Eliminar jogo guardado</value>
+  </data>
+  <data name="coastal" xml:space="preserve">
+    <value>Costeiro</value>
+  </data>
+  <data name="land_battles" xml:space="preserve">
+    <value>batalhas terrestres</value>
+  </data>
+  <data name="sea_battles" xml:space="preserve">
+    <value>batalhas navais</value>
+  </data>
+  <data name="air_battles" xml:space="preserve">
+    <value>batalhas aéreas</value>
+  </data>
+  <data name="world_population_plot" xml:space="preserve">
+    <value>Gráfico da população mundial</value>
+  </data>
+  <data name="world_area_plot" xml:space="preserve">
+    <value>Gráfico da área mundial</value>
+  </data>
+  <data name="world_culture_groups_plot" xml:space="preserve">
+    <value>Gráfico dos grupos culturais do mundo</value>
+  </data>
+  <data name="world_cultures_plot" xml:space="preserve">
+    <value>Gráfico das culturas do mundo</value>
+  </data>
+  <data name="world_religions_plot" xml:space="preserve">
+    <value>Gráfico das religiões do mundo</value>
+  </data>
+  <data name="game_logo" xml:space="preserve">
+    <value>Logótipo do jogo</value>
+  </data>
+  <data name="military_item_image" xml:space="preserve">
+    <value>Imagem do item militar</value>
+  </data>
+  <data name="policy" xml:space="preserve">
+    <value>Política</value>
   </data>
 </root>

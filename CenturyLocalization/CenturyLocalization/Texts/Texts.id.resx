@@ -165,9 +165,6 @@
   <data name="warning" xml:space="preserve">
     <value>Peringatan</value>
   </data>
-  <data name="message_delete_save" xml:space="preserve">
-    <value>Apakah Anda Yakin Ingin Menghapus Game Tersimpan Ini?</value>
-  </data>
   <data name="Instructions1" xml:space="preserve">
     <value>Pilih Sebuah Negara</value>
   </data>
@@ -339,21 +336,6 @@
   <data name="defender_victory" xml:space="preserve">
     <value>Kemenangan Pelindung</value>
   </data>
-  <data name="no_longer_exists" xml:space="preserve">
-    <value>Negara yang Dipilih Tidak Ada Lagi</value>
-  </data>
-  <data name="military_loses" xml:space="preserve">
-    <value>Kerugian Militer:</value>
-  </data>
-  <data name="civilian_loses" xml:space="preserve">
-    <value>Kerugian Warga Sipil: </value>
-  </data>
-  <data name="equipment_loses" xml:space="preserve">
-    <value>Kerugian Peralatan:</value>
-  </data>
-  <data name="infrastructure_decrease" xml:space="preserve">
-    <value>Kerugian Infrastruktur:</value>
-  </data>
   <data name="invest" xml:space="preserve">
     <value>Menginvestasikan</value>
   </data>
@@ -500,12 +482,6 @@ Tahun baru telah tiba. Kami mengucapkan selamat tahun baru. Semoga waktu baru in
   <data name="a_new_nation_rises" xml:space="preserve">
     <value>Sebuah negara baru bangkit</value>
   </data>
-  <data name="incompatible_save_deleted" xml:space="preserve">
-    <value>Simpanan tidak kompatibel dihapus</value>
-  </data>
-  <data name="gameover_save_deleted" xml:space="preserve">
-    <value>Permainan berakhir, simpanan dihapus</value>
-  </data>
   <data name="rank_by_score" xml:space="preserve">
     <value>Peringkat berdasarkan skor</value>
   </data>
@@ -550,9 +526,6 @@ Ketika Ketegangan Dunia mencapai 100%, Perang Dunia akan dipicu dan nilainya dia
   </data>
   <data name="random_description" xml:space="preserve">
     <value>Mainkan di dunia yang dihasilkan secara acak dengan negara, perang, dan peristiwa acak</value>
-  </data>
-  <data name="war_goal_none" xml:space="preserve">
-    <value>Tidak ada</value>
   </data>
   <data name="war_goal_economic" xml:space="preserve">
     <value>Ekonomi</value>
@@ -1034,5 +1007,77 @@ Ketika Ketegangan Dunia mencapai 100%, Perang Dunia akan dipicu dan nilainya dia
   </data>
   <data name="war_declaration_requirements_changed" xml:space="preserve">
     <value>Persyaratan untuk menyatakan perang tidak lagi terpenuhi.</value>
+  </data>
+  <data name="relation" xml:space="preserve">
+    <value>Hubungan dengan negara Anda</value>
+  </data>
+  <data name="allies" xml:space="preserve">
+    <value>Sekutu dekat</value>
+  </data>
+  <data name="contentDescriptionBattleType" xml:space="preserve">
+    <value>Ikon yang menunjukkan jenis pertempuran: laut, udara, atau darat.</value>
+  </data>
+  <data name="war_loss_by_country" xml:space="preserve">
+    <value>Berdasarkan negara</value>
+  </data>
+  <data name="war_loss_by_factory_type" xml:space="preserve">
+    <value>Berdasarkan jenis pabrik</value>
+  </data>
+  <data name="war_loss_factory_types" xml:space="preserve">
+    <value>Jenis pabrik</value>
+  </data>
+  <data name="war_loss_all_factory_participants" xml:space="preserve">
+    <value>Lihat kerugian pabrik semua peserta</value>
+  </data>
+  <data name="settings_language_save_failed" xml:space="preserve">
+    <value>Gagal menyimpan bahasa yang dipilih.</value>
+  </data>
+  <data name="save_load_failed" xml:space="preserve">
+    <value>Tidak dapat memuat permainan tersimpan.</value>
+  </data>
+  <data name="help" xml:space="preserve">
+    <value>Bantuan</value>
+  </data>
+  <data name="filter_news" xml:space="preserve">
+    <value>filter berita</value>
+  </data>
+  <data name="delete_save" xml:space="preserve">
+    <value>Hapus simpanan</value>
+  </data>
+  <data name="coastal" xml:space="preserve">
+    <value>Pesisir</value>
+  </data>
+  <data name="land_battles" xml:space="preserve">
+    <value>pertempuran darat</value>
+  </data>
+  <data name="sea_battles" xml:space="preserve">
+    <value>pertempuran laut</value>
+  </data>
+  <data name="air_battles" xml:space="preserve">
+    <value>pertempuran udara</value>
+  </data>
+  <data name="world_population_plot" xml:space="preserve">
+    <value>Grafik populasi dunia</value>
+  </data>
+  <data name="world_area_plot" xml:space="preserve">
+    <value>Grafik luas wilayah dunia</value>
+  </data>
+  <data name="world_culture_groups_plot" xml:space="preserve">
+    <value>Grafik kelompok budaya dunia</value>
+  </data>
+  <data name="world_cultures_plot" xml:space="preserve">
+    <value>Grafik budaya dunia</value>
+  </data>
+  <data name="world_religions_plot" xml:space="preserve">
+    <value>Grafik agama dunia</value>
+  </data>
+  <data name="game_logo" xml:space="preserve">
+    <value>Logo permainan</value>
+  </data>
+  <data name="military_item_image" xml:space="preserve">
+    <value>Gambar perlengkapan militer</value>
+  </data>
+  <data name="policy" xml:space="preserve">
+    <value>Kebijakan</value>
   </data>
 </root>

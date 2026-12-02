@@ -234,9 +234,6 @@ There are any number of "resheader" rows that contain simple
     <value>Bismarck Archipelago</value>
     <comment>The German-ruled islands of New Britain and New Ireland. Historical name.</comment>
   </data>
-  <data name="province_bolivia" xml:space="preserve">
-    <value>Bolivia</value>
-  </data>
   <data name="province_bombay" xml:space="preserve">
     <value>Bombay</value>
   </data>
@@ -257,10 +254,6 @@ There are any number of "resheader" rows that contain simple
   </data>
   <data name="province_bulgaria" xml:space="preserve">
     <value>Bulgaria</value>
-  </data>
-  <data name="province_burma" xml:space="preserve">
-    <value>Burma</value>
-    <comment>The name of the country around 1900 (British Burma). Use the historical form in your language.</comment>
   </data>
   <data name="province_cabinda" xml:space="preserve">
     <value>Cabinda</value>
@@ -314,9 +307,6 @@ There are any number of "resheader" rows that contain simple
   </data>
   <data name="province_chile" xml:space="preserve">
     <value>Chile</value>
-  </data>
-  <data name="province_colombia" xml:space="preserve">
-    <value>Colombia</value>
   </data>
   <data name="province_cordoba" xml:space="preserve">
     <value>Cordoba</value>
@@ -609,10 +599,6 @@ There are any number of "resheader" rows that contain simple
   <data name="province_ivory_coast" xml:space="preserve">
     <value>Ivory Coast</value>
   </data>
-  <data name="province_jammu_and_kashmir" xml:space="preserve">
-    <value>Jammu and Kashmir</value>
-    <comment>The princely state of Jammu and Kashmir around 1900.</comment>
-  </data>
   <data name="province_japan" xml:space="preserve">
     <value>Japan</value>
   </data>
@@ -667,10 +653,6 @@ There are any number of "resheader" rows that contain simple
   </data>
   <data name="province_kordofan" xml:space="preserve">
     <value>Kordofan</value>
-  </data>
-  <data name="province_korea" xml:space="preserve">
-    <value>Korea</value>
-    <comment>The Korean Empire around 1900.</comment>
   </data>
   <data name="province_kosovo" xml:space="preserve">
     <value>Kosovo</value>
@@ -910,14 +892,6 @@ There are any number of "resheader" rows that contain simple
   <data name="province_orissa" xml:space="preserve">
     <value>Orissa</value>
   </data>
-  <data name="province_ottoman_arabia" xml:space="preserve">
-    <value>Ottoman Arabia</value>
-    <comment>The Ottoman provinces of western and southern Arabia (Hejaz and Yemen) around 1900. Descriptive name.</comment>
-  </data>
-  <data name="province_ottoman_macedonia" xml:space="preserve">
-    <value>Ottoman Macedonia</value>
-    <comment>The historical region of Macedonia under Ottoman rule around 1900. Neutral geographic and historical name; the usual form of Macedonia in your language.</comment>
-  </data>
   <data name="province_pacific_northwest" xml:space="preserve">
     <value>Pacific Northwest</value>
     <comment>Descriptive name of a region: translate the geographic words (north, south, central and so on); keep proper names as they are usually written in your language.</comment>
@@ -1071,9 +1045,6 @@ There are any number of "resheader" rows that contain simple
   <data name="province_slovenia" xml:space="preserve">
     <value>Slovenia</value>
   </data>
-  <data name="province_sokoto_caliphate" xml:space="preserve">
-    <value>Sokoto Caliphate</value>
-  </data>
   <data name="province_south_atlantic" xml:space="preserve">
     <value>South Atlantic</value>
     <comment>Descriptive name of a region: translate the geographic words (north, south, central and so on); keep proper names as they are usually written in your language.</comment>
@@ -1101,10 +1072,6 @@ There are any number of "resheader" rows that contain simple
   <data name="province_southern_mexico" xml:space="preserve">
     <value>Southern Mexico</value>
     <comment>Descriptive name of a region: translate the geographic words (north, south, central and so on); keep proper names as they are usually written in your language.</comment>
-  </data>
-  <data name="province_southern_nigeria" xml:space="preserve">
-    <value>Southern Nigeria</value>
-    <comment>The British protectorate of Southern Nigeria around 1900. Historical name.</comment>
   </data>
   <data name="province_southern_patagonia" xml:space="preserve">
     <value>Southern Patagonia</value>
@@ -1161,10 +1128,6 @@ There are any number of "resheader" rows that contain simple
   </data>
   <data name="province_tibesti" xml:space="preserve">
     <value>Tibesti</value>
-  </data>
-  <data name="province_tibet" xml:space="preserve">
-    <value>Tibet</value>
-    <comment>The region of Tibet around 1900.</comment>
   </data>
   <data name="province_togo" xml:space="preserve">
     <value>Togo</value>
@@ -1281,9 +1244,6 @@ There are any number of "resheader" rows that contain simple
   <data name="province_yenisei" xml:space="preserve">
     <value>Yenisei</value>
   </data>
-  <data name="province_yorubaland" xml:space="preserve">
-    <value>Yorubaland</value>
-  </data>
   <data name="province_yucatan" xml:space="preserve">
     <value>Yucatan</value>
   </data>
@@ -1319,10 +1279,6 @@ There are any number of "resheader" rows that contain simple
     <value>Hong Kong</value>
     <comment>The British colony of Hong Kong on the south coast of China</comment>
   </data>
-  <data name="province_bolivia_lowlands" xml:space="preserve">
-    <value>Bolivia Lowlands</value>
-    <comment>The eastern lowlands of Bolivia (Santa Cruz, Beni and Pando); the rest of the country is the province Bolivia</comment>
-  </data>
   <data name="province_chile_north" xml:space="preserve">
     <value>Chile North</value>
     <comment>The north of Chile (Tarapaca, Antofagasta, Atacama and Coquimbo); the middle of the country is the province Chile</comment>
@@ -1330,18 +1286,6 @@ There are any number of "resheader" rows that contain simple
   <data name="province_chile_south" xml:space="preserve">
     <value>Chile South</value>
     <comment>The south of Chile (from the Araucania to Tierra del Fuego)</comment>
-  </data>
-  <data name="province_peru_highlands" xml:space="preserve">
-    <value>Peru Highlands</value>
-    <comment>The Andes and the Amazon of Peru; the coast with Lima is the province Peru</comment>
-  </data>
-  <data name="province_colombia_llanos" xml:space="preserve">
-    <value>Colombia Llanos</value>
-    <comment>The plains and the Amazon east of the Andes in Colombia; the rest of the country is the province Colombia</comment>
-  </data>
-  <data name="province_venezuela_interior" xml:space="preserve">
-    <value>Venezuela Interior</value>
-    <comment>The Llanos and Guayana of Venezuela south of the Orinoco; the coast with Caracas is the province Venezuela</comment>
   </data>
   <data name="province_vardar_macedonia" xml:space="preserve">
     <value>Vardar Macedonia</value>
@@ -1458,18 +1402,6 @@ There are any number of "resheader" rows that contain simple
   <data name="province_southern_cameroons" xml:space="preserve">
     <value>Southern Cameroons</value>
     <comment>The English-speaking west of the former Kamerun</comment>
-  </data>
-  <data name="province_chin_hills" xml:space="preserve">
-    <value>Chin Hills</value>
-    <comment>The Chin Hills in the west of Burma</comment>
-  </data>
-  <data name="province_karen_state" xml:space="preserve">
-    <value>Karen State</value>
-    <comment>The Karen (Kayin) land in the east of Burma, on the border with Thailand</comment>
-  </data>
-  <data name="province_wa_states" xml:space="preserve">
-    <value>Wa States</value>
-    <comment>The hills of the Wa people in the north-east of Burma, on the border with China</comment>
   </data>
   <data name="province_bessarabia" xml:space="preserve">
     <value>Bessarabia</value>

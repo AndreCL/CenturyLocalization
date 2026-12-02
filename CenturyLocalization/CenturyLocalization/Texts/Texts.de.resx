@@ -165,9 +165,6 @@
   <data name="warning" xml:space="preserve">
     <value>Warnung</value>
   </data>
-  <data name="message_delete_save" xml:space="preserve">
-    <value>Bist du dir sicher dieses gespeicherte Spiel zu löschen?</value>
-  </data>
   <data name="Instructions1" xml:space="preserve">
     <value>Wähle ein Land</value>
   </data>
@@ -339,21 +336,6 @@
   <data name="defender_victory" xml:space="preserve">
     <value>Sieg der Verteidiger</value>
   </data>
-  <data name="no_longer_exists" xml:space="preserve">
-    <value>Die ausgewählte Nation existiert nicht mehr</value>
-  </data>
-  <data name="military_loses" xml:space="preserve">
-    <value>Militärische Verluste:</value>
-  </data>
-  <data name="civilian_loses" xml:space="preserve">
-    <value>Zivile Verluste:</value>
-  </data>
-  <data name="equipment_loses" xml:space="preserve">
-    <value>Ausrüstungsverluste:</value>
-  </data>
-  <data name="infrastructure_decrease" xml:space="preserve">
-    <value>Vernichtete Infrastruktur:</value>
-  </data>
   <data name="invest" xml:space="preserve">
     <value>Investieren</value>
   </data>
@@ -500,12 +482,6 @@ Ein neues Jahr steht bevor. Wir wünschen Ihnen ein frohes neues Jahr. Möge die
   <data name="a_new_nation_rises" xml:space="preserve">
     <value>Eine neue Nation erhebt sich</value>
   </data>
-  <data name="incompatible_save_deleted" xml:space="preserve">
-    <value>Inkompatibler Speicherstand gelöscht</value>
-  </data>
-  <data name="gameover_save_deleted" xml:space="preserve">
-    <value>Spiel vorbei, Speicherstand gelöscht</value>
-  </data>
   <data name="rank_by_score" xml:space="preserve">
     <value>Nach Punktzahl ordnen</value>
   </data>
@@ -550,9 +526,6 @@ Sobald die Weltspannung 100 % erreicht, wird ein Weltkrieg ausgelöst und der We
   </data>
   <data name="random_description" xml:space="preserve">
     <value>Spiele in einer zufällig generierten Welt mit zufälligen Ländern, Kriegen und Ereignissen</value>
-  </data>
-  <data name="war_goal_none" xml:space="preserve">
-    <value>Keines</value>
   </data>
   <data name="war_goal_economic" xml:space="preserve">
     <value>Wirtschaftlich</value>
@@ -1034,5 +1007,77 @@ Sobald die Weltspannung 100 % erreicht, wird ein Weltkrieg ausgelöst und der We
   </data>
   <data name="war_declaration_requirements_changed" xml:space="preserve">
     <value>Die Voraussetzungen für eine Kriegserklärung sind nicht mehr erfüllt.</value>
+  </data>
+  <data name="relation" xml:space="preserve">
+    <value>Beziehung zu deinem Land</value>
+  </data>
+  <data name="allies" xml:space="preserve">
+    <value>Enge Verbündete</value>
+  </data>
+  <data name="contentDescriptionBattleType" xml:space="preserve">
+    <value>Symbol für die Art der Schlacht: See, Luft oder Land.</value>
+  </data>
+  <data name="war_loss_by_country" xml:space="preserve">
+    <value>Nach Land</value>
+  </data>
+  <data name="war_loss_by_factory_type" xml:space="preserve">
+    <value>Nach Fabriktyp</value>
+  </data>
+  <data name="war_loss_factory_types" xml:space="preserve">
+    <value>Fabriktypen</value>
+  </data>
+  <data name="war_loss_all_factory_participants" xml:space="preserve">
+    <value>Fabrikverluste aller Teilnehmer anzeigen</value>
+  </data>
+  <data name="settings_language_save_failed" xml:space="preserve">
+    <value>Die ausgewählte Sprache konnte nicht gespeichert werden.</value>
+  </data>
+  <data name="save_load_failed" xml:space="preserve">
+    <value>Der Spielstand konnte nicht geladen werden.</value>
+  </data>
+  <data name="help" xml:space="preserve">
+    <value>Hilfe</value>
+  </data>
+  <data name="filter_news" xml:space="preserve">
+    <value>Nachrichten filtern</value>
+  </data>
+  <data name="delete_save" xml:space="preserve">
+    <value>Spielstand löschen</value>
+  </data>
+  <data name="coastal" xml:space="preserve">
+    <value>Küste</value>
+  </data>
+  <data name="land_battles" xml:space="preserve">
+    <value>Landkämpfe</value>
+  </data>
+  <data name="sea_battles" xml:space="preserve">
+    <value>Seeschlachten</value>
+  </data>
+  <data name="air_battles" xml:space="preserve">
+    <value>Luftkämpfe</value>
+  </data>
+  <data name="world_population_plot" xml:space="preserve">
+    <value>Diagramm der Weltbevölkerung</value>
+  </data>
+  <data name="world_area_plot" xml:space="preserve">
+    <value>Diagramm der Weltfläche</value>
+  </data>
+  <data name="world_culture_groups_plot" xml:space="preserve">
+    <value>Diagramm der Kulturgruppen der Welt</value>
+  </data>
+  <data name="world_cultures_plot" xml:space="preserve">
+    <value>Diagramm der Kulturen der Welt</value>
+  </data>
+  <data name="world_religions_plot" xml:space="preserve">
+    <value>Diagramm der Weltreligionen</value>
+  </data>
+  <data name="game_logo" xml:space="preserve">
+    <value>Spiellogo</value>
+  </data>
+  <data name="military_item_image" xml:space="preserve">
+    <value>Bild des Militärobjekts</value>
+  </data>
+  <data name="policy" xml:space="preserve">
+    <value>Politik</value>
   </data>
 </root>

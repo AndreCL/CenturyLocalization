@@ -466,15 +466,6 @@ namespace CenturyLocalization.ProvinceNames {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Bolivia.
-        /// </summary>
-        internal static string province_bolivia {
-            get {
-                return ResourceManager.GetString("province_bolivia", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to Bombay.
         /// </summary>
         internal static string province_bombay {
@@ -534,15 +525,6 @@ namespace CenturyLocalization.ProvinceNames {
         internal static string province_bulgaria {
             get {
                 return ResourceManager.GetString("province_bulgaria", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Burma.
-        /// </summary>
-        internal static string province_burma {
-            get {
-                return ResourceManager.GetString("province_burma", resourceCulture);
             }
         }
         
@@ -678,15 +660,6 @@ namespace CenturyLocalization.ProvinceNames {
         internal static string province_chile {
             get {
                 return ResourceManager.GetString("province_chile", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Colombia.
-        /// </summary>
-        internal static string province_colombia {
-            get {
-                return ResourceManager.GetString("province_colombia", resourceCulture);
             }
         }
         
@@ -1447,15 +1420,6 @@ namespace CenturyLocalization.ProvinceNames {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Jammu and Kashmir.
-        /// </summary>
-        internal static string province_jammu_and_kashmir {
-            get {
-                return ResourceManager.GetString("province_jammu_and_kashmir", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to Japan.
         /// </summary>
         internal static string province_japan {
@@ -1596,15 +1560,6 @@ namespace CenturyLocalization.ProvinceNames {
         internal static string province_kordofan {
             get {
                 return ResourceManager.GetString("province_kordofan", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Korea.
-        /// </summary>
-        internal static string province_korea {
-            get {
-                return ResourceManager.GetString("province_korea", resourceCulture);
             }
         }
         
@@ -2230,24 +2185,6 @@ namespace CenturyLocalization.ProvinceNames {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Ottoman Arabia.
-        /// </summary>
-        internal static string province_ottoman_arabia {
-            get {
-                return ResourceManager.GetString("province_ottoman_arabia", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Ottoman Macedonia.
-        /// </summary>
-        internal static string province_ottoman_macedonia {
-            get {
-                return ResourceManager.GetString("province_ottoman_macedonia", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to Pacific Northwest.
         /// </summary>
         internal static string province_pacific_northwest {
@@ -2662,15 +2599,6 @@ namespace CenturyLocalization.ProvinceNames {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Sokoto Caliphate.
-        /// </summary>
-        internal static string province_sokoto_caliphate {
-            get {
-                return ResourceManager.GetString("province_sokoto_caliphate", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to South Atlantic.
         /// </summary>
         internal static string province_south_atlantic {
@@ -2730,15 +2658,6 @@ namespace CenturyLocalization.ProvinceNames {
         internal static string province_southern_mexico {
             get {
                 return ResourceManager.GetString("province_southern_mexico", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Southern Nigeria.
-        /// </summary>
-        internal static string province_southern_nigeria {
-            get {
-                return ResourceManager.GetString("province_southern_nigeria", resourceCulture);
             }
         }
         
@@ -2883,15 +2802,6 @@ namespace CenturyLocalization.ProvinceNames {
         internal static string province_tibesti {
             get {
                 return ResourceManager.GetString("province_tibesti", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Tibet.
-        /// </summary>
-        internal static string province_tibet {
-            get {
-                return ResourceManager.GetString("province_tibet", resourceCulture);
             }
         }
         
@@ -3184,15 +3094,6 @@ namespace CenturyLocalization.ProvinceNames {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Yorubaland.
-        /// </summary>
-        internal static string province_yorubaland {
-            get {
-                return ResourceManager.GetString("province_yorubaland", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to Yucatan.
         /// </summary>
         internal static string province_yucatan {
@@ -3274,15 +3175,6 @@ namespace CenturyLocalization.ProvinceNames {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Bolivia Lowlands.
-        /// </summary>
-        internal static string province_bolivia_lowlands {
-            get {
-                return ResourceManager.GetString("province_bolivia_lowlands", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to Chile North.
         /// </summary>
         internal static string province_chile_north {
@@ -3297,33 +3189,6 @@ namespace CenturyLocalization.ProvinceNames {
         internal static string province_chile_south {
             get {
                 return ResourceManager.GetString("province_chile_south", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Peru Highlands.
-        /// </summary>
-        internal static string province_peru_highlands {
-            get {
-                return ResourceManager.GetString("province_peru_highlands", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Colombia Llanos.
-        /// </summary>
-        internal static string province_colombia_llanos {
-            get {
-                return ResourceManager.GetString("province_colombia_llanos", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Venezuela Interior.
-        /// </summary>
-        internal static string province_venezuela_interior {
-            get {
-                return ResourceManager.GetString("province_venezuela_interior", resourceCulture);
             }
         }
         
@@ -3585,33 +3450,6 @@ namespace CenturyLocalization.ProvinceNames {
         internal static string province_southern_cameroons {
             get {
                 return ResourceManager.GetString("province_southern_cameroons", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Chin Hills.
-        /// </summary>
-        internal static string province_chin_hills {
-            get {
-                return ResourceManager.GetString("province_chin_hills", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Karen State.
-        /// </summary>
-        internal static string province_karen_state {
-            get {
-                return ResourceManager.GetString("province_karen_state", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Wa States.
-        /// </summary>
-        internal static string province_wa_states {
-            get {
-                return ResourceManager.GetString("province_wa_states", resourceCulture);
             }
         }
         

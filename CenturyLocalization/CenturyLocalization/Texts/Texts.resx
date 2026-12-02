@@ -178,9 +178,6 @@
   <data name="warning" xml:space="preserve">
     <value>Warning</value>
   </data>
-  <data name="message_delete_save" xml:space="preserve">
-    <value>Are you sure you want to delete this saved game?</value>
-  </data>
   <data name="Instructions1" xml:space="preserve">
     <value>Select a country</value>
   </data>
@@ -356,21 +353,6 @@
   <data name="defender_victory" xml:space="preserve">
     <value>Defender victory</value>
   </data>
-  <data name="no_longer_exists" xml:space="preserve">
-    <value>Selected country no longer exists</value>
-  </data>
-  <data name="military_loses" xml:space="preserve">
-    <value>Military loses:</value>
-  </data>
-  <data name="civilian_loses" xml:space="preserve">
-    <value>Civilian loses:</value>
-  </data>
-  <data name="equipment_loses" xml:space="preserve">
-    <value>Equipment loses:</value>
-  </data>
-  <data name="infrastructure_decrease" xml:space="preserve">
-    <value>Infrastructure loss:</value>
-  </data>
   <data name="invest" xml:space="preserve">
     <value>Invest</value>
   </data>
@@ -520,12 +502,6 @@ A new year is upon us. We wish you a happy new year. May this new time be peacef
   <data name="a_new_nation_rises" xml:space="preserve">
     <value>A new nation rises</value>
   </data>
-  <data name="incompatible_save_deleted" xml:space="preserve">
-    <value>Incompatible save deleted</value>
-  </data>
-  <data name="gameover_save_deleted" xml:space="preserve">
-    <value>Game over save deleted</value>
-  </data>
   <data name="rank_by_score" xml:space="preserve">
     <value>Rank by score</value>
   </data>
@@ -575,9 +551,6 @@ Once the World Tension reaches 100%, a World War is triggered and it resets.
   </data>
   <data name="random_description" xml:space="preserve">
     <value>Play in a randomly generated world with random countries, wars and events</value>
-  </data>
-  <data name="war_goal_none" xml:space="preserve">
-    <value>None</value>
   </data>
   <data name="war_goal_economic" xml:space="preserve">
     <value>Economic</value>
@@ -1122,5 +1095,77 @@ Once the World Tension reaches 100%, a World War is triggered and it resets.
   </data>
   <data name="war_declaration_requirements_changed" xml:space="preserve">
     <value>War declaration requirements are no longer met.</value>
+  </data>
+  <data name="relation" xml:space="preserve">
+    <value>Relation towards your country</value>
+  </data>
+  <data name="allies" xml:space="preserve">
+    <value>Close allies</value>
+  </data>
+  <data name="contentDescriptionBattleType" xml:space="preserve">
+    <value>Icon representing the battle type. Sea, air or land.</value>
+  </data>
+  <data name="war_loss_by_country" xml:space="preserve">
+    <value>By country</value>
+  </data>
+  <data name="war_loss_by_factory_type" xml:space="preserve">
+    <value>By factory type</value>
+  </data>
+  <data name="war_loss_factory_types" xml:space="preserve">
+    <value>Factory types</value>
+  </data>
+  <data name="war_loss_all_factory_participants" xml:space="preserve">
+    <value>View factory losses for all participants</value>
+  </data>
+  <data name="settings_language_save_failed" xml:space="preserve">
+    <value>Failed to save selected language.</value>
+  </data>
+  <data name="save_load_failed" xml:space="preserve">
+    <value>Could not load the saved game.</value>
+  </data>
+  <data name="help" xml:space="preserve">
+    <value>Help</value>
+  </data>
+  <data name="filter_news" xml:space="preserve">
+    <value>filter news</value>
+  </data>
+  <data name="delete_save" xml:space="preserve">
+    <value>Delete save</value>
+  </data>
+  <data name="coastal" xml:space="preserve">
+    <value>Coastal</value>
+  </data>
+  <data name="land_battles" xml:space="preserve">
+    <value>land battles</value>
+  </data>
+  <data name="sea_battles" xml:space="preserve">
+    <value>sea battles</value>
+  </data>
+  <data name="air_battles" xml:space="preserve">
+    <value>air battles</value>
+  </data>
+  <data name="world_population_plot" xml:space="preserve">
+    <value>World population plot</value>
+  </data>
+  <data name="world_area_plot" xml:space="preserve">
+    <value>World area plot</value>
+  </data>
+  <data name="world_culture_groups_plot" xml:space="preserve">
+    <value>World culture groups plot</value>
+  </data>
+  <data name="world_cultures_plot" xml:space="preserve">
+    <value>World cultures plot</value>
+  </data>
+  <data name="world_religions_plot" xml:space="preserve">
+    <value>World religions plot</value>
+  </data>
+  <data name="game_logo" xml:space="preserve">
+    <value>Game logo</value>
+  </data>
+  <data name="military_item_image" xml:space="preserve">
+    <value>Image of the military item</value>
+  </data>
+  <data name="policy" xml:space="preserve">
+    <value>Policy</value>
   </data>
 </root>

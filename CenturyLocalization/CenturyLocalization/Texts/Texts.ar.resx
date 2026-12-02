@@ -168,9 +168,6 @@
   <data name="warning" xml:space="preserve">
     <value>تحذير</value>
   </data>
-  <data name="message_delete_save" xml:space="preserve">
-    <value>هل انت متأكد انك تريد حذف العية</value>
-  </data>
   <data name="Instructions1" xml:space="preserve">
     <value>اختر الدولة</value>
   </data>
@@ -342,21 +339,6 @@
   <data name="defender_victory" xml:space="preserve">
     <value>فاز المدافعين</value>
   </data>
-  <data name="no_longer_exists" xml:space="preserve">
-    <value>لم تعد الدولة المختارة موجودة</value>
-  </data>
-  <data name="military_loses" xml:space="preserve">
-    <value>الخسائر العسكرية</value>
-  </data>
-  <data name="civilian_loses" xml:space="preserve">
-    <value>الخسائر المدنية</value>
-  </data>
-  <data name="equipment_loses" xml:space="preserve">
-    <value>خسائر المعدات</value>
-  </data>
-  <data name="infrastructure_decrease" xml:space="preserve">
-    <value>خسائر البنية التحتية</value>
-  </data>
   <data name="invest" xml:space="preserve">
     <value>مستثمر</value>
   </data>
@@ -500,12 +482,6 @@
   <data name="a_new_nation_rises" xml:space="preserve">
     <value>أمة جديدة تنهض</value>
   </data>
-  <data name="incompatible_save_deleted" xml:space="preserve">
-    <value>تم حذف الحفظ غير المتوافق</value>
-  </data>
-  <data name="gameover_save_deleted" xml:space="preserve">
-    <value>تم حذف حفظ نهاية اللعبة</value>
-  </data>
   <data name="rank_by_score" xml:space="preserve">
     <value>الترتيب حسب النقاط</value>
   </data>
@@ -550,9 +526,6 @@
   </data>
   <data name="random_description" xml:space="preserve">
     <value>العب في عالم مُولَّد عشوائيًا مع دول وحروب وأحداث عشوائية</value>
-  </data>
-  <data name="war_goal_none" xml:space="preserve">
-    <value>لا شيء</value>
   </data>
   <data name="war_goal_economic" xml:space="preserve">
     <value>اقتصادي</value>
@@ -1034,5 +1007,77 @@
   </data>
   <data name="war_declaration_requirements_changed" xml:space="preserve">
     <value>لم تعد شروط إعلان الحرب مستوفاة.</value>
+  </data>
+  <data name="relation" xml:space="preserve">
+    <value>العلاقة تجاه بلدك</value>
+  </data>
+  <data name="allies" xml:space="preserve">
+    <value>حلفاء مقربون</value>
+  </data>
+  <data name="contentDescriptionBattleType" xml:space="preserve">
+    <value>أيقونة تمثل نوع المعركة: بحرية أو جوية أو برية.</value>
+  </data>
+  <data name="war_loss_by_country" xml:space="preserve">
+    <value>حسب الدولة</value>
+  </data>
+  <data name="war_loss_by_factory_type" xml:space="preserve">
+    <value>حسب نوع المصنع</value>
+  </data>
+  <data name="war_loss_factory_types" xml:space="preserve">
+    <value>أنواع المصانع</value>
+  </data>
+  <data name="war_loss_all_factory_participants" xml:space="preserve">
+    <value>عرض خسائر المصانع لجميع المشاركين</value>
+  </data>
+  <data name="settings_language_save_failed" xml:space="preserve">
+    <value>No se pudo guardar el idioma seleccionado.</value>
+  </data>
+  <data name="save_load_failed" xml:space="preserve">
+    <value>تعذر تحميل اللعبة المحفوظة.</value>
+  </data>
+  <data name="help" xml:space="preserve">
+    <value>مساعدة</value>
+  </data>
+  <data name="filter_news" xml:space="preserve">
+    <value>تصفية الأخبار</value>
+  </data>
+  <data name="delete_save" xml:space="preserve">
+    <value>حذف الحفظ</value>
+  </data>
+  <data name="coastal" xml:space="preserve">
+    <value>ساحلي</value>
+  </data>
+  <data name="land_battles" xml:space="preserve">
+    <value>معارك برية</value>
+  </data>
+  <data name="sea_battles" xml:space="preserve">
+    <value>معارك بحرية</value>
+  </data>
+  <data name="air_battles" xml:space="preserve">
+    <value>معارك جوية</value>
+  </data>
+  <data name="world_population_plot" xml:space="preserve">
+    <value>رسم بياني لسكان العالم</value>
+  </data>
+  <data name="world_area_plot" xml:space="preserve">
+    <value>رسم بياني لمساحة العالم</value>
+  </data>
+  <data name="world_culture_groups_plot" xml:space="preserve">
+    <value>رسم بياني للمجموعات الثقافية في العالم</value>
+  </data>
+  <data name="world_cultures_plot" xml:space="preserve">
+    <value>رسم بياني لثقافات العالم</value>
+  </data>
+  <data name="world_religions_plot" xml:space="preserve">
+    <value>رسم بياني لأديان العالم</value>
+  </data>
+  <data name="game_logo" xml:space="preserve">
+    <value>شعار اللعبة</value>
+  </data>
+  <data name="military_item_image" xml:space="preserve">
+    <value>صورة العنصر العسكري</value>
+  </data>
+  <data name="policy" xml:space="preserve">
+    <value>سياسة</value>
   </data>
 </root>

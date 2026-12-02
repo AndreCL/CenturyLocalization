@@ -176,9 +176,6 @@
   <data name="warning" xml:space="preserve">
     <value>Uyarı</value>
   </data>
-  <data name="message_delete_save" xml:space="preserve">
-    <value>Bu kaydı silmek istediğinize emin misiniz?</value>
-  </data>
   <data name="Instructions1" xml:space="preserve">
     <value>Bir ülke seçin</value>
   </data>
@@ -355,21 +352,6 @@
   <data name="defender_victory" xml:space="preserve">
     <value>Defansif Taraf Kazandı</value>
   </data>
-  <data name="no_longer_exists" xml:space="preserve">
-    <value>Seçilen ülke artık yok</value>
-  </data>
-  <data name="military_loses" xml:space="preserve">
-    <value>Askeri kayıplar:</value>
-  </data>
-  <data name="civilian_loses" xml:space="preserve">
-    <value>Sivil kayıplar:</value>
-  </data>
-  <data name="equipment_loses" xml:space="preserve">
-    <value>Ekipman kaybı:</value>
-  </data>
-  <data name="infrastructure_decrease" xml:space="preserve">
-    <value>Altyapı kaybı:</value>
-  </data>
   <data name="invest" xml:space="preserve">
     <value>Yatırım</value>
   </data>
@@ -524,12 +506,6 @@
   <data name="a_new_nation_rises" xml:space="preserve">
     <value>Yeni bir devlet doğdu kaosun küllerinden...</value>
   </data>
-  <data name="incompatible_save_deleted" xml:space="preserve">
-    <value>Uyuşmaz kayıt tespit edildi</value>
-  </data>
-  <data name="gameover_save_deleted" xml:space="preserve">
-    <value>Bitmiş oyun kaydı silindi</value>
-  </data>
   <data name="rank_by_score" xml:space="preserve">
     <value>Skora göre sırala</value>
   </data>
@@ -572,9 +548,6 @@
   </data>
   <data name="random_description" xml:space="preserve">
     <value>Rastgele oluşturulmuş bir dünyada rastgele ülkeler, savaşlar ve olaylarla oyna</value>
-  </data>
-  <data name="war_goal_none" xml:space="preserve">
-    <value>Yok</value>
   </data>
   <data name="war_goal_economic" xml:space="preserve">
     <value>Ekonomik</value>
@@ -1053,5 +1026,77 @@
   </data>
   <data name="war_declaration_requirements_changed" xml:space="preserve">
     <value>Savaş ilanı koşulları artık karşılanmıyor.</value>
+  </data>
+  <data name="relation" xml:space="preserve">
+    <value>Ülkenize karşı ilişkiler</value>
+  </data>
+  <data name="allies" xml:space="preserve">
+    <value>Yakın müttefikler</value>
+  </data>
+  <data name="contentDescriptionBattleType" xml:space="preserve">
+    <value>Savaş türünü gösteren simge: deniz, hava veya kara.</value>
+  </data>
+  <data name="war_loss_by_country" xml:space="preserve">
+    <value>Ülkeye göre</value>
+  </data>
+  <data name="war_loss_by_factory_type" xml:space="preserve">
+    <value>Fabrika türüne göre</value>
+  </data>
+  <data name="war_loss_factory_types" xml:space="preserve">
+    <value>Fabrika türleri</value>
+  </data>
+  <data name="war_loss_all_factory_participants" xml:space="preserve">
+    <value>Tüm katılımcıların fabrika kayıplarını görüntüle</value>
+  </data>
+  <data name="settings_language_save_failed" xml:space="preserve">
+    <value>Seçilen dil kaydedilemedi.</value>
+  </data>
+  <data name="save_load_failed" xml:space="preserve">
+    <value>Kayıtlı oyun yüklenemedi.</value>
+  </data>
+  <data name="help" xml:space="preserve">
+    <value>Yardım</value>
+  </data>
+  <data name="filter_news" xml:space="preserve">
+    <value>haberleri filtrele</value>
+  </data>
+  <data name="delete_save" xml:space="preserve">
+    <value>Kaydı sil</value>
+  </data>
+  <data name="coastal" xml:space="preserve">
+    <value>Kıyı</value>
+  </data>
+  <data name="land_battles" xml:space="preserve">
+    <value>kara savaşları</value>
+  </data>
+  <data name="sea_battles" xml:space="preserve">
+    <value>deniz savaşları</value>
+  </data>
+  <data name="air_battles" xml:space="preserve">
+    <value>hava savaşları</value>
+  </data>
+  <data name="world_population_plot" xml:space="preserve">
+    <value>Dünya nüfusu grafiği</value>
+  </data>
+  <data name="world_area_plot" xml:space="preserve">
+    <value>Dünya yüzölçümü grafiği</value>
+  </data>
+  <data name="world_culture_groups_plot" xml:space="preserve">
+    <value>Dünya kültür grupları grafiği</value>
+  </data>
+  <data name="world_cultures_plot" xml:space="preserve">
+    <value>Dünya kültürleri grafiği</value>
+  </data>
+  <data name="world_religions_plot" xml:space="preserve">
+    <value>Dünya dinleri grafiği</value>
+  </data>
+  <data name="game_logo" xml:space="preserve">
+    <value>Oyun logosu</value>
+  </data>
+  <data name="military_item_image" xml:space="preserve">
+    <value>Askerî öğe görseli</value>
+  </data>
+  <data name="policy" xml:space="preserve">
+    <value>Politika</value>
   </data>
 </root>

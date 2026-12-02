@@ -165,9 +165,6 @@
   <data name="warning" xml:space="preserve">
     <value>Waarschuwing</value>
   </data>
-  <data name="message_delete_save" xml:space="preserve">
-    <value>Ben je zeker dat je dit opgeslagen spel wilt verwijderen?</value>
-  </data>
   <data name="Instructions1" xml:space="preserve">
     <value>Kies een land</value>
   </data>
@@ -339,21 +336,6 @@
   <data name="defender_victory" xml:space="preserve">
     <value>Verdediger won</value>
   </data>
-  <data name="no_longer_exists" xml:space="preserve">
-    <value>Gekozen land bestaat niet meer</value>
-  </data>
-  <data name="military_loses" xml:space="preserve">
-    <value>Leger verliezen:</value>
-  </data>
-  <data name="civilian_loses" xml:space="preserve">
-    <value>Burger verliezen:</value>
-  </data>
-  <data name="equipment_loses" xml:space="preserve">
-    <value>Uitrusting verloren:</value>
-  </data>
-  <data name="infrastructure_decrease" xml:space="preserve">
-    <value>Infrastructuur verlies:</value>
-  </data>
   <data name="invest" xml:space="preserve">
     <value>Investeer</value>
   </data>
@@ -500,12 +482,6 @@ Een nieuw jaar is aangebroken. Wij wensen u een gelukkig nieuwjaar. Moge deze ni
   <data name="a_new_nation_rises" xml:space="preserve">
     <value>Een nieuwe natie rijst op</value>
   </data>
-  <data name="incompatible_save_deleted" xml:space="preserve">
-    <value>Onverenigbaar opgeslagen spel verwijderd</value>
-  </data>
-  <data name="gameover_save_deleted" xml:space="preserve">
-    <value>Spel voorbij, opgeslagen spel verwijderd</value>
-  </data>
   <data name="rank_by_score" xml:space="preserve">
     <value>Rangschik op score</value>
   </data>
@@ -550,9 +526,6 @@ Wanneer de wereldspanning 100% bereikt, wordt een wereldoorlog ontketend en word
   </data>
   <data name="random_description" xml:space="preserve">
     <value>Speel in een willekeurig gegenereerde wereld met willekeurige landen, oorlogen en gebeurtenissen</value>
-  </data>
-  <data name="war_goal_none" xml:space="preserve">
-    <value>Geen</value>
   </data>
   <data name="war_goal_economic" xml:space="preserve">
     <value>Economisch</value>
@@ -1034,5 +1007,77 @@ Wanneer de wereldspanning 100% bereikt, wordt een wereldoorlog ontketend en word
   </data>
   <data name="war_declaration_requirements_changed" xml:space="preserve">
     <value>Er wordt niet meer voldaan aan de voorwaarden om de oorlog te verklaren.</value>
+  </data>
+  <data name="relation" xml:space="preserve">
+    <value>Relatie met jouw land</value>
+  </data>
+  <data name="allies" xml:space="preserve">
+    <value>Nauwe bondgenoten</value>
+  </data>
+  <data name="contentDescriptionBattleType" xml:space="preserve">
+    <value>Pictogram van het gevechtstype: zee, lucht of land.</value>
+  </data>
+  <data name="war_loss_by_country" xml:space="preserve">
+    <value>Per land</value>
+  </data>
+  <data name="war_loss_by_factory_type" xml:space="preserve">
+    <value>Per fabriekstype</value>
+  </data>
+  <data name="war_loss_factory_types" xml:space="preserve">
+    <value>Fabriekstypen</value>
+  </data>
+  <data name="war_loss_all_factory_participants" xml:space="preserve">
+    <value>Fabrieksverliezen van alle deelnemers bekijken</value>
+  </data>
+  <data name="settings_language_save_failed" xml:space="preserve">
+    <value>De geselecteerde taal kon niet worden opgeslagen.</value>
+  </data>
+  <data name="save_load_failed" xml:space="preserve">
+    <value>Het opgeslagen spel kon niet worden geladen.</value>
+  </data>
+  <data name="help" xml:space="preserve">
+    <value>Help</value>
+  </data>
+  <data name="filter_news" xml:space="preserve">
+    <value>nieuws filteren</value>
+  </data>
+  <data name="delete_save" xml:space="preserve">
+    <value>Opslag verwijderen</value>
+  </data>
+  <data name="coastal" xml:space="preserve">
+    <value>Kust</value>
+  </data>
+  <data name="land_battles" xml:space="preserve">
+    <value>landgevechten</value>
+  </data>
+  <data name="sea_battles" xml:space="preserve">
+    <value>zeeslagen</value>
+  </data>
+  <data name="air_battles" xml:space="preserve">
+    <value>luchtgevechten</value>
+  </data>
+  <data name="world_population_plot" xml:space="preserve">
+    <value>Grafiek van de wereldbevolking</value>
+  </data>
+  <data name="world_area_plot" xml:space="preserve">
+    <value>Grafiek van het wereldoppervlak</value>
+  </data>
+  <data name="world_culture_groups_plot" xml:space="preserve">
+    <value>Grafiek van de cultuur-groepen in de wereld</value>
+  </data>
+  <data name="world_cultures_plot" xml:space="preserve">
+    <value>Grafiek van de culturen in de wereld</value>
+  </data>
+  <data name="world_religions_plot" xml:space="preserve">
+    <value>Grafiek van de religies in de wereld</value>
+  </data>
+  <data name="game_logo" xml:space="preserve">
+    <value>Spellogo</value>
+  </data>
+  <data name="military_item_image" xml:space="preserve">
+    <value>Afbeelding van het militaire item</value>
+  </data>
+  <data name="policy" xml:space="preserve">
+    <value>Beleid</value>
   </data>
 </root>

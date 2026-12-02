@@ -239,9 +239,6 @@ There are any number of "resheader" rows that contain simple
   <data name="province_bismarck_archipelago" xml:space="preserve">
     <value>Arquipélago de Bismarck</value>
   </data>
-  <data name="province_bolivia" xml:space="preserve">
-    <value>Bolívia</value>
-  </data>
   <data name="province_bombay" xml:space="preserve">
     <value>Bombaim</value>
   </data>
@@ -262,9 +259,6 @@ There are any number of "resheader" rows that contain simple
   </data>
   <data name="province_bulgaria" xml:space="preserve">
     <value>Bulgária</value>
-  </data>
-  <data name="province_burma" xml:space="preserve">
-    <value>Birmânia</value>
   </data>
   <data name="province_cabinda" xml:space="preserve">
     <value>Cabinda</value>
@@ -310,9 +304,6 @@ There are any number of "resheader" rows that contain simple
   </data>
   <data name="province_chile" xml:space="preserve">
     <value>Chile</value>
-  </data>
-  <data name="province_colombia" xml:space="preserve">
-    <value>Colômbia</value>
   </data>
   <data name="province_cordoba" xml:space="preserve">
     <value>Córdoba</value>
@@ -566,9 +557,6 @@ There are any number of "resheader" rows that contain simple
   <data name="province_ivory_coast" xml:space="preserve">
     <value>Costa do Marfim</value>
   </data>
-  <data name="province_jammu_and_kashmir" xml:space="preserve">
-    <value>Jamu e Caxemira</value>
-  </data>
   <data name="province_japan" xml:space="preserve">
     <value>Japão</value>
   </data>
@@ -616,9 +604,6 @@ There are any number of "resheader" rows that contain simple
   </data>
   <data name="province_kordofan" xml:space="preserve">
     <value>Kordofan</value>
-  </data>
-  <data name="province_korea" xml:space="preserve">
-    <value>Coreia</value>
   </data>
   <data name="province_kosovo" xml:space="preserve">
     <value>Kosovo</value>
@@ -827,12 +812,6 @@ There are any number of "resheader" rows that contain simple
   <data name="province_orissa" xml:space="preserve">
     <value>Orissa</value>
   </data>
-  <data name="province_ottoman_arabia" xml:space="preserve">
-    <value>Arábia Otomana</value>
-  </data>
-  <data name="province_ottoman_macedonia" xml:space="preserve">
-    <value>Macedônia Otomana</value>
-  </data>
   <data name="province_pacific_northwest" xml:space="preserve">
     <value>Noroeste do Pacífico</value>
   </data>
@@ -971,9 +950,6 @@ There are any number of "resheader" rows that contain simple
   <data name="province_slovenia" xml:space="preserve">
     <value>Eslovênia</value>
   </data>
-  <data name="province_sokoto_caliphate" xml:space="preserve">
-    <value>Califado de Sokoto</value>
-  </data>
   <data name="province_south_atlantic" xml:space="preserve">
     <value>Atlântico Sul</value>
   </data>
@@ -994,9 +970,6 @@ There are any number of "resheader" rows that contain simple
   </data>
   <data name="province_southern_mexico" xml:space="preserve">
     <value>Sul do México</value>
-  </data>
-  <data name="province_southern_nigeria" xml:space="preserve">
-    <value>Nigéria do Sul</value>
   </data>
   <data name="province_southern_patagonia" xml:space="preserve">
     <value>Patagônia Sul</value>
@@ -1045,9 +1018,6 @@ There are any number of "resheader" rows that contain simple
   </data>
   <data name="province_tibesti" xml:space="preserve">
     <value>Tibesti</value>
-  </data>
-  <data name="province_tibet" xml:space="preserve">
-    <value>Tibete</value>
   </data>
   <data name="province_togo" xml:space="preserve">
     <value>Togo</value>
@@ -1145,9 +1115,6 @@ There are any number of "resheader" rows that contain simple
   <data name="province_yenisei" xml:space="preserve">
     <value>Ienissei</value>
   </data>
-  <data name="province_yorubaland" xml:space="preserve">
-    <value>Iorubalândia</value>
-  </data>
   <data name="province_yucatan" xml:space="preserve">
     <value>Iucatã</value>
   </data>
@@ -1178,23 +1145,11 @@ There are any number of "resheader" rows that contain simple
   <data name="province_hong_kong" xml:space="preserve">
     <value>Hong Kong</value>
   </data>
-  <data name="province_bolivia_lowlands" xml:space="preserve">
-    <value>Terras Baixas da Bolívia</value>
-  </data>
   <data name="province_chile_north" xml:space="preserve">
     <value>Chile Norte</value>
   </data>
   <data name="province_chile_south" xml:space="preserve">
     <value>Chile Sul</value>
-  </data>
-  <data name="province_peru_highlands" xml:space="preserve">
-    <value>Terras Altas do Peru</value>
-  </data>
-  <data name="province_colombia_llanos" xml:space="preserve">
-    <value>Llanos da Colômbia</value>
-  </data>
-  <data name="province_venezuela_interior" xml:space="preserve">
-    <value>Interior da Venezuela</value>
   </data>
   <data name="province_vardar_macedonia" xml:space="preserve">
     <value>Macedônia do Vardar</value>
@@ -1282,15 +1237,6 @@ There are any number of "resheader" rows that contain simple
   </data>
   <data name="province_southern_cameroons" xml:space="preserve">
     <value>Camarões do Sul</value>
-  </data>
-  <data name="province_chin_hills" xml:space="preserve">
-    <value>Colinas Chin</value>
-  </data>
-  <data name="province_karen_state" xml:space="preserve">
-    <value>Estado Karen</value>
-  </data>
-  <data name="province_wa_states" xml:space="preserve">
-    <value>Estados Wa</value>
   </data>
   <data name="province_bessarabia" xml:space="preserve">
     <value>Bessarábia</value>

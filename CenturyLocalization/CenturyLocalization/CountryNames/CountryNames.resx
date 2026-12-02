@@ -813,10 +813,6 @@
     <value>Kawthoolei</value>
     <comment>Name of a self-declared or break-away country: the name it is commonly known by</comment>
   </data>
-  <data name="wa_state" xml:space="preserve">
-    <value>Wa State</value>
-    <comment>Name of a self-declared or break-away country: the name it is commonly known by</comment>
-  </data>
   <data name="moldova" xml:space="preserve">
     <value>Moldova</value>
     <comment>Name of the country</comment>

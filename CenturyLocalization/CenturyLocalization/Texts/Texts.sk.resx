@@ -176,9 +176,6 @@
   <data name="warning" xml:space="preserve">
     <value>Upozornenie</value>
   </data>
-  <data name="message_delete_save" xml:space="preserve">
-    <value>Naozaj chcete vymazať túto uloženú hru?</value>
-  </data>
   <data name="Instructions1" xml:space="preserve">
     <value>Vyberte krajinu</value>
   </data>
@@ -354,21 +351,6 @@
   <data name="defender_victory" xml:space="preserve">
     <value>Víťazstvo obrancu</value>
   </data>
-  <data name="no_longer_exists" xml:space="preserve">
-    <value>Vybraná krajina už neexistuje</value>
-  </data>
-  <data name="military_loses" xml:space="preserve">
-    <value>Vojenské straty:</value>
-  </data>
-  <data name="civilian_loses" xml:space="preserve">
-    <value>Civilné straty:</value>
-  </data>
-  <data name="equipment_loses" xml:space="preserve">
-    <value>Straty výstroje:</value>
-  </data>
-  <data name="infrastructure_decrease" xml:space="preserve">
-    <value>Strata infraštruktúry:</value>
-  </data>
   <data name="invest" xml:space="preserve">
     <value>Investovať</value>
   </data>
@@ -518,12 +500,6 @@ Nastáva nový rok. Prajeme vám šťastný nový rok. Nech je toto nové obdobi
   <data name="a_new_nation_rises" xml:space="preserve">
     <value>Nový národ povstáva</value>
   </data>
-  <data name="incompatible_save_deleted" xml:space="preserve">
-    <value>Nekompatibilná uložená hra vymazaná</value>
-  </data>
-  <data name="gameover_save_deleted" xml:space="preserve">
-    <value>Uložená hra po skončení vymazaná</value>
-  </data>
   <data name="rank_by_score" xml:space="preserve">
     <value>Poradie podľa skóre</value>
   </data>
@@ -571,9 +547,6 @@ Keď svetové napätie dosiahne 100%, spustí sa svetová vojna a resetuje sa.
   </data>
   <data name="random_description" xml:space="preserve">
     <value>Hrajte v náhodne vygenerovanom svete s náhodnými krajinami, vojnami a udalosťami</value>
-  </data>
-  <data name="war_goal_none" xml:space="preserve">
-    <value>Žiadny</value>
   </data>
   <data name="war_goal_economic" xml:space="preserve">
     <value>Ekonomický</value>
@@ -1052,5 +1025,77 @@ Keď svetové napätie dosiahne 100%, spustí sa svetová vojna a resetuje sa.
   </data>
   <data name="war_declaration_requirements_changed" xml:space="preserve">
     <value>Podmienky na vyhlásenie vojny už nie sú splnené.</value>
+  </data>
+  <data name="relation" xml:space="preserve">
+    <value>Vzťah k vašej krajine</value>
+  </data>
+  <data name="allies" xml:space="preserve">
+    <value>Blízki spojenci</value>
+  </data>
+  <data name="contentDescriptionBattleType" xml:space="preserve">
+    <value>Ikona znázorňujúca typ bitky: námorná, vzdušná alebo pozemná.</value>
+  </data>
+  <data name="war_loss_by_country" xml:space="preserve">
+    <value>Podľa krajiny</value>
+  </data>
+  <data name="war_loss_by_factory_type" xml:space="preserve">
+    <value>Podľa typu továrne</value>
+  </data>
+  <data name="war_loss_factory_types" xml:space="preserve">
+    <value>Typy tovární</value>
+  </data>
+  <data name="war_loss_all_factory_participants" xml:space="preserve">
+    <value>Zobraziť straty tovární všetkých účastníkov</value>
+  </data>
+  <data name="settings_language_save_failed" xml:space="preserve">
+    <value>Nepodarilo sa uložiť vybraný jazyk.</value>
+  </data>
+  <data name="save_load_failed" xml:space="preserve">
+    <value>Nepodarilo sa načítať uloženú hru.</value>
+  </data>
+  <data name="help" xml:space="preserve">
+    <value>Pomoc</value>
+  </data>
+  <data name="filter_news" xml:space="preserve">
+    <value>filtrovať správy</value>
+  </data>
+  <data name="delete_save" xml:space="preserve">
+    <value>Odstrániť uloženú hru</value>
+  </data>
+  <data name="coastal" xml:space="preserve">
+    <value>Pobrežie</value>
+  </data>
+  <data name="land_battles" xml:space="preserve">
+    <value>pozemné bitky</value>
+  </data>
+  <data name="sea_battles" xml:space="preserve">
+    <value>námorné bitky</value>
+  </data>
+  <data name="air_battles" xml:space="preserve">
+    <value>vzdušné bitky</value>
+  </data>
+  <data name="world_population_plot" xml:space="preserve">
+    <value>Graf svetovej populácie</value>
+  </data>
+  <data name="world_area_plot" xml:space="preserve">
+    <value>Graf rozlohy sveta</value>
+  </data>
+  <data name="world_culture_groups_plot" xml:space="preserve">
+    <value>Graf kultúrnych skupín sveta</value>
+  </data>
+  <data name="world_cultures_plot" xml:space="preserve">
+    <value>Graf kultúr sveta</value>
+  </data>
+  <data name="world_religions_plot" xml:space="preserve">
+    <value>Graf náboženstiev sveta</value>
+  </data>
+  <data name="game_logo" xml:space="preserve">
+    <value>Logo hry</value>
+  </data>
+  <data name="military_item_image" xml:space="preserve">
+    <value>Obrázok vojenského predmetu</value>
+  </data>
+  <data name="policy" xml:space="preserve">
+    <value>Politika</value>
   </data>
 </root>

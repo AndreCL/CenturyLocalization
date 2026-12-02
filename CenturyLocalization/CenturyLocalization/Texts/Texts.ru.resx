@@ -167,9 +167,6 @@
   <data name="warning" xml:space="preserve">
     <value>Внимание</value>
   </data>
-  <data name="message_delete_save" xml:space="preserve">
-    <value>Вы уверены что хотите удалить это сохранение?</value>
-  </data>
   <data name="Instructions1" xml:space="preserve">
     <value>Выберите страну</value>
   </data>
@@ -344,21 +341,6 @@
   <data name="defender_victory" xml:space="preserve">
     <value>Победа защищающихся</value>
   </data>
-  <data name="no_longer_exists" xml:space="preserve">
-    <value>Выбраной страны больше не существует</value>
-  </data>
-  <data name="military_loses" xml:space="preserve">
-    <value>Военные потери:</value>
-  </data>
-  <data name="civilian_loses" xml:space="preserve">
-    <value>Гражданские потреи:</value>
-  </data>
-  <data name="equipment_loses" xml:space="preserve">
-    <value>Потери оснащения:</value>
-  </data>
-  <data name="infrastructure_decrease" xml:space="preserve">
-    <value>Уничтожено инфраструктуры</value>
-  </data>
   <data name="invest" xml:space="preserve">
     <value>Инвестировать</value>
   </data>
@@ -505,12 +487,6 @@
   <data name="a_new_nation_rises" xml:space="preserve">
     <value>Возникает новая нация</value>
   </data>
-  <data name="incompatible_save_deleted" xml:space="preserve">
-    <value>Несовместимое сохранение удалено</value>
-  </data>
-  <data name="gameover_save_deleted" xml:space="preserve">
-    <value>Игра окончена, сохранение удалено</value>
-  </data>
   <data name="rank_by_score" xml:space="preserve">
     <value>Рейтинг по очкам</value>
   </data>
@@ -555,9 +531,6 @@
   </data>
   <data name="random_description" xml:space="preserve">
     <value>Играй в случайно сгенерированном мире со случайными странами, войнами и событиями</value>
-  </data>
-  <data name="war_goal_none" xml:space="preserve">
-    <value>Нет</value>
   </data>
   <data name="war_goal_economic" xml:space="preserve">
     <value>Экономическая</value>
@@ -1039,5 +1012,77 @@
   </data>
   <data name="war_declaration_requirements_changed" xml:space="preserve">
     <value>Условия объявления войны больше не выполняются.</value>
+  </data>
+  <data name="relation" xml:space="preserve">
+    <value>Отношение к вашей стране</value>
+  </data>
+  <data name="allies" xml:space="preserve">
+    <value>Близкие союзники</value>
+  </data>
+  <data name="contentDescriptionBattleType" xml:space="preserve">
+    <value>Значок типа сражения: морское, воздушное или сухопутное.</value>
+  </data>
+  <data name="war_loss_by_country" xml:space="preserve">
+    <value>По странам</value>
+  </data>
+  <data name="war_loss_by_factory_type" xml:space="preserve">
+    <value>По типу фабрики</value>
+  </data>
+  <data name="war_loss_factory_types" xml:space="preserve">
+    <value>Типы фабрик</value>
+  </data>
+  <data name="war_loss_all_factory_participants" xml:space="preserve">
+    <value>Посмотреть потери фабрик всех участников</value>
+  </data>
+  <data name="settings_language_save_failed" xml:space="preserve">
+    <value>Не удалось сохранить выбранный язык.</value>
+  </data>
+  <data name="save_load_failed" xml:space="preserve">
+    <value>Не удалось загрузить сохранённую игру.</value>
+  </data>
+  <data name="help" xml:space="preserve">
+    <value>Справка</value>
+  </data>
+  <data name="filter_news" xml:space="preserve">
+    <value>фильтровать новости</value>
+  </data>
+  <data name="delete_save" xml:space="preserve">
+    <value>Удалить сохранение</value>
+  </data>
+  <data name="coastal" xml:space="preserve">
+    <value>Прибрежный</value>
+  </data>
+  <data name="land_battles" xml:space="preserve">
+    <value>сухопутные сражения</value>
+  </data>
+  <data name="sea_battles" xml:space="preserve">
+    <value>морские сражения</value>
+  </data>
+  <data name="air_battles" xml:space="preserve">
+    <value>воздушные сражения</value>
+  </data>
+  <data name="world_population_plot" xml:space="preserve">
+    <value>График численности населения мира</value>
+  </data>
+  <data name="world_area_plot" xml:space="preserve">
+    <value>График площади мира</value>
+  </data>
+  <data name="world_culture_groups_plot" xml:space="preserve">
+    <value>График культурных групп мира</value>
+  </data>
+  <data name="world_cultures_plot" xml:space="preserve">
+    <value>График культур мира</value>
+  </data>
+  <data name="world_religions_plot" xml:space="preserve">
+    <value>График религий мира</value>
+  </data>
+  <data name="game_logo" xml:space="preserve">
+    <value>Логотип игры</value>
+  </data>
+  <data name="military_item_image" xml:space="preserve">
+    <value>Изображение военного предмета</value>
+  </data>
+  <data name="policy" xml:space="preserve">
+    <value>Политика</value>
   </data>
 </root>

@@ -576,9 +576,9 @@ namespace CenturyLocalization.BattleNames {
         /// <summary>
         ///   Looks up a localized string similar to Siege of Puerto Alonso.
         /// </summary>
-        internal static string siege_puerto_alfonso {
+        internal static string siege_puerto_alonso {
             get {
-                return ResourceManager.GetString("siege_puerto_alfonso", resourceCulture);
+                return ResourceManager.GetString("siege_puerto_alonso", resourceCulture);
             }
         }
         
