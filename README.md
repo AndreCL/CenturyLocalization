@@ -46,6 +46,6 @@ Open source implementation of localization for Century
 # Adding a localization category
 * Create the category folder with a base .resx (and its Designer.cs) and one .resx per language
 * Add the base .resx as an EmbeddedResource (ResXFileCodeGenerator) in CenturyLocalization.csproj
-* Add a ResourceManager field to Localization and include it in Localization.GetText
+* Add a ResourceManager field to Localization and add it to Localization._allResourceManagers (used by GetText and GetAllKeys)
 * Add to DataConsistencyTests
 * Run unit tests

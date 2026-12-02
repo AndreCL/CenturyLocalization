@@ -158,5 +158,36 @@ namespace LocalizationTests
 
             Assert.True(result.Count() >= 81);
         }
+
+        [Fact]
+        public void GetAllKeysContainsKeysFromEveryCategoryAndIsDistinct()
+        {
+            var local = new Localization();
+
+            var keys = local.GetAllKeys().ToList();
+
+            Assert.Contains("unittest_onlyen", keys);
+            Assert.Contains("acre", keys);
+            Assert.Contains("add_soldiers", keys);
+            Assert.Contains("male", keys);
+            Assert.Contains("acre_war", keys);
+            Assert.Contains("winner", keys);
+            Assert.Contains("settings", keys);
+            Assert.Equal(keys.Count, keys.Distinct().Count());
+        }
+
+        [Fact]
+        public void EveryKeyFromGetAllKeysIsResolvedByGetText()
+        {
+            var local = new Localization();
+            var culture = new System.Globalization.CultureInfo("en");
+            var notFound = local.GetText("unittest_DOESNTEXIST", culture);
+
+            var unresolved = local.GetAllKeys()
+                .Where(k => k != "error_string_not_found" && local.GetText(k, culture) == notFound)
+                .ToList();
+
+            Assert.Empty(unresolved);
+        }
     }
 }

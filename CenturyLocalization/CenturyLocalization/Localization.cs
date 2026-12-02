@@ -43,8 +43,29 @@ namespace CenturyLocalization
             _provinceNamesManager = ProvinceNames.ProvinceNames.ResourceManager;
             _cultureNamesManager = CultureNames.CultureNames.ResourceManager;
             _gameSettingsManager = GameSettings.GameSettings.ResourceManager;
+
+            // Lookup order used by GetText; also the source of keys for GetAllKeys.
+            _allResourceManagers =
+            [
+                _resourceManager,
+                _countryNamesResourceManager,
+                _actionsResourceManager,
+                _populationAttributesManager,
+                _warNamesManager,
+                _eventsManager,
+                _endScreenManager,
+                _battleNamesManager,
+                _diplomacyManager,
+                _allianceNamesManager,
+                _provinceNamesManager,
+                _cultureNamesManager,
+                _gameSettingsManager
+            ];
+
             CurrentLanguage = CultureInfo.CurrentUICulture;
         }
+
+        private readonly ResourceManager[] _allResourceManagers;
 
         public string GetText(string name)
         {
@@ -53,20 +74,31 @@ namespace CenturyLocalization
 
         public string GetText(string name, CultureInfo cultureInfo)
         {
-            return _resourceManager.GetString(name, cultureInfo) ??
-                _countryNamesResourceManager.GetString(name, cultureInfo) ??
-                _actionsResourceManager.GetString(name, cultureInfo) ??
-                _populationAttributesManager.GetString(name, cultureInfo) ??
-                _warNamesManager.GetString(name, cultureInfo) ??
-                _eventsManager.GetString(name, cultureInfo) ??
-                _endScreenManager.GetString(name, cultureInfo) ??
-                _battleNamesManager.GetString(name, cultureInfo) ??
-                _diplomacyManager.GetString(name, cultureInfo) ??
-                _allianceNamesManager.GetString(name, cultureInfo) ??
-                _provinceNamesManager.GetString(name, cultureInfo) ??
-                _cultureNamesManager.GetString(name, cultureInfo) ??
-                _gameSettingsManager.GetString(name, cultureInfo) ??
-                _resourceManager.GetString("error_string_not_found", cultureInfo);
+            foreach (var manager in _allResourceManagers)
+            {
+                var value = manager.GetString(name, cultureInfo);
+                if (value != null)
+                    return value;
+            }
+
+            return _resourceManager.GetString("error_string_not_found", cultureInfo);
+        }
+
+        /// <summary>
+        /// Returns the distinct, ordinally sorted keys recognized by <see cref="GetText(string)"/>
+        /// across all localization categories (based on the neutral/default resources).
+        /// </summary>
+        public IEnumerable<string> GetAllKeys()
+        {
+            return _allResourceManagers
+                .Select(m => m.GetResourceSet(CultureInfo.InvariantCulture, true, true))
+                .Where(set => set != null)
+                .SelectMany(set => set.Cast<System.Collections.DictionaryEntry>())
+                .Where(e => e.Value is string)
+                .Select(e => (string)e.Key)
+                .Distinct(StringComparer.Ordinal)
+                .OrderBy(k => k, StringComparer.Ordinal)
+                .ToList();
         }
 
 
