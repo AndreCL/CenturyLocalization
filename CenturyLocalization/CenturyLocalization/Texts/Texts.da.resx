@@ -1081,4 +1081,151 @@ Når verdensspændingen når 100 %, udløses en verdenskrig, og værdien nulstil
   <data name="policy" xml:space="preserve">
     <value>Politik</value>
   </data>
+  <data name="storage_usage_title" xml:space="preserve">
+    <value>Lagerforbrug</value>
+  </data>
+  <data name="storage_usage_loading" xml:space="preserve">
+    <value>Beregner lagerforbrug...</value>
+  </data>
+  <data name="storage_usage_save_count" xml:space="preserve">
+    <value>{0:N0} gemte spil</value>
+  </data>
+  <data name="storage_usage_sea_routes" xml:space="preserve">
+    <value>Søruter</value>
+  </data>
+  <data name="storage_usage_route_count" xml:space="preserve">
+    <value>{0:N0} / {1:N0}</value>
+  </data>
+  <data name="storage_usage_route_accessibility" xml:space="preserve">
+    <value>Søruter: {0:N1}% ({1:N0} / {2:N0})</value>
+  </data>
+  <data name="storage_usage_corrupt" xml:space="preserve">
+    <value>{0:N0} ugyldige cachede ruter blev udeladt.</value>
+  </data>
+  <data name="storage_usage_error" xml:space="preserve">
+    <value>Lagerforbrug er ikke tilgængeligt.</value>
+  </data>
+  <data name="generating_world" xml:space="preserve">
+    <value>Genererer verden...</value>
+  </data>
+  <data name="loading_save" xml:space="preserve">
+    <value>Indlæser gemt spil...</value>
+  </data>
+  <data name="initializing_seasonal_grid" xml:space="preserve">
+    <value>Initialiserer sæsongitteret for havet...</value>
+  </data>
+  <data name="preparing_seasonal_routes" xml:space="preserve">
+    <value>Forbereder søruter...</value>
+  </data>
+  <data name="seasonal_routes_preload_incomplete" xml:space="preserve">
+    <value>Søruterne kunne ikke klargøres helt; de beregnes under spillet.</value>
+  </data>
+  <data name="economic_goal_unavailable" xml:space="preserve">
+    <value>Det økonomiske mål er ikke længere tilgængeligt. Vælg en anden mulighed.</value>
+  </data>
+  <data name="country_count" xml:space="preserve">
+    <value>{0} lande</value>
+  </data>
+  <data name="map_military_march_speed" xml:space="preserve">
+    <value>Marchhastighed: {0} km/dag</value>
+  </data>
+  <data name="map_military_march_blocked" xml:space="preserve">
+    <value>March blokeret (hastighed {0} km/dag)</value>
+  </data>
+  <data name="map_military_air_speed" xml:space="preserve">
+    <value>Flyvehastighed: {0}</value>
+  </data>
+  <data name="map_military_air_blocked" xml:space="preserve">
+    <value>blokeret</value>
+  </data>
+  <data name="map_military_air_water" xml:space="preserve">
+    <value>Over vand</value>
+  </data>
+  <data name="map_sea_zone_name" xml:space="preserve">
+    <value>Havzone {0}</value>
+  </data>
+  <data name="map_sea_zone_frozen" xml:space="preserve">
+    <value>Lukket for skibe på grund af is</value>
+  </data>
+  <data name="map_sea_zone_open" xml:space="preserve">
+    <value>Farbar for skibe</value>
+  </data>
+  <data name="map_sea_zone_uncertain" xml:space="preserve">
+    <value>Farbar for skibe; ufuldstændige isdata gør det usikkert, om området fryser til.</value>
+  </data>
+  <data name="unknown_location" xml:space="preserve">
+    <value>Ukendt sted</value>
+  </data>
+  <data name="battle_territorial_score_impact" xml:space="preserve">
+    <value>Territorialpoint til angriberne: {0}</value>
+  </data>
+  <data name="war_score_attackers_description" xml:space="preserve">
+    <value>Krigsscore for angriberne: {0}</value>
+  </data>
+  <data name="map_military_current" xml:space="preserve">
+    <value>Nuværende</value>
+  </data>
+  <data name="map_military_home" xml:space="preserve">
+    <value>Hjemme</value>
+  </data>
+  <data name="map_military_destination" xml:space="preserve">
+    <value>Destination</value>
+  </data>
+  <data name="map_military_force_number" xml:space="preserve">
+    <value>Styrke {0}</value>
+  </data>
+  <data name="map_military_garrison" xml:space="preserve">
+    <value>Garnison</value>
+  </data>
+  <data name="map_military_open_country" xml:space="preserve">
+    <value>Åbn {0}</value>
+  </data>
+  <data name="map_military_details_unavailable" xml:space="preserve">
+    <value>Disse styrker er ikke længere tilgængelige.</value>
+  </data>
+  <data name="map_military_naval_water" xml:space="preserve">
+    <value>Til søs</value>
+  </data>
+  <data name="map_military_naval_speed" xml:space="preserve">
+    <value>Sejlhastighed: {0} km/dag; rækkevidde: {1} km; sejlet: {2} km</value>
+  </data>
+  <data name="leave_alliance_confirmation" xml:space="preserve">
+    <value>Er du sikker på, at du vil forlade denne alliance?</value>
+  </data>
+  <data name="factories_title" xml:space="preserve">
+    <value>Fabrikker</value>
+  </data>
+  <data name="alliance_invitation_cooldown" xml:space="preserve">
+    <value>Du kan invitere dette land igen den {0}.</value>
+  </data>
+  <data name="alliance_invitation_unavailable" xml:space="preserve">
+    <value>Denne allianceinvitation er ikke længere tilgængelig.</value>
+  </data>
+  <data name="transfer_province_action_description" xml:space="preserve">
+    <value>Overfører {0} til {1}</value>
+  </data>
+  <data name="leave_world_war_action_description" xml:space="preserve">
+    <value>Forlader verdenskrigen ved at indgå separat fred</value>
+  </data>
+  <data name="timed_relation_effect_action_description" xml:space="preserve">
+    <value>{0} {1} {2} (Slutter: {3})</value>
+  </data>
+  <data name="annexed_country_action_description" xml:space="preserve">
+    <value>Annekterede {0}</value>
+  </data>
+  <data name="event_action_target_country_not_found" xml:space="preserve">
+    <value>Mållandet blev ikke fundet: {0}</value>
+  </data>
+  <data name="diplomacy_call_to_arms_defend_participants" xml:space="preserve">
+    <value>Vores allierede {0}{1} er blevet angrebet af {2} i {3}. Skal vi gå med i krigen for at forsvare dem?</value>
+  </data>
+  <data name="diplomacy_call_to_arms_attack_participants" xml:space="preserve">
+    <value>Vores allierede {0}{1}, som startede {3}, kæmper mod {2} og beder os om at gå med i krigen. Slutter vi os til dem?</value>
+  </data>
+  <data name="diplomacy_call_to_arms_together_with" xml:space="preserve">
+    <value> (sammen med {0})</value>
+  </data>
+  <data name="diplomacy_call_to_arms_both_sides_participants" xml:space="preserve">
+    <value>I {2} kæmper den angribende side ({0}) mod den forsvarende side ({1}), og vi er allieret med begge sider. Hvis vi slutter os til den ene side, ophører vores alliancer med den anden. Hvilken side vælger vi?</value>
+  </data>
 </root>

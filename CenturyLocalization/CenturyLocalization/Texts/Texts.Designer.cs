@@ -3028,5 +3028,446 @@ namespace CenturyLocalization.Texts {
             }
         }
 
+        /// <summary>
+        ///   Looks up a localized string similar to Storage usage.
+        /// </summary>
+        internal static string storage_usage_title {
+            get {
+                return ResourceManager.GetString("storage_usage_title", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Calculating storage usage....
+        /// </summary>
+        internal static string storage_usage_loading {
+            get {
+                return ResourceManager.GetString("storage_usage_loading", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to {0:N0} savegames.
+        /// </summary>
+        internal static string storage_usage_save_count {
+            get {
+                return ResourceManager.GetString("storage_usage_save_count", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Sea routes.
+        /// </summary>
+        internal static string storage_usage_sea_routes {
+            get {
+                return ResourceManager.GetString("storage_usage_sea_routes", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to {0:N0} / {1:N0}.
+        /// </summary>
+        internal static string storage_usage_route_count {
+            get {
+                return ResourceManager.GetString("storage_usage_route_count", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Sea routes: {0:N1}% ({1:N0} / {2:N0}).
+        /// </summary>
+        internal static string storage_usage_route_accessibility {
+            get {
+                return ResourceManager.GetString("storage_usage_route_accessibility", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to {0:N0} invalid cached routes were excluded..
+        /// </summary>
+        internal static string storage_usage_corrupt {
+            get {
+                return ResourceManager.GetString("storage_usage_corrupt", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Storage usage is unavailable..
+        /// </summary>
+        internal static string storage_usage_error {
+            get {
+                return ResourceManager.GetString("storage_usage_error", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Generating world....
+        /// </summary>
+        internal static string generating_world {
+            get {
+                return ResourceManager.GetString("generating_world", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Loading save....
+        /// </summary>
+        internal static string loading_save {
+            get {
+                return ResourceManager.GetString("loading_save", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Initializing seasonal sea grid....
+        /// </summary>
+        internal static string initializing_seasonal_grid {
+            get {
+                return ResourceManager.GetString("initializing_seasonal_grid", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Preparing sea routes....
+        /// </summary>
+        internal static string preparing_seasonal_routes {
+            get {
+                return ResourceManager.GetString("preparing_seasonal_routes", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Sea routes could not be fully prepared; they will be calculated during play..
+        /// </summary>
+        internal static string seasonal_routes_preload_incomplete {
+            get {
+                return ResourceManager.GetString("seasonal_routes_preload_incomplete", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Economic goal no longer available. Choose another option..
+        /// </summary>
+        internal static string economic_goal_unavailable {
+            get {
+                return ResourceManager.GetString("economic_goal_unavailable", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to {0} countries.
+        /// </summary>
+        internal static string country_count {
+            get {
+                return ResourceManager.GetString("country_count", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to March speed: {0} km/day.
+        /// </summary>
+        internal static string map_military_march_speed {
+            get {
+                return ResourceManager.GetString("map_military_march_speed", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to March blocked (speed {0} km/day).
+        /// </summary>
+        internal static string map_military_march_blocked {
+            get {
+                return ResourceManager.GetString("map_military_march_blocked", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Flight speed: {0}.
+        /// </summary>
+        internal static string map_military_air_speed {
+            get {
+                return ResourceManager.GetString("map_military_air_speed", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to blocked.
+        /// </summary>
+        internal static string map_military_air_blocked {
+            get {
+                return ResourceManager.GetString("map_military_air_blocked", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Over water.
+        /// </summary>
+        internal static string map_military_air_water {
+            get {
+                return ResourceManager.GetString("map_military_air_water", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Sea zone {0}.
+        /// </summary>
+        internal static string map_sea_zone_name {
+            get {
+                return ResourceManager.GetString("map_sea_zone_name", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Frozen to ships.
+        /// </summary>
+        internal static string map_sea_zone_frozen {
+            get {
+                return ResourceManager.GetString("map_sea_zone_frozen", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Navigable by ships.
+        /// </summary>
+        internal static string map_sea_zone_open {
+            get {
+                return ResourceManager.GetString("map_sea_zone_open", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Navigable by ships; incomplete ice data makes freezing uncertain..
+        /// </summary>
+        internal static string map_sea_zone_uncertain {
+            get {
+                return ResourceManager.GetString("map_sea_zone_uncertain", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Unknown location.
+        /// </summary>
+        internal static string unknown_location {
+            get {
+                return ResourceManager.GetString("unknown_location", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Territorial score for attackers: {0}.
+        /// </summary>
+        internal static string battle_territorial_score_impact {
+            get {
+                return ResourceManager.GetString("battle_territorial_score_impact", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to War score for attackers: {0}.
+        /// </summary>
+        internal static string war_score_attackers_description {
+            get {
+                return ResourceManager.GetString("war_score_attackers_description", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Current.
+        /// </summary>
+        internal static string map_military_current {
+            get {
+                return ResourceManager.GetString("map_military_current", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Home.
+        /// </summary>
+        internal static string map_military_home {
+            get {
+                return ResourceManager.GetString("map_military_home", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Destination.
+        /// </summary>
+        internal static string map_military_destination {
+            get {
+                return ResourceManager.GetString("map_military_destination", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Force {0}.
+        /// </summary>
+        internal static string map_military_force_number {
+            get {
+                return ResourceManager.GetString("map_military_force_number", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Garrison.
+        /// </summary>
+        internal static string map_military_garrison {
+            get {
+                return ResourceManager.GetString("map_military_garrison", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Open {0}.
+        /// </summary>
+        internal static string map_military_open_country {
+            get {
+                return ResourceManager.GetString("map_military_open_country", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to These forces are no longer available..
+        /// </summary>
+        internal static string map_military_details_unavailable {
+            get {
+                return ResourceManager.GetString("map_military_details_unavailable", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to At sea.
+        /// </summary>
+        internal static string map_military_naval_water {
+            get {
+                return ResourceManager.GetString("map_military_naval_water", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Sailing speed: {0} km/day; range: {1} km; sailed: {2} km.
+        /// </summary>
+        internal static string map_military_naval_speed {
+            get {
+                return ResourceManager.GetString("map_military_naval_speed", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Are you sure you want to leave this alliance?.
+        /// </summary>
+        internal static string leave_alliance_confirmation {
+            get {
+                return ResourceManager.GetString("leave_alliance_confirmation", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Factories.
+        /// </summary>
+        internal static string factories_title {
+            get {
+                return ResourceManager.GetString("factories_title", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to You can invite this country again on {0}..
+        /// </summary>
+        internal static string alliance_invitation_cooldown {
+            get {
+                return ResourceManager.GetString("alliance_invitation_cooldown", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to This alliance invitation is no longer available..
+        /// </summary>
+        internal static string alliance_invitation_unavailable {
+            get {
+                return ResourceManager.GetString("alliance_invitation_unavailable", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Transfers {0} to {1}.
+        /// </summary>
+        internal static string transfer_province_action_description {
+            get {
+                return ResourceManager.GetString("transfer_province_action_description", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Leaves the world war by a peace of its own.
+        /// </summary>
+        internal static string leave_world_war_action_description {
+            get {
+                return ResourceManager.GetString("leave_world_war_action_description", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to {0} {1} {2} (Ending: {3}).
+        /// </summary>
+        internal static string timed_relation_effect_action_description {
+            get {
+                return ResourceManager.GetString("timed_relation_effect_action_description", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Annexed {0}.
+        /// </summary>
+        internal static string annexed_country_action_description {
+            get {
+                return ResourceManager.GetString("annexed_country_action_description", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Target country not found: {0}.
+        /// </summary>
+        internal static string event_action_target_country_not_found {
+            get {
+                return ResourceManager.GetString("event_action_target_country_not_found", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Our ally {0}{1} has been attacked by {2} in {3}. Do we join the war to defend them?.
+        /// </summary>
+        internal static string diplomacy_call_to_arms_defend_participants {
+            get {
+                return ResourceManager.GetString("diplomacy_call_to_arms_defend_participants", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Our ally {0}{1}, who started {3}, is fighting {2} and calls us to join the war. Do we join them?.
+        /// </summary>
+        internal static string diplomacy_call_to_arms_attack_participants {
+            get {
+                return ResourceManager.GetString("diplomacy_call_to_arms_attack_participants", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to  (together with {0}).
+        /// </summary>
+        internal static string diplomacy_call_to_arms_together_with {
+            get {
+                return ResourceManager.GetString("diplomacy_call_to_arms_together_with", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to In {2}, the attacking side ({0}) is fighting the defending side ({1}), and we are allied with both sides. Joining one side takes us out of our alliances with the other. Which side do we take?.
+        /// </summary>
+        internal static string diplomacy_call_to_arms_both_sides_participants {
+            get {
+                return ResourceManager.GetString("diplomacy_call_to_arms_both_sides_participants", resourceCulture);
+            }
+        }
+
     }
 }

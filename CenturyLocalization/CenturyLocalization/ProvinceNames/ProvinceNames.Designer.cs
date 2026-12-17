@@ -4325,5 +4325,68 @@ namespace CenturyLocalization.ProvinceNames {
             }
         }
 
+        /// <summary>
+        ///   Looks up a localized string similar to Svalbard.
+        /// </summary>
+        internal static string province_svalbard {
+            get {
+                return ResourceManager.GetString("province_svalbard", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Wrangel Island.
+        /// </summary>
+        internal static string province_wrangel_island {
+            get {
+                return ResourceManager.GetString("province_wrangel_island", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to New Siberian Islands.
+        /// </summary>
+        internal static string province_new_siberian_islands {
+            get {
+                return ResourceManager.GetString("province_new_siberian_islands", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Novaya Zemlya.
+        /// </summary>
+        internal static string province_novaya_zemlya {
+            get {
+                return ResourceManager.GetString("province_novaya_zemlya", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Franz Josef Land.
+        /// </summary>
+        internal static string province_franz_josef_land {
+            get {
+                return ResourceManager.GetString("province_franz_josef_land", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Severnaya Zemlya.
+        /// </summary>
+        internal static string province_severnaya_zemlya {
+            get {
+                return ResourceManager.GetString("province_severnaya_zemlya", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Canadian Arctic Islands.
+        /// </summary>
+        internal static string province_canadian_arctic_islands {
+            get {
+                return ResourceManager.GetString("province_canadian_arctic_islands", resourceCulture);
+            }
+        }
+
     }
 }

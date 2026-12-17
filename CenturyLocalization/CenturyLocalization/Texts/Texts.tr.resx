@@ -1099,4 +1099,151 @@
   <data name="policy" xml:space="preserve">
     <value>Politika</value>
   </data>
+  <data name="storage_usage_title" xml:space="preserve">
+    <value>Depolama kullanımı</value>
+  </data>
+  <data name="storage_usage_loading" xml:space="preserve">
+    <value>Depolama kullanımı hesaplanıyor...</value>
+  </data>
+  <data name="storage_usage_save_count" xml:space="preserve">
+    <value>{0:N0} kayıtlı oyun</value>
+  </data>
+  <data name="storage_usage_sea_routes" xml:space="preserve">
+    <value>Deniz rotaları</value>
+  </data>
+  <data name="storage_usage_route_count" xml:space="preserve">
+    <value>{0:N0} / {1:N0}</value>
+  </data>
+  <data name="storage_usage_route_accessibility" xml:space="preserve">
+    <value>Deniz rotaları: {0:N1}% ({1:N0} / {2:N0})</value>
+  </data>
+  <data name="storage_usage_corrupt" xml:space="preserve">
+    <value>{0:N0} geçersiz önbelleğe alınmış rota hariç tutuldu.</value>
+  </data>
+  <data name="storage_usage_error" xml:space="preserve">
+    <value>Depolama kullanımı kullanılamıyor.</value>
+  </data>
+  <data name="generating_world" xml:space="preserve">
+    <value>Dünya oluşturuluyor...</value>
+  </data>
+  <data name="loading_save" xml:space="preserve">
+    <value>Kayıtlı oyun yükleniyor...</value>
+  </data>
+  <data name="initializing_seasonal_grid" xml:space="preserve">
+    <value>Mevsimsel deniz ızgarası başlatılıyor...</value>
+  </data>
+  <data name="preparing_seasonal_routes" xml:space="preserve">
+    <value>Deniz rotaları hazırlanıyor...</value>
+  </data>
+  <data name="seasonal_routes_preload_incomplete" xml:space="preserve">
+    <value>Deniz rotaları tamamen hazırlanamadı; oyun sırasında hesaplanacak.</value>
+  </data>
+  <data name="economic_goal_unavailable" xml:space="preserve">
+    <value>Ekonomik hedef artık kullanılamıyor. Başka bir seçenek belirleyin.</value>
+  </data>
+  <data name="country_count" xml:space="preserve">
+    <value>{0} ülke</value>
+  </data>
+  <data name="map_military_march_speed" xml:space="preserve">
+    <value>Yürüyüş hızı: {0} km/gün</value>
+  </data>
+  <data name="map_military_march_blocked" xml:space="preserve">
+    <value>Yürüyüş engellendi (hız {0} km/gün)</value>
+  </data>
+  <data name="map_military_air_speed" xml:space="preserve">
+    <value>Uçuş hızı: {0}</value>
+  </data>
+  <data name="map_military_air_blocked" xml:space="preserve">
+    <value>engellendi</value>
+  </data>
+  <data name="map_military_air_water" xml:space="preserve">
+    <value>Su üzerinde</value>
+  </data>
+  <data name="map_sea_zone_name" xml:space="preserve">
+    <value>Deniz bölgesi {0}</value>
+  </data>
+  <data name="map_sea_zone_frozen" xml:space="preserve">
+    <value>Gemilere kapalı (buzlu)</value>
+  </data>
+  <data name="map_sea_zone_open" xml:space="preserve">
+    <value>Gemilerle geçilebilir</value>
+  </data>
+  <data name="map_sea_zone_uncertain" xml:space="preserve">
+    <value>Gemilerle geçilebilir; eksik buz verileri donma durumunu belirsiz kılıyor.</value>
+  </data>
+  <data name="unknown_location" xml:space="preserve">
+    <value>Bilinmeyen konum</value>
+  </data>
+  <data name="battle_territorial_score_impact" xml:space="preserve">
+    <value>Saldıranların bölgesel puanı: {0}</value>
+  </data>
+  <data name="war_score_attackers_description" xml:space="preserve">
+    <value>Saldıranların savaş puanı: {0}</value>
+  </data>
+  <data name="map_military_current" xml:space="preserve">
+    <value>Mevcut</value>
+  </data>
+  <data name="map_military_home" xml:space="preserve">
+    <value>Üs</value>
+  </data>
+  <data name="map_military_destination" xml:space="preserve">
+    <value>Varış noktası</value>
+  </data>
+  <data name="map_military_force_number" xml:space="preserve">
+    <value>Kuvvet {0}</value>
+  </data>
+  <data name="map_military_garrison" xml:space="preserve">
+    <value>Garnizon</value>
+  </data>
+  <data name="map_military_open_country" xml:space="preserve">
+    <value>{0} ülkesini aç</value>
+  </data>
+  <data name="map_military_details_unavailable" xml:space="preserve">
+    <value>Bu kuvvetler artık mevcut değil.</value>
+  </data>
+  <data name="map_military_naval_water" xml:space="preserve">
+    <value>Denizde</value>
+  </data>
+  <data name="map_military_naval_speed" xml:space="preserve">
+    <value>Seyir hızı: {0} km/gün; menzil: {1} km; alınan yol: {2} km</value>
+  </data>
+  <data name="leave_alliance_confirmation" xml:space="preserve">
+    <value>Bu ittifaktan ayrılmak istediğinizden emin misiniz?</value>
+  </data>
+  <data name="factories_title" xml:space="preserve">
+    <value>Fabrikalar</value>
+  </data>
+  <data name="alliance_invitation_cooldown" xml:space="preserve">
+    <value>Bu ülkeyi {0} tarihinde yeniden davet edebilirsiniz.</value>
+  </data>
+  <data name="alliance_invitation_unavailable" xml:space="preserve">
+    <value>Bu ittifak daveti artık kullanılamıyor.</value>
+  </data>
+  <data name="transfer_province_action_description" xml:space="preserve">
+    <value>{0} bölgesini {1} ülkesine devreder</value>
+  </data>
+  <data name="leave_world_war_action_description" xml:space="preserve">
+    <value>Ayrı bir barış yaparak dünya savaşından çıkar</value>
+  </data>
+  <data name="timed_relation_effect_action_description" xml:space="preserve">
+    <value>{0} {1} {2} (Bitiş: {3})</value>
+  </data>
+  <data name="annexed_country_action_description" xml:space="preserve">
+    <value>{0} ilhak edildi</value>
+  </data>
+  <data name="event_action_target_country_not_found" xml:space="preserve">
+    <value>Hedef ülke bulunamadı: {0}</value>
+  </data>
+  <data name="diplomacy_call_to_arms_defend_participants" xml:space="preserve">
+    <value>{0}{1} müttefikimize {3} savaşında {2} saldırdı. Onu savunmak için savaşa katılalım mı?</value>
+  </data>
+  <data name="diplomacy_call_to_arms_attack_participants" xml:space="preserve">
+    <value>{3} savaşını başlatan müttefikimiz {0}{1}, {2} ile savaşıyor ve bizi savaşa katılmaya çağırıyor. Yanında yer alalım mı?</value>
+  </data>
+  <data name="diplomacy_call_to_arms_together_with" xml:space="preserve">
+    <value> ({0} ile birlikte)</value>
+  </data>
+  <data name="diplomacy_call_to_arms_both_sides_participants" xml:space="preserve">
+    <value>{2} savaşında saldıran taraf ({0}) savunan tarafla ({1}) savaşıyor ve biz her iki tarafla da müttefikiz. Bir tarafa katılmak diğer tarafla ittifakımızı sona erdirir. Hangi tarafı seçiyoruz?</value>
+  </data>
 </root>

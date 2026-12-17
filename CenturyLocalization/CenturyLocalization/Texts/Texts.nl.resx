@@ -1080,4 +1080,151 @@ Wanneer de wereldspanning 100% bereikt, wordt een wereldoorlog ontketend en word
   <data name="policy" xml:space="preserve">
     <value>Beleid</value>
   </data>
+  <data name="storage_usage_title" xml:space="preserve">
+    <value>Opslaggebruik</value>
+  </data>
+  <data name="storage_usage_loading" xml:space="preserve">
+    <value>Opslaggebruik berekenen...</value>
+  </data>
+  <data name="storage_usage_save_count" xml:space="preserve">
+    <value>{0:N0} opgeslagen spellen</value>
+  </data>
+  <data name="storage_usage_sea_routes" xml:space="preserve">
+    <value>Zeeroutes</value>
+  </data>
+  <data name="storage_usage_route_count" xml:space="preserve">
+    <value>{0:N0} / {1:N0}</value>
+  </data>
+  <data name="storage_usage_route_accessibility" xml:space="preserve">
+    <value>Zeeroutes: {0:N1}% ({1:N0} / {2:N0})</value>
+  </data>
+  <data name="storage_usage_corrupt" xml:space="preserve">
+    <value>{0:N0} ongeldige gecachte routes zijn uitgesloten.</value>
+  </data>
+  <data name="storage_usage_error" xml:space="preserve">
+    <value>Opslaggebruik is niet beschikbaar.</value>
+  </data>
+  <data name="generating_world" xml:space="preserve">
+    <value>Wereld genereren...</value>
+  </data>
+  <data name="loading_save" xml:space="preserve">
+    <value>Opgeslagen spel laden...</value>
+  </data>
+  <data name="initializing_seasonal_grid" xml:space="preserve">
+    <value>Seizoensgebonden zeeraster initialiseren...</value>
+  </data>
+  <data name="preparing_seasonal_routes" xml:space="preserve">
+    <value>Zeeroutes voorbereiden...</value>
+  </data>
+  <data name="seasonal_routes_preload_incomplete" xml:space="preserve">
+    <value>De zeeroutes konden niet volledig worden voorbereid; ze worden tijdens het spelen berekend.</value>
+  </data>
+  <data name="economic_goal_unavailable" xml:space="preserve">
+    <value>Het economische doel is niet meer beschikbaar. Kies een andere optie.</value>
+  </data>
+  <data name="country_count" xml:space="preserve">
+    <value>{0} landen</value>
+  </data>
+  <data name="map_military_march_speed" xml:space="preserve">
+    <value>Marsnelheid: {0} km/dag</value>
+  </data>
+  <data name="map_military_march_blocked" xml:space="preserve">
+    <value>Mars geblokkeerd (snelheid {0} km/dag)</value>
+  </data>
+  <data name="map_military_air_speed" xml:space="preserve">
+    <value>Vliegsnelheid: {0}</value>
+  </data>
+  <data name="map_military_air_blocked" xml:space="preserve">
+    <value>geblokkeerd</value>
+  </data>
+  <data name="map_military_air_water" xml:space="preserve">
+    <value>Boven water</value>
+  </data>
+  <data name="map_sea_zone_name" xml:space="preserve">
+    <value>Zeegebied {0}</value>
+  </data>
+  <data name="map_sea_zone_frozen" xml:space="preserve">
+    <value>Bevroren voor schepen</value>
+  </data>
+  <data name="map_sea_zone_open" xml:space="preserve">
+    <value>Bevaarbaar voor schepen</value>
+  </data>
+  <data name="map_sea_zone_uncertain" xml:space="preserve">
+    <value>Bevaarbaar voor schepen; door onvolledige ijsgegevens is onzeker of het gebied bevriest.</value>
+  </data>
+  <data name="unknown_location" xml:space="preserve">
+    <value>Onbekende locatie</value>
+  </data>
+  <data name="battle_territorial_score_impact" xml:space="preserve">
+    <value>Territoriale score voor aanvallers: {0}</value>
+  </data>
+  <data name="war_score_attackers_description" xml:space="preserve">
+    <value>Oorlogsscore voor aanvallers: {0}</value>
+  </data>
+  <data name="map_military_current" xml:space="preserve">
+    <value>Huidig</value>
+  </data>
+  <data name="map_military_home" xml:space="preserve">
+    <value>Thuis</value>
+  </data>
+  <data name="map_military_destination" xml:space="preserve">
+    <value>Bestemming</value>
+  </data>
+  <data name="map_military_force_number" xml:space="preserve">
+    <value>Eenheid {0}</value>
+  </data>
+  <data name="map_military_garrison" xml:space="preserve">
+    <value>Garnizoen</value>
+  </data>
+  <data name="map_military_open_country" xml:space="preserve">
+    <value>{0} openen</value>
+  </data>
+  <data name="map_military_details_unavailable" xml:space="preserve">
+    <value>Deze troepen zijn niet meer beschikbaar.</value>
+  </data>
+  <data name="map_military_naval_water" xml:space="preserve">
+    <value>Op zee</value>
+  </data>
+  <data name="map_military_naval_speed" xml:space="preserve">
+    <value>Vaarsnelheid: {0} km/dag; bereik: {1} km; gevaren: {2} km</value>
+  </data>
+  <data name="leave_alliance_confirmation" xml:space="preserve">
+    <value>Weet je zeker dat je deze alliantie wilt verlaten?</value>
+  </data>
+  <data name="factories_title" xml:space="preserve">
+    <value>Fabrieken</value>
+  </data>
+  <data name="alliance_invitation_cooldown" xml:space="preserve">
+    <value>Je kunt dit land weer uitnodigen op {0}.</value>
+  </data>
+  <data name="alliance_invitation_unavailable" xml:space="preserve">
+    <value>Deze uitnodiging voor de alliantie is niet meer beschikbaar.</value>
+  </data>
+  <data name="transfer_province_action_description" xml:space="preserve">
+    <value>Draagt {0} over aan {1}</value>
+  </data>
+  <data name="leave_world_war_action_description" xml:space="preserve">
+    <value>Verlaat de wereldoorlog met een afzonderlijke vrede</value>
+  </data>
+  <data name="timed_relation_effect_action_description" xml:space="preserve">
+    <value>{0} {1} {2} (Eindigt: {3})</value>
+  </data>
+  <data name="annexed_country_action_description" xml:space="preserve">
+    <value>{0} geannexeerd</value>
+  </data>
+  <data name="event_action_target_country_not_found" xml:space="preserve">
+    <value>Doelland niet gevonden: {0}</value>
+  </data>
+  <data name="diplomacy_call_to_arms_defend_participants" xml:space="preserve">
+    <value>Onze bondgenoot {0}{1} is aangevallen door {2} in {3}. Doen we mee aan de oorlog om hen te verdedigen?</value>
+  </data>
+  <data name="diplomacy_call_to_arms_attack_participants" xml:space="preserve">
+    <value>Onze bondgenoot {0}{1}, die {3} begon, vecht tegen {2} en roept ons op om mee te doen aan de oorlog. Sluiten we ons bij hen aan?</value>
+  </data>
+  <data name="diplomacy_call_to_arms_together_with" xml:space="preserve">
+    <value> (samen met {0})</value>
+  </data>
+  <data name="diplomacy_call_to_arms_both_sides_participants" xml:space="preserve">
+    <value>In {2} vecht de aanvallende zijde ({0}) tegen de verdedigende zijde ({1}), en wij zijn met beide zijden verbonden. Als we één zijde kiezen, verliezen we onze bondgenootschappen met de andere. Welke zijde kiezen we?</value>
+  </data>
 </root>

@@ -1080,4 +1080,151 @@
   <data name="policy" xml:space="preserve">
     <value>سياسة</value>
   </data>
+  <data name="storage_usage_title" xml:space="preserve">
+    <value>استخدام التخزين</value>
+  </data>
+  <data name="storage_usage_loading" xml:space="preserve">
+    <value>جارٍ حساب استخدام التخزين...</value>
+  </data>
+  <data name="storage_usage_save_count" xml:space="preserve">
+    <value>{0:N0} من ملفات الحفظ</value>
+  </data>
+  <data name="storage_usage_sea_routes" xml:space="preserve">
+    <value>المسارات البحرية</value>
+  </data>
+  <data name="storage_usage_route_count" xml:space="preserve">
+    <value>{0:N0} / {1:N0}</value>
+  </data>
+  <data name="storage_usage_route_accessibility" xml:space="preserve">
+    <value>المسارات البحرية: {0:N1}% ({1:N0} / {2:N0})</value>
+  </data>
+  <data name="storage_usage_corrupt" xml:space="preserve">
+    <value>تم استبعاد {0:N0} من المسارات المخزنة المؤقتًا غير الصالحة.</value>
+  </data>
+  <data name="storage_usage_error" xml:space="preserve">
+    <value>تعذّر عرض استخدام التخزين.</value>
+  </data>
+  <data name="generating_world" xml:space="preserve">
+    <value>جارٍ إنشاء العالم...</value>
+  </data>
+  <data name="loading_save" xml:space="preserve">
+    <value>جارٍ تحميل اللعبة المحفوظة...</value>
+  </data>
+  <data name="initializing_seasonal_grid" xml:space="preserve">
+    <value>جارٍ تهيئة الشبكة البحرية الموسمية...</value>
+  </data>
+  <data name="preparing_seasonal_routes" xml:space="preserve">
+    <value>جارٍ إعداد المسارات البحرية...</value>
+  </data>
+  <data name="seasonal_routes_preload_incomplete" xml:space="preserve">
+    <value>تعذّر إعداد جميع المسارات البحرية؛ وسيتم حسابها أثناء اللعب.</value>
+  </data>
+  <data name="economic_goal_unavailable" xml:space="preserve">
+    <value>لم يعد الهدف الاقتصادي متاحًا. اختر خيارًا آخر.</value>
+  </data>
+  <data name="country_count" xml:space="preserve">
+    <value>{0} دول</value>
+  </data>
+  <data name="map_military_march_speed" xml:space="preserve">
+    <value>سرعة التقدم: {0} كم/يوم</value>
+  </data>
+  <data name="map_military_march_blocked" xml:space="preserve">
+    <value>التقدم متعذّر (السرعة {0} كم/يوم)</value>
+  </data>
+  <data name="map_military_air_speed" xml:space="preserve">
+    <value>سرعة الطيران: {0}</value>
+  </data>
+  <data name="map_military_air_blocked" xml:space="preserve">
+    <value>متعذّر</value>
+  </data>
+  <data name="map_military_air_water" xml:space="preserve">
+    <value>فوق الماء</value>
+  </data>
+  <data name="map_sea_zone_name" xml:space="preserve">
+    <value>منطقة بحرية {0}</value>
+  </data>
+  <data name="map_sea_zone_frozen" xml:space="preserve">
+    <value>متجمّدة أمام السفن</value>
+  </data>
+  <data name="map_sea_zone_open" xml:space="preserve">
+    <value>صالحة للملاحة البحرية</value>
+  </data>
+  <data name="map_sea_zone_uncertain" xml:space="preserve">
+    <value>صالحة للملاحة البحرية؛ لكن نقص بيانات الجليد يجعل احتمال التجمد غير مؤكد.</value>
+  </data>
+  <data name="unknown_location" xml:space="preserve">
+    <value>موقع غير معروف</value>
+  </data>
+  <data name="battle_territorial_score_impact" xml:space="preserve">
+    <value>النقاط الإقليمية للمهاجمين: {0}</value>
+  </data>
+  <data name="war_score_attackers_description" xml:space="preserve">
+    <value>نقاط الحرب للمهاجمين: {0}</value>
+  </data>
+  <data name="map_military_current" xml:space="preserve">
+    <value>الحالي</value>
+  </data>
+  <data name="map_military_home" xml:space="preserve">
+    <value>القاعدة</value>
+  </data>
+  <data name="map_military_destination" xml:space="preserve">
+    <value>الوجهة</value>
+  </data>
+  <data name="map_military_force_number" xml:space="preserve">
+    <value>قوة {0}</value>
+  </data>
+  <data name="map_military_garrison" xml:space="preserve">
+    <value>الحامية</value>
+  </data>
+  <data name="map_military_open_country" xml:space="preserve">
+    <value>افتح {0}</value>
+  </data>
+  <data name="map_military_details_unavailable" xml:space="preserve">
+    <value>لم تعد هذه القوات متاحة.</value>
+  </data>
+  <data name="map_military_naval_water" xml:space="preserve">
+    <value>في البحر</value>
+  </data>
+  <data name="map_military_naval_speed" xml:space="preserve">
+    <value>سرعة الإبحار: {0} كم/يوم؛ المدى: {1} كم؛ المسافة المبحرة: {2} كم</value>
+  </data>
+  <data name="leave_alliance_confirmation" xml:space="preserve">
+    <value>هل أنت متأكد من رغبتك في مغادرة هذا التحالف؟</value>
+  </data>
+  <data name="factories_title" xml:space="preserve">
+    <value>المصانع</value>
+  </data>
+  <data name="alliance_invitation_cooldown" xml:space="preserve">
+    <value>يمكنك دعوة هذه الدولة مجددًا في {0}.</value>
+  </data>
+  <data name="alliance_invitation_unavailable" xml:space="preserve">
+    <value>لم تعد دعوة هذا التحالف متاحة.</value>
+  </data>
+  <data name="transfer_province_action_description" xml:space="preserve">
+    <value>نقل {0} إلى {1}</value>
+  </data>
+  <data name="leave_world_war_action_description" xml:space="preserve">
+    <value>ينسحب من الحرب العالمية بعقد سلام منفصل</value>
+  </data>
+  <data name="timed_relation_effect_action_description" xml:space="preserve">
+    <value>{0} {1} {2} (ينتهي: {3})</value>
+  </data>
+  <data name="annexed_country_action_description" xml:space="preserve">
+    <value>تم ضم {0}</value>
+  </data>
+  <data name="event_action_target_country_not_found" xml:space="preserve">
+    <value>لم يتم العثور على الدولة المستهدفة: {0}</value>
+  </data>
+  <data name="diplomacy_call_to_arms_defend_participants" xml:space="preserve">
+    <value>تعرض حليفنا {0}{1} لهجوم من {2} في {3}. هل ننضم إلى الحرب للدفاع عنه؟</value>
+  </data>
+  <data name="diplomacy_call_to_arms_attack_participants" xml:space="preserve">
+    <value>حليفنا {0}{1}، الذي بدأ {3}، يقاتل {2} ويدعونا للانضمام إلى الحرب. هل ننضم إليه؟</value>
+  </data>
+  <data name="diplomacy_call_to_arms_together_with" xml:space="preserve">
+    <value> (مع {0})</value>
+  </data>
+  <data name="diplomacy_call_to_arms_both_sides_participants" xml:space="preserve">
+    <value>في {2}، يقاتل الجانب المهاجم ({0}) الجانب المدافع ({1})، ونحن حليف للطرفين. الانضمام إلى أحد الطرفين سينهي تحالفنا مع الطرف الآخر. إلى أي جانب ننضم؟</value>
+  </data>
 </root>

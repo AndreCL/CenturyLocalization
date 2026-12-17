@@ -1080,4 +1080,151 @@ Ketika Ketegangan Dunia mencapai 100%, Perang Dunia akan dipicu dan nilainya dia
   <data name="policy" xml:space="preserve">
     <value>Kebijakan</value>
   </data>
+  <data name="storage_usage_title" xml:space="preserve">
+    <value>Penggunaan penyimpanan</value>
+  </data>
+  <data name="storage_usage_loading" xml:space="preserve">
+    <value>Menghitung penggunaan penyimpanan...</value>
+  </data>
+  <data name="storage_usage_save_count" xml:space="preserve">
+    <value>{0:N0} penyimpanan permainan</value>
+  </data>
+  <data name="storage_usage_sea_routes" xml:space="preserve">
+    <value>Rute laut</value>
+  </data>
+  <data name="storage_usage_route_count" xml:space="preserve">
+    <value>{0:N0} / {1:N0}</value>
+  </data>
+  <data name="storage_usage_route_accessibility" xml:space="preserve">
+    <value>Rute laut: {0:N1}% ({1:N0} / {2:N0})</value>
+  </data>
+  <data name="storage_usage_corrupt" xml:space="preserve">
+    <value>{0:N0} rute cache yang tidak valid dikecualikan.</value>
+  </data>
+  <data name="storage_usage_error" xml:space="preserve">
+    <value>Penggunaan penyimpanan tidak tersedia.</value>
+  </data>
+  <data name="generating_world" xml:space="preserve">
+    <value>Membuat dunia...</value>
+  </data>
+  <data name="loading_save" xml:space="preserve">
+    <value>Memuat permainan tersimpan...</value>
+  </data>
+  <data name="initializing_seasonal_grid" xml:space="preserve">
+    <value>Menginisialisasi petak laut musiman...</value>
+  </data>
+  <data name="preparing_seasonal_routes" xml:space="preserve">
+    <value>Menyiapkan rute laut...</value>
+  </data>
+  <data name="seasonal_routes_preload_incomplete" xml:space="preserve">
+    <value>Rute laut tidak dapat disiapkan sepenuhnya; rute akan dihitung selama permainan.</value>
+  </data>
+  <data name="economic_goal_unavailable" xml:space="preserve">
+    <value>Tujuan ekonomi tidak lagi tersedia. Pilih opsi lain.</value>
+  </data>
+  <data name="country_count" xml:space="preserve">
+    <value>{0} negara</value>
+  </data>
+  <data name="map_military_march_speed" xml:space="preserve">
+    <value>Kecepatan gerak: {0} km/hari</value>
+  </data>
+  <data name="map_military_march_blocked" xml:space="preserve">
+    <value>Gerak terhalang (kecepatan {0} km/hari)</value>
+  </data>
+  <data name="map_military_air_speed" xml:space="preserve">
+    <value>Kecepatan terbang: {0}</value>
+  </data>
+  <data name="map_military_air_blocked" xml:space="preserve">
+    <value>terhalang</value>
+  </data>
+  <data name="map_military_air_water" xml:space="preserve">
+    <value>Di atas air</value>
+  </data>
+  <data name="map_sea_zone_name" xml:space="preserve">
+    <value>Zona laut {0}</value>
+  </data>
+  <data name="map_sea_zone_frozen" xml:space="preserve">
+    <value>Tertutup es bagi kapal</value>
+  </data>
+  <data name="map_sea_zone_open" xml:space="preserve">
+    <value>Dapat dilayari kapal</value>
+  </data>
+  <data name="map_sea_zone_uncertain" xml:space="preserve">
+    <value>Dapat dilayari kapal; data es yang tidak lengkap membuat kemungkinan pembekuan tidak pasti.</value>
+  </data>
+  <data name="unknown_location" xml:space="preserve">
+    <value>Lokasi tidak diketahui</value>
+  </data>
+  <data name="battle_territorial_score_impact" xml:space="preserve">
+    <value>Skor wilayah untuk penyerang: {0}</value>
+  </data>
+  <data name="war_score_attackers_description" xml:space="preserve">
+    <value>Skor perang untuk penyerang: {0}</value>
+  </data>
+  <data name="map_military_current" xml:space="preserve">
+    <value>Saat ini</value>
+  </data>
+  <data name="map_military_home" xml:space="preserve">
+    <value>Asal</value>
+  </data>
+  <data name="map_military_destination" xml:space="preserve">
+    <value>Tujuan</value>
+  </data>
+  <data name="map_military_force_number" xml:space="preserve">
+    <value>Pasukan {0}</value>
+  </data>
+  <data name="map_military_garrison" xml:space="preserve">
+    <value>Garnisun</value>
+  </data>
+  <data name="map_military_open_country" xml:space="preserve">
+    <value>Buka {0}</value>
+  </data>
+  <data name="map_military_details_unavailable" xml:space="preserve">
+    <value>Pasukan ini tidak lagi tersedia.</value>
+  </data>
+  <data name="map_military_naval_water" xml:space="preserve">
+    <value>Di laut</value>
+  </data>
+  <data name="map_military_naval_speed" xml:space="preserve">
+    <value>Kecepatan berlayar: {0} km/hari; jangkauan: {1} km; jarak tempuh: {2} km</value>
+  </data>
+  <data name="leave_alliance_confirmation" xml:space="preserve">
+    <value>Yakin ingin meninggalkan aliansi ini?</value>
+  </data>
+  <data name="factories_title" xml:space="preserve">
+    <value>Pabrik</value>
+  </data>
+  <data name="alliance_invitation_cooldown" xml:space="preserve">
+    <value>Anda dapat mengundang negara ini lagi pada {0}.</value>
+  </data>
+  <data name="alliance_invitation_unavailable" xml:space="preserve">
+    <value>Undangan aliansi ini tidak lagi tersedia.</value>
+  </data>
+  <data name="transfer_province_action_description" xml:space="preserve">
+    <value>Memindahkan {0} ke {1}</value>
+  </data>
+  <data name="leave_world_war_action_description" xml:space="preserve">
+    <value>Keluar dari perang dunia dengan mengadakan perdamaian terpisah</value>
+  </data>
+  <data name="timed_relation_effect_action_description" xml:space="preserve">
+    <value>{0} {1} {2} (Berakhir: {3})</value>
+  </data>
+  <data name="annexed_country_action_description" xml:space="preserve">
+    <value>Menganeksasi {0}</value>
+  </data>
+  <data name="event_action_target_country_not_found" xml:space="preserve">
+    <value>Negara tujuan tidak ditemukan: {0}</value>
+  </data>
+  <data name="diplomacy_call_to_arms_defend_participants" xml:space="preserve">
+    <value>Sekutu kita {0}{1} telah diserang oleh {2} di {3}. Apakah kita bergabung dalam perang untuk membelanya?</value>
+  </data>
+  <data name="diplomacy_call_to_arms_attack_participants" xml:space="preserve">
+    <value>Sekutu kita {0}{1}, yang memulai {3}, sedang melawan {2} dan meminta kita bergabung dalam perang. Apakah kita bergabung dengannya?</value>
+  </data>
+  <data name="diplomacy_call_to_arms_together_with" xml:space="preserve">
+    <value> (bersama {0})</value>
+  </data>
+  <data name="diplomacy_call_to_arms_both_sides_participants" xml:space="preserve">
+    <value>Dalam {2}, pihak penyerang ({0}) melawan pihak bertahan ({1}), dan kita bersekutu dengan keduanya. Bergabung dengan salah satu pihak akan mengakhiri aliansi kita dengan pihak lainnya. Kita memilih pihak yang mana?</value>
+  </data>
 </root>

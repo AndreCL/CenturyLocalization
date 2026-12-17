@@ -1085,4 +1085,151 @@
   <data name="policy" xml:space="preserve">
     <value>Политика</value>
   </data>
+  <data name="storage_usage_title" xml:space="preserve">
+    <value>Использование хранилища</value>
+  </data>
+  <data name="storage_usage_loading" xml:space="preserve">
+    <value>Расчёт использования хранилища...</value>
+  </data>
+  <data name="storage_usage_save_count" xml:space="preserve">
+    <value>Сохранений: {0:N0}</value>
+  </data>
+  <data name="storage_usage_sea_routes" xml:space="preserve">
+    <value>Морские маршруты</value>
+  </data>
+  <data name="storage_usage_route_count" xml:space="preserve">
+    <value>{0:N0} / {1:N0}</value>
+  </data>
+  <data name="storage_usage_route_accessibility" xml:space="preserve">
+    <value>Морские маршруты: {0:N1}% ({1:N0} / {2:N0})</value>
+  </data>
+  <data name="storage_usage_corrupt" xml:space="preserve">
+    <value>Исключено недействительных маршрутов в кэше: {0:N0}.</value>
+  </data>
+  <data name="storage_usage_error" xml:space="preserve">
+    <value>Данные об использовании хранилища недоступны.</value>
+  </data>
+  <data name="generating_world" xml:space="preserve">
+    <value>Создание мира...</value>
+  </data>
+  <data name="loading_save" xml:space="preserve">
+    <value>Загрузка сохранения...</value>
+  </data>
+  <data name="initializing_seasonal_grid" xml:space="preserve">
+    <value>Подготовка сезонной морской сетки...</value>
+  </data>
+  <data name="preparing_seasonal_routes" xml:space="preserve">
+    <value>Подготовка морских маршрутов...</value>
+  </data>
+  <data name="seasonal_routes_preload_incomplete" xml:space="preserve">
+    <value>Не удалось полностью подготовить морские маршруты; они будут рассчитываться во время игры.</value>
+  </data>
+  <data name="economic_goal_unavailable" xml:space="preserve">
+    <value>Экономическая цель больше недоступна. Выберите другой вариант.</value>
+  </data>
+  <data name="country_count" xml:space="preserve">
+    <value>Стран: {0}</value>
+  </data>
+  <data name="map_military_march_speed" xml:space="preserve">
+    <value>Скорость марша: {0} км/день</value>
+  </data>
+  <data name="map_military_march_blocked" xml:space="preserve">
+    <value>Марш заблокирован (скорость {0} км/день)</value>
+  </data>
+  <data name="map_military_air_speed" xml:space="preserve">
+    <value>Скорость полёта: {0}</value>
+  </data>
+  <data name="map_military_air_blocked" xml:space="preserve">
+    <value>заблокировано</value>
+  </data>
+  <data name="map_military_air_water" xml:space="preserve">
+    <value>Над водой</value>
+  </data>
+  <data name="map_sea_zone_name" xml:space="preserve">
+    <value>Морская зона {0}</value>
+  </data>
+  <data name="map_sea_zone_frozen" xml:space="preserve">
+    <value>Покрыта льдом, суда не проходят</value>
+  </data>
+  <data name="map_sea_zone_open" xml:space="preserve">
+    <value>Судоходна</value>
+  </data>
+  <data name="map_sea_zone_uncertain" xml:space="preserve">
+    <value>Судоходна; неполные данные о льдах не позволяют определить вероятность замерзания.</value>
+  </data>
+  <data name="unknown_location" xml:space="preserve">
+    <value>Неизвестное местоположение</value>
+  </data>
+  <data name="battle_territorial_score_impact" xml:space="preserve">
+    <value>Территориальный счёт атакующих: {0}</value>
+  </data>
+  <data name="war_score_attackers_description" xml:space="preserve">
+    <value>Военный счёт атакующих: {0}</value>
+  </data>
+  <data name="map_military_current" xml:space="preserve">
+    <value>Текущая позиция</value>
+  </data>
+  <data name="map_military_home" xml:space="preserve">
+    <value>Дом</value>
+  </data>
+  <data name="map_military_destination" xml:space="preserve">
+    <value>Пункт назначения</value>
+  </data>
+  <data name="map_military_force_number" xml:space="preserve">
+    <value>Отряд {0}</value>
+  </data>
+  <data name="map_military_garrison" xml:space="preserve">
+    <value>Гарнизон</value>
+  </data>
+  <data name="map_military_open_country" xml:space="preserve">
+    <value>Открыть: {0}</value>
+  </data>
+  <data name="map_military_details_unavailable" xml:space="preserve">
+    <value>Эти войска больше недоступны.</value>
+  </data>
+  <data name="map_military_naval_water" xml:space="preserve">
+    <value>В море</value>
+  </data>
+  <data name="map_military_naval_speed" xml:space="preserve">
+    <value>Скорость плавания: {0} км/день; дальность: {1} км; пройдено: {2} км</value>
+  </data>
+  <data name="leave_alliance_confirmation" xml:space="preserve">
+    <value>Вы уверены, что хотите покинуть этот альянс?</value>
+  </data>
+  <data name="factories_title" xml:space="preserve">
+    <value>Фабрики</value>
+  </data>
+  <data name="alliance_invitation_cooldown" xml:space="preserve">
+    <value>Вы сможете снова пригласить эту страну {0}.</value>
+  </data>
+  <data name="alliance_invitation_unavailable" xml:space="preserve">
+    <value>Это приглашение в альянс больше недоступно.</value>
+  </data>
+  <data name="transfer_province_action_description" xml:space="preserve">
+    <value>Передаёт {0} стране {1}</value>
+  </data>
+  <data name="leave_world_war_action_description" xml:space="preserve">
+    <value>Выходит из мировой войны, заключив сепаратный мир</value>
+  </data>
+  <data name="timed_relation_effect_action_description" xml:space="preserve">
+    <value>{0} {1} {2} (Окончание: {3})</value>
+  </data>
+  <data name="annexed_country_action_description" xml:space="preserve">
+    <value>Аннексирована страна {0}</value>
+  </data>
+  <data name="event_action_target_country_not_found" xml:space="preserve">
+    <value>Целевая страна не найдена: {0}</value>
+  </data>
+  <data name="diplomacy_call_to_arms_defend_participants" xml:space="preserve">
+    <value>Наш союзник {0}{1} подвергся нападению {2} в войне {3}. Вступим в войну, чтобы защитить его?</value>
+  </data>
+  <data name="diplomacy_call_to_arms_attack_participants" xml:space="preserve">
+    <value>Наш союзник {0}{1}, начавший {3}, воюет с {2} и призывает нас вступить в войну. Присоединимся к нему?</value>
+  </data>
+  <data name="diplomacy_call_to_arms_together_with" xml:space="preserve">
+    <value> (вместе с {0})</value>
+  </data>
+  <data name="diplomacy_call_to_arms_both_sides_participants" xml:space="preserve">
+    <value>В войне {2} атакующая сторона ({0}) сражается с обороняющейся ({1}), а мы состоим в союзе с обеими сторонами. Вступление на одну сторону разорвёт наши союзы с другой. Кого поддержать?</value>
+  </data>
 </root>

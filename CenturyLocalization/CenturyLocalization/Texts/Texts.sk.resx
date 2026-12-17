@@ -1098,4 +1098,151 @@ Keď svetové napätie dosiahne 100%, spustí sa svetová vojna a resetuje sa.
   <data name="policy" xml:space="preserve">
     <value>Politika</value>
   </data>
+  <data name="storage_usage_title" xml:space="preserve">
+    <value>Využitie úložiska</value>
+  </data>
+  <data name="storage_usage_loading" xml:space="preserve">
+    <value>Počítava sa využitie úložiska...</value>
+  </data>
+  <data name="storage_usage_save_count" xml:space="preserve">
+    <value>{0:N0} uložených hier</value>
+  </data>
+  <data name="storage_usage_sea_routes" xml:space="preserve">
+    <value>Námorné trasy</value>
+  </data>
+  <data name="storage_usage_route_count" xml:space="preserve">
+    <value>{0:N0} / {1:N0}</value>
+  </data>
+  <data name="storage_usage_route_accessibility" xml:space="preserve">
+    <value>Námorné trasy: {0:N1}% ({1:N0} / {2:N0})</value>
+  </data>
+  <data name="storage_usage_corrupt" xml:space="preserve">
+    <value>Vylúčených neplatných trás v medzipamäti: {0:N0}.</value>
+  </data>
+  <data name="storage_usage_error" xml:space="preserve">
+    <value>Využitie úložiska nie je dostupné.</value>
+  </data>
+  <data name="generating_world" xml:space="preserve">
+    <value>Generuje sa svet...</value>
+  </data>
+  <data name="loading_save" xml:space="preserve">
+    <value>Načítava sa uložená hra...</value>
+  </data>
+  <data name="initializing_seasonal_grid" xml:space="preserve">
+    <value>Inicializuje sa sezónna námorná sieť...</value>
+  </data>
+  <data name="preparing_seasonal_routes" xml:space="preserve">
+    <value>Pripravujú sa námorné trasy...</value>
+  </data>
+  <data name="seasonal_routes_preload_incomplete" xml:space="preserve">
+    <value>Námorné trasy sa nepodarilo úplne pripraviť; vypočítajú sa počas hry.</value>
+  </data>
+  <data name="economic_goal_unavailable" xml:space="preserve">
+    <value>Ekonomický cieľ už nie je dostupný. Vyberte inú možnosť.</value>
+  </data>
+  <data name="country_count" xml:space="preserve">
+    <value>{0} krajín</value>
+  </data>
+  <data name="map_military_march_speed" xml:space="preserve">
+    <value>Rýchlosť pochodu: {0} km/deň</value>
+  </data>
+  <data name="map_military_march_blocked" xml:space="preserve">
+    <value>Pochod zablokovaný (rýchlosť {0} km/deň)</value>
+  </data>
+  <data name="map_military_air_speed" xml:space="preserve">
+    <value>Rýchlosť letu: {0}</value>
+  </data>
+  <data name="map_military_air_blocked" xml:space="preserve">
+    <value>zablokované</value>
+  </data>
+  <data name="map_military_air_water" xml:space="preserve">
+    <value>Nad vodou</value>
+  </data>
+  <data name="map_sea_zone_name" xml:space="preserve">
+    <value>Morská zóna {0}</value>
+  </data>
+  <data name="map_sea_zone_frozen" xml:space="preserve">
+    <value>Zamrznutá pre lode</value>
+  </data>
+  <data name="map_sea_zone_open" xml:space="preserve">
+    <value>Plavná pre lode</value>
+  </data>
+  <data name="map_sea_zone_uncertain" xml:space="preserve">
+    <value>Plavná pre lode; neúplné údaje o ľade neumožňujú určiť, či zamrzne.</value>
+  </data>
+  <data name="unknown_location" xml:space="preserve">
+    <value>Neznáme miesto</value>
+  </data>
+  <data name="battle_territorial_score_impact" xml:space="preserve">
+    <value>Územné skóre útočníkov: {0}</value>
+  </data>
+  <data name="war_score_attackers_description" xml:space="preserve">
+    <value>Vojnové skóre útočníkov: {0}</value>
+  </data>
+  <data name="map_military_current" xml:space="preserve">
+    <value>Aktuálne</value>
+  </data>
+  <data name="map_military_home" xml:space="preserve">
+    <value>Domov</value>
+  </data>
+  <data name="map_military_destination" xml:space="preserve">
+    <value>Cieľ</value>
+  </data>
+  <data name="map_military_force_number" xml:space="preserve">
+    <value>Jednotka {0}</value>
+  </data>
+  <data name="map_military_garrison" xml:space="preserve">
+    <value>Posádka</value>
+  </data>
+  <data name="map_military_open_country" xml:space="preserve">
+    <value>Otvoriť {0}</value>
+  </data>
+  <data name="map_military_details_unavailable" xml:space="preserve">
+    <value>Tieto jednotky už nie sú dostupné.</value>
+  </data>
+  <data name="map_military_naval_water" xml:space="preserve">
+    <value>Na mori</value>
+  </data>
+  <data name="map_military_naval_speed" xml:space="preserve">
+    <value>Rýchlosť plavby: {0} km/deň; dosah: {1} km; prejdené: {2} km</value>
+  </data>
+  <data name="leave_alliance_confirmation" xml:space="preserve">
+    <value>Naozaj chcete opustiť túto alianciu?</value>
+  </data>
+  <data name="factories_title" xml:space="preserve">
+    <value>Továrne</value>
+  </data>
+  <data name="alliance_invitation_cooldown" xml:space="preserve">
+    <value>Túto krajinu môžete znova pozvať {0}.</value>
+  </data>
+  <data name="alliance_invitation_unavailable" xml:space="preserve">
+    <value>Toto pozvanie do aliancie už nie je dostupné.</value>
+  </data>
+  <data name="transfer_province_action_description" xml:space="preserve">
+    <value>Prevedie {0} krajine {1}</value>
+  </data>
+  <data name="leave_world_war_action_description" xml:space="preserve">
+    <value>Odchádza zo svetovej vojny uzavretím separátneho mieru</value>
+  </data>
+  <data name="timed_relation_effect_action_description" xml:space="preserve">
+    <value>{0} {1} {2} (Koniec: {3})</value>
+  </data>
+  <data name="annexed_country_action_description" xml:space="preserve">
+    <value>Anexovaná krajina: {0}</value>
+  </data>
+  <data name="event_action_target_country_not_found" xml:space="preserve">
+    <value>Cieľová krajina sa nenašla: {0}</value>
+  </data>
+  <data name="diplomacy_call_to_arms_defend_participants" xml:space="preserve">
+    <value>Náš spojenec {0}{1} bol napadnutý krajinou {2} vo vojne {3}. Zapojíme sa do vojny na jeho obranu?</value>
+  </data>
+  <data name="diplomacy_call_to_arms_attack_participants" xml:space="preserve">
+    <value>Náš spojenec {0}{1}, ktorý začal {3}, bojuje proti {2} a vyzýva nás, aby sme sa zapojili do vojny. Pridáme sa k nemu?</value>
+  </data>
+  <data name="diplomacy_call_to_arms_together_with" xml:space="preserve">
+    <value> (spolu s {0})</value>
+  </data>
+  <data name="diplomacy_call_to_arms_both_sides_participants" xml:space="preserve">
+    <value>Vo vojne {2} bojuje útočiaca strana ({0}) proti brániacej sa strane ({1}) a my sme spojencami oboch strán. Pridaním sa k jednej strane ukončíme spojenectvo s druhou. Ktorú stranu si vyberieme?</value>
+  </data>
 </root>

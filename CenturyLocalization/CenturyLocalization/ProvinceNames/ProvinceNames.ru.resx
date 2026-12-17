@@ -1529,4 +1529,25 @@ There are any number of "resheader" rows that contain simple
   <data name="province_western_nigeria" xml:space="preserve">
     <value>Западная Нигерия</value>
   </data>
+  <data name="province_svalbard" xml:space="preserve">
+    <value>Шпицберген</value>
+  </data>
+  <data name="province_wrangel_island" xml:space="preserve">
+    <value>Остров Врангеля</value>
+  </data>
+  <data name="province_new_siberian_islands" xml:space="preserve">
+    <value>Новосибирские острова</value>
+  </data>
+  <data name="province_novaya_zemlya" xml:space="preserve">
+    <value>Новая Земля</value>
+  </data>
+  <data name="province_franz_josef_land" xml:space="preserve">
+    <value>Земля Франца-Иосифа</value>
+  </data>
+  <data name="province_severnaya_zemlya" xml:space="preserve">
+    <value>Северная Земля</value>
+  </data>
+  <data name="province_canadian_arctic_islands" xml:space="preserve">
+    <value>Канадский Арктический архипелаг</value>
+  </data>
 </root>

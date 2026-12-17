@@ -1100,4 +1100,151 @@ Une fois que la tension mondiale atteint 100 %, une guerre mondiale est déclenc
   <data name="policy" xml:space="preserve">
     <value>Politique</value>
   </data>
+  <data name="storage_usage_title" xml:space="preserve">
+    <value>Utilisation du stockage</value>
+  </data>
+  <data name="storage_usage_loading" xml:space="preserve">
+    <value>Calcul de l’utilisation du stockage...</value>
+  </data>
+  <data name="storage_usage_save_count" xml:space="preserve">
+    <value>{0:N0} sauvegardes</value>
+  </data>
+  <data name="storage_usage_sea_routes" xml:space="preserve">
+    <value>Routes maritimes</value>
+  </data>
+  <data name="storage_usage_route_count" xml:space="preserve">
+    <value>{0:N0} / {1:N0}</value>
+  </data>
+  <data name="storage_usage_route_accessibility" xml:space="preserve">
+    <value>Routes maritimes : {0:N1}% ({1:N0} / {2:N0})</value>
+  </data>
+  <data name="storage_usage_corrupt" xml:space="preserve">
+    <value>{0:N0} itinéraires en cache invalides ont été exclus.</value>
+  </data>
+  <data name="storage_usage_error" xml:space="preserve">
+    <value>L’utilisation du stockage est indisponible.</value>
+  </data>
+  <data name="generating_world" xml:space="preserve">
+    <value>Génération du monde...</value>
+  </data>
+  <data name="loading_save" xml:space="preserve">
+    <value>Chargement de la sauvegarde...</value>
+  </data>
+  <data name="initializing_seasonal_grid" xml:space="preserve">
+    <value>Initialisation de la grille maritime saisonnière...</value>
+  </data>
+  <data name="preparing_seasonal_routes" xml:space="preserve">
+    <value>Préparation des routes maritimes...</value>
+  </data>
+  <data name="seasonal_routes_preload_incomplete" xml:space="preserve">
+    <value>Les routes maritimes n’ont pas pu être entièrement préparées ; elles seront calculées pendant la partie.</value>
+  </data>
+  <data name="economic_goal_unavailable" xml:space="preserve">
+    <value>L’objectif économique n’est plus disponible. Choisissez une autre option.</value>
+  </data>
+  <data name="country_count" xml:space="preserve">
+    <value>{0} pays</value>
+  </data>
+  <data name="map_military_march_speed" xml:space="preserve">
+    <value>Vitesse de marche : {0} km/jour</value>
+  </data>
+  <data name="map_military_march_blocked" xml:space="preserve">
+    <value>Marche bloquée (vitesse : {0} km/jour)</value>
+  </data>
+  <data name="map_military_air_speed" xml:space="preserve">
+    <value>Vitesse de vol : {0}</value>
+  </data>
+  <data name="map_military_air_blocked" xml:space="preserve">
+    <value>bloqué</value>
+  </data>
+  <data name="map_military_air_water" xml:space="preserve">
+    <value>Au-dessus de l’eau</value>
+  </data>
+  <data name="map_sea_zone_name" xml:space="preserve">
+    <value>Zone maritime {0}</value>
+  </data>
+  <data name="map_sea_zone_frozen" xml:space="preserve">
+    <value>Gelée pour les navires</value>
+  </data>
+  <data name="map_sea_zone_open" xml:space="preserve">
+    <value>Navigable par les navires</value>
+  </data>
+  <data name="map_sea_zone_uncertain" xml:space="preserve">
+    <value>Navigable par les navires ; les données incomplètes sur la glace ne permettent pas de déterminer si la zone gèle.</value>
+  </data>
+  <data name="unknown_location" xml:space="preserve">
+    <value>Lieu inconnu</value>
+  </data>
+  <data name="battle_territorial_score_impact" xml:space="preserve">
+    <value>Score territorial des attaquants : {0}</value>
+  </data>
+  <data name="war_score_attackers_description" xml:space="preserve">
+    <value>Score de guerre des attaquants : {0}</value>
+  </data>
+  <data name="map_military_current" xml:space="preserve">
+    <value>Actuel</value>
+  </data>
+  <data name="map_military_home" xml:space="preserve">
+    <value>Base</value>
+  </data>
+  <data name="map_military_destination" xml:space="preserve">
+    <value>Destination</value>
+  </data>
+  <data name="map_military_force_number" xml:space="preserve">
+    <value>Force {0}</value>
+  </data>
+  <data name="map_military_garrison" xml:space="preserve">
+    <value>Garnison</value>
+  </data>
+  <data name="map_military_open_country" xml:space="preserve">
+    <value>Ouvrir {0}</value>
+  </data>
+  <data name="map_military_details_unavailable" xml:space="preserve">
+    <value>Ces forces ne sont plus disponibles.</value>
+  </data>
+  <data name="map_military_naval_water" xml:space="preserve">
+    <value>En mer</value>
+  </data>
+  <data name="map_military_naval_speed" xml:space="preserve">
+    <value>Vitesse de navigation : {0} km/jour ; portée : {1} km ; distance parcourue : {2} km</value>
+  </data>
+  <data name="leave_alliance_confirmation" xml:space="preserve">
+    <value>Voulez-vous vraiment quitter cette alliance ?</value>
+  </data>
+  <data name="factories_title" xml:space="preserve">
+    <value>Usines</value>
+  </data>
+  <data name="alliance_invitation_cooldown" xml:space="preserve">
+    <value>Vous pourrez inviter à nouveau ce pays le {0}.</value>
+  </data>
+  <data name="alliance_invitation_unavailable" xml:space="preserve">
+    <value>Cette invitation à rejoindre l’alliance n’est plus disponible.</value>
+  </data>
+  <data name="transfer_province_action_description" xml:space="preserve">
+    <value>Transfère {0} à {1}</value>
+  </data>
+  <data name="leave_world_war_action_description" xml:space="preserve">
+    <value>Quitte la guerre mondiale en concluant une paix séparée</value>
+  </data>
+  <data name="timed_relation_effect_action_description" xml:space="preserve">
+    <value>{0} {1} {2} (Fin : {3})</value>
+  </data>
+  <data name="annexed_country_action_description" xml:space="preserve">
+    <value>Annexion de {0}</value>
+  </data>
+  <data name="event_action_target_country_not_found" xml:space="preserve">
+    <value>Pays cible introuvable : {0}</value>
+  </data>
+  <data name="diplomacy_call_to_arms_defend_participants" xml:space="preserve">
+    <value>Notre allié {0}{1} a été attaqué par {2} dans {3}. Rejoignons-nous la guerre pour le défendre ?</value>
+  </data>
+  <data name="diplomacy_call_to_arms_attack_participants" xml:space="preserve">
+    <value>Notre allié {0}{1}, à l’origine de {3}, combat {2} et nous appelle à rejoindre la guerre. Le rejoignons-nous ?</value>
+  </data>
+  <data name="diplomacy_call_to_arms_together_with" xml:space="preserve">
+    <value> (avec {0})</value>
+  </data>
+  <data name="diplomacy_call_to_arms_both_sides_participants" xml:space="preserve">
+    <value>Dans {2}, le camp attaquant ({0}) combat le camp défenseur ({1}), et nous sommes alliés aux deux camps. Rejoindre l’un d’eux mettra fin à nos alliances avec l’autre. Quel camp choisissons-nous ?</value>
+  </data>
 </root>
